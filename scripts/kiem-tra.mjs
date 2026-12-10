@@ -58,6 +58,11 @@ for (const f of pages) {
   for (const a of s.matchAll(/<a href="#([^"]+)"/g)) {
     assert.ok(new RegExp('id="' + a[1] + '"').test(s), f + ": mục lục trỏ tới neo không có: #" + a[1]);
   }
+  // Neo cross-page: can-cu.html#ycrd phai ton tai trong tren can-cu.html that.
+  for (const a of s.matchAll(/<a href="([a-z0-9-]+\.html)#([^"]+)"/g)) {
+    const khac = readFileSync(join(root, a[1]), "utf8");
+    assert.ok(new RegExp('id="' + a[2] + '"').test(khac), f + ": neo " + a[1] + "#" + a[2] + " không tồn tại trong " + a[1]);
+  }
   assert.ok(!/TODO|Lorem ipsum|\{\{|\[\.\.\.\]|chưa viết|placeholder/i.test(s), f + ": còn placeholder chưa viết xong");
   assert.ok(!s.includes(String.fromCharCode(160)), f + ": có ký tự U+00A0 — dễ hỏng khi copy sang Word");
 

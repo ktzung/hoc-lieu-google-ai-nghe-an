@@ -125,7 +125,7 @@ NHIỆM VỤ:
 4) Menu "Quan tri Tien do" gọi ba hàm, kèm bước đặt trigger hằng ngày.
 
 RÀNG BUỘC: Chỉ dùng dịch vụ Google có sẵn, không thư viện ngoài, không khóa API. Bảng không chứa họ tên đầy đủ, ngày sinh, số điện thoại, số định danh của giáo viên và học sinh; định danh bằng cột mã. Không ghi đè dữ liệu gốc mà ghi sang trang Luu kèm thời gian.</pre>
-  <p class="p-meta"><b>Căn cứ</b> Khuôn kỹ thuật Apps Script; ràng buộc dữ liệu cá nhân do nhóm soạn theo nguyên tắc tối thiểu hoá, không dẫn một điều khoản cụ thể nào.<br><b>Độ tin cậy</b> Chưa chạy thử trên bảng nào — bước đặt trigger hằng ngày và quyền tạo lịch là hai phần dễ hỏng nhất. Thiết kế an toàn ở chỗ thư nhắc chỉ được soạn ra trang ThuNhac để người quản lý bấm gửi, tiện ích không tự gửi mail.</p>
+  <p class="p-meta"><b>Căn cứ</b> Khuôn kỹ thuật Apps Script; ràng buộc dữ liệu cá nhân chép từ <a href="chuan-bi.html#antoan">mục an toàn dữ liệu</a> theo nguyên tắc tối thiểu hoá, chưa dẫn một điều khoản cụ thể nào.<br><b>Độ tin cậy</b> Chưa chạy thử trên bảng nào — bước đặt trigger hằng ngày và quyền tạo lịch là hai phần dễ hỏng nhất. Thiết kế an toàn ở chỗ thư nhắc chỉ được soạn ra trang ThuNhac để người quản lý bấm gửi, tiện ích không tự gửi mail.</p>
   </div>
   <div class="callout"><strong>Dấu hiệu kiểm tra đã xong</strong><p>Bảng có cột khóa và danh sách giá trị; hàm quét ra đúng dòng sắp hết hạn; mở bằng máy khác vẫn giữ quyền đã đặt.</p></div>
   <div class="callout warn"><strong>Lỗi thường gặp</strong><p>Cột hạn nhập dạng chữ nên phép so sánh ngày bỏ sót bản ghi; trạng thái gõ tự do khiến bộ lọc thiếu dòng; chia sẻ chỉnh sửa cho toàn trường.</p></div>
