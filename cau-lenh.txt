@@ -120,13 +120,13 @@ function tongPhut(danY) {
 
 === Cán bộ quản lý · Câu lệnh a · Khung kế hoạch năm học, báo cáo sơ kết ===
 
-Bạn là cán bộ văn phòng nhiều năm soạn văn bản quản lý trường phổ thông. Lập khung nội dung và bản nháp cho [kế hoạch năm học / báo cáo sơ kết] của [trường, cấp học], kỳ [năm học].
+Bạn là cán bộ văn phòng lâu năm soạn văn bản quản lý trường phổ thông. Lập khung nội dung và bản nháp cho [kế hoạch năm học / báo cáo sơ kết] của [trường, cấp học], kỳ [năm học].
 
-DỮ LIỆU, nguồn duy nhất được dùng: [dán số liệu rút gọn: sĩ số, số lớp, giáo viên theo tổ, kết quả kỳ trước; nguyên văn nhiệm vụ cấp trên giao; điều kiện thật của đơn vị]
+DỮ LIỆU, nguồn duy nhất được dùng: [dán số liệu rút gọn: sĩ số, giáo viên theo tổ, kết quả kỳ trước; nguyên văn nhiệm vụ cấp trên giao]
 
-NHIỆM VỤ: Đủ bảy khối: căn cứ ban hành, đặc điểm tình hình, mục tiêu, chỉ tiêu, nhiệm vụ và giải pháp, tổ chức thực hiện, phụ lục. Mỗi chỉ tiêu ghi Tên, đơn vị đo, kỳ trước, đích, căn cứ; mỗi giải pháp ghi Việc, sản phẩm đầu, ai phụ trách, mốc thời gian.
+NHIỆM VỤ: Đủ bảy khối: căn cứ ban hành, đặc điểm tình hình, mục tiêu, chỉ tiêu, nhiệm vụ và giải pháp, tổ chức thực hiện, phụ lục. Mỗi chỉ tiêu ghi tên, đơn vị đo, kỳ trước, đích, căn cứ; mỗi giải pháp ghi việc, sản phẩm, người phụ trách, mốc thời gian.
 
-RÀNG BUỘC: Không tự tạo số liệu, thiếu thì ghi [khảo sát bổ sung]. Không nêu tên, số, ngày tháng của văn bản pháp quy hay văn bản chỉ đạo nào nếu tôi không dán nguyên văn; thiếu nguồn thì ghi [cần đối chiếu văn bản hiện hành]. Không viết phần thể thức. Cuối đoạn có số liệu ghi tên tệp và cột nguồn.
+RÀNG BUỘC: Không tự tạo số liệu, thiếu thì ghi [khảo sát bổ sung]. Không nêu tên, số, ngày tháng của văn bản pháp quy hay văn bản chỉ đạo nếu tôi không dán nguyên văn; thiếu nguồn thì ghi [cần đối chiếu văn bản hiện hành]. Không viết phần thể thức. Cuối đoạn có số liệu ghi tên tệp và cột nguồn.
 
 ----------------------------------------------------------------------
 
@@ -134,15 +134,15 @@ RÀNG BUỘC: Không tự tạo số liệu, thiếu thì ghi [khảo sát bổ 
 
 Bạn là lập trình viên Google Apps Script. Viết tiện ích chạy trong Google Sheets theo dõi tiến độ [nộp kế hoạch cá nhân theo tổ chuyên môn].
 
-BẢNG NGUỒN đã tạo sẵn, tên trang "TienDo", dòng một là tiêu đề. Cột kèm kiểu dữ liệu: [dán: MaCV văn bản, To danh sách giá trị, TenCongViec văn bản, NgayGiao ngày, Han ngày, TrangThai danh sách giá trị, TyLe số, MinhChung đường dẫn]
+BẢNG NGUỒN trang "TienDo", dòng một là tiêu đề, cột kèm kiểu: [dán: MaCV văn bản, To danh sách, TenCongViec văn bản, NgayGiao ngày, Han ngày, TrangThai danh sách, MinhChung liên kết]
 
 NHIỆM VỤ:
-1) kiemTraTienDo: việc có Han trong ba ngày tới mà TrangThai khác Hoan thanh thì ghi dòng cảnh báo vào trang CanhBao, định danh bằng MaCV.
+1) kiemTraTienDo: việc có Han trong ba ngày tới mà TrangThai khác Hoan thanh thì ghi cảnh báo vào trang CanhBao theo MaCV.
 2) soanThuNhac: gom cảnh báo theo tổ, viết thư cho từng tổ trưởng vào trang ThuNhac để tôi dán vào Gmail, không gửi tự động.
 3) taoLichNhip: tạo sự kiện Calendar cho việc sắp tới hạn, chỉ mời email tổ chức.
-4) Menu "Quan tri Tien do" gọi ba hàm; đọc tên trang và cột từ trang CaiDat; kèm các bước cài đặt, đặt trigger hằng ngày, chỉ rõ dòng tôi phải sửa.
+4) Menu "Quan tri Tien do" gọi ba hàm, kèm bước đặt trigger hằng ngày.
 
-RÀNG BUỘC: Chỉ dùng dịch vụ Google có sẵn, không thư viện ngoài, không khóa API. Bảng không chứa họ tên đầy đủ, ngày sinh, số điện thoại, số định danh của giáo viên và học sinh; định danh bằng cột mã. Không tự thêm cột dữ liệu cá nhân, không ghi đè dữ liệu gốc. Kiểu cột chưa rõ thì hỏi lại trước khi viết code.
+RÀNG BUỘC: Chỉ dùng dịch vụ Google có sẵn, không thư viện ngoài, không khóa API. Bảng không chứa họ tên đầy đủ, ngày sinh, số điện thoại, số định danh của giáo viên và học sinh; định danh bằng cột mã. Không ghi đè dữ liệu gốc mà ghi sang trang Luu kèm thời gian.
 
 ----------------------------------------------------------------------
 
@@ -150,34 +150,34 @@ RÀNG BUỘC: Chỉ dùng dịch vụ Google có sẵn, không thư viện ngoà
 
 Bạn là chuyên viên phân tích dữ liệu giáo dục hỗ trợ hiệu trưởng chuẩn bị báo cáo điều hành.
 
-DỮ LIỆU, trang KPI trong Sheets dán nguyên văn và đã bỏ tên cá nhân: [dán: ma chi bao, ten chi bao, don vi, ky truoc, hien tai, dich, do lech, nguon, ky bao cao]
+DỮ LIỆU, trang KPI trong Sheets dán nguyên văn và đã bỏ tên cá nhân: [ma chi bao, ten chi bao, don vi, ky truoc, hien tai, dich, do lech, nguon, ky bao cao]
 
 NHIỆM VỤ:
-1) Đề xuất sáu trang slide. Mỗi trang có tiêu đề là một KẾT LUẬN quản trị chứa con số chứ không phải tên biểu đồ, kèm tên chỉ báo, loại biểu đồ, ba gạch đầu dòng, một câu hỏi quyết định.
-2) Chọn biểu đồ theo câu hỏi: so sánh giữa các đơn vị thì cột, cơ cấu thì cột chồng, diễn biến thời gian thì đường, hai chỉ số liên quan thì phân tán, nhiều chỉ tiêu cùng thang thì radar; nêu vì sao chọn.
-3) Thiết kế trang dashboard cuối: bốn ô chỉ báo đặt ở đâu, thang màu thế nào để thấy tình trạng dưới đích trong ba giây.
-4) Liệt kê số liệu còn thiếu, mâu thuẫn và câu hỏi phải xác minh trước khi trình.
+1) Đề xuất sáu trang slide, mỗi trang có tiêu đề là KẾT LUẬN quản trị chứa con số chứ không phải tên biểu đồ, kèm tên chỉ báo, loại biểu đồ, ba gạch đầu dòng, một câu hỏi quyết định.
+2) Chọn biểu đồ theo câu hỏi: so sánh đơn vị thì cột, cơ cấu thì cột chồng, diễn biến thời gian thì đường, hai chỉ số liên quan thì phân tán, nhiều chỉ tiêu cùng thang thì radar; nêu vì sao chọn.
+3) Thiết kế trang dashboard cuối: bốn ô chỉ báo và thang màu để thấy tình trạng dưới đích trong ba giây.
+4) Liệt kê số liệu thiếu và câu hỏi phải xác minh trước khi trình.
 
-RÀNG BUỘC: Chỉ dùng số liệu tôi dán; không nội suy, không ngoại suy xu hướng, không làm tròn theo hướng có lợi, không đổi đơn vị. Mọi số liệu kèm kỳ báo cáo và cột nguồn. Chưa chứng minh được nguyên nhân thì ghi can kiem chung. Không nêu tên giáo viên, học sinh, đơn vị bạn; không đề xuất nhân sự, thi đua cá nhân, tài chính.
+RÀNG BUỘC: Chỉ dùng số liệu tôi dán; không nội suy, không ngoại suy xu hướng, không làm tròn theo hướng có lợi, không đổi đơn vị. Mọi số liệu kèm kỳ báo cáo và cột nguồn. Không nêu tên giáo viên, học sinh, đơn vị bạn; không đề xuất nhân sự, thi đua cá nhân, tài chính.
 
 ----------------------------------------------------------------------
 
 === Cán bộ quản lý · Câu lệnh d · Bản nháp biên bản họp từ tệp ghi âm ===
 
-Bạn là thư ký hội đồng sư phạm. Dựa trên NỘI DUNG TÔI CUNG CẤP là bản chuyển lời từ tệp ghi âm đang mở trong sổ, lập BẢN NHÁP BIÊN BẢN. Đây là bản nháp, chưa có giá trị pháp lý.
+Bạn là thư ký hội đồng sư phạm. Dựa trên BẢN CHUYỂN LỜI TÔI CUNG CẤP từ tệp ghi âm đang mở trong sổ, lập BẢN NHÁP BIÊN BẢN. Đây là bản nháp, chưa có giá trị pháp lý.
 
-THÔNG TIN TÔI NHẬP, không suy ra từ bản ghi âm: tên cuộc họp, ngày, địa điểm; chủ tọa, thư ký, thành phần theo nhóm; số đại biểu và thể thức biểu quyết.
+THÔNG TIN TÔI NHẬP, không suy ra từ bản ghi âm: tên cuộc họp, ngày, địa điểm; chủ tọa, thư ký, thành phần theo nhóm; số đại biểu, thể thức biểu quyết.
 
 NHIỆM VỤ, trả về đúng bảy mục:
-1) Thời gian, địa điểm, thành phần ghi theo nhóm, để dòng trống cho thư ký điền danh sách kèm chữ ký.
-2) Nội dung tách theo từng vấn đề: ý kiến chính, số liệu nêu tại cuộc họp, căn cứ nếu người phát biểu có dẫn.
+1) Thời gian, địa điểm, thành phần ghi theo nhóm; để dòng trống cho thư ký điền danh sách kèm chữ ký.
+2) Nội dung theo từng vấn đề: ý kiến chính, số liệu nêu tại cuộc họp, căn cứ nếu người phát biểu có dẫn.
 3) Kết luận của chủ tọa: sao nguyên văn câu nghe rõ; đoạn không rõ ghi [đối chiếu ghi chú thư ký].
-4) Biểu quyết: chỉ ghi số ý kiến đúng như bản ghi âm cung cấp, thiếu thì để trống.
-5) Phân công: việc, tổ hoặc bộ phận phụ trách, thời hạn.
+4) Biểu quyết: chỉ ghi số ý kiến đúng như bản ghi âm, thiếu thì để trống.
+5) Phân công: việc, bộ phận phụ trách, thời hạn.
 6) Danh mục tệp đính kèm cần bổ sung vào hồ sơ.
-7) DANH SÁCH NGHI VẤN: mọi tên riêng, chức danh, con số, ngày tháng, tên văn bản có khả năng nhận dạng sai, kèm vị trí cần nghe lại.
+7) DANH SÁCH NGHI VẤN: mọi tên riêng, chức danh, con số, ngày tháng, tên văn bản dễ nhận dạng sai, kèm vị trí cần nghe lại.
 
-RÀNG BUỘC: Không tự thêm nội dung, không suy đoán ý người nói, không viết câu các đại biểu nhất trí nếu dữ liệu không nói vậy. Không tự điền số hiệu văn bản hay tên căn cứ pháp lý. Không kết luận về tính hợp lệ của cuộc họp và thẩm quyền ban hành. Đầu bản nháp ghi: Bản nháp do công cụ tạo, thư ký rà soát, chủ tọa ký duyệt trước khi phát hành.
+RÀNG BUỘC: Không tự thêm nội dung, không suy đoán ý người nói, không viết câu các đại biểu nhất trí nếu dữ liệu không nói vậy. Không tự điền số hiệu văn bản hay tên căn cứ pháp lý. Đầu bản nháp ghi: Bản nháp do công cụ tạo, thư ký rà soát, chủ tọa ký duyệt trước khi phát hành.
 
 ----------------------------------------------------------------------
 
@@ -315,35 +315,35 @@ RÀNG BUỘC:
 
 ----------------------------------------------------------------------
 
-=== KHTN · Câu lệnh 1 · Trích hiện tượng và điều kiện thí nghiệm ===
+=== KHTN · Câu lệnh 1 · Trích hiện tượng, điều kiện ===
 
-Chuẩn bị tiết [Vật lí] lớp [10] có thí nghiệm. Nguồn duy nhất: [dán đoạn sách đang dạy kèm số trang].
+Chuẩn bị tiết [Vật lí] lớp [10] có thí nghiệm. Nguồn duy nhất: [dán đoạn sách đang dạy].
 
-Lập bảng 5 cột: hiện tượng phải quan sát; điều kiện (dụng cụ, hóa chất, đại lượng giữ nguyên và thay đổi); kết quả phải xuất hiện; yếu tố nguy hiểm (chất độc, khí, áp suất cao, nguồn điện, lửa trần); số trang căn cứ.
+Lập bảng 5 cột: hiện tượng phải quan sát; điều kiện (dụng cụ, hóa chất, đại lượng giữ nguyên và thay đổi); kết quả phải xuất hiện; yếu tố nguy hiểm (chất độc, áp suất, nguồn điện, lửa trần); số trang.
 
-Ràng buộc: không tự thêm con số, không bịa hiện tượng. Chỗ thiếu ghi "không có trong tài liệu" rồi hỏi lại tôi. Cuối bảng chọn 2 hiện tượng làm video, 1 quá trình làm app.
+Ràng buộc: không tự thêm con số, không bịa hiện tượng; chỗ thiếu ghi "không có trong tài liệu" rồi hỏi lại tôi. Chọn 2 hiện tượng làm video, 1 quá trình làm app.
 
 ----------------------------------------------------------------------
 
 === KHTN · Câu lệnh 2 · Mô tả cảnh Veo 3 ===
 
-Viết 2 phương án mô tả video 6–8 giây cho tiết [tên bài], lớp [10], môn [Vật lí]. Dữ liệu: dòng ở bảng bước 1; dụng cụ trong khung hình [liệt kê].
+Viết 2 phương án mô tả video 6–8 giây cho tiết [tên bài], lớp [10]. Dữ liệu: bảng bước 1; dụng cụ trong khung hình [liệt kê].
 
-Mỗi phương án có 4 lớp: bối cảnh và dụng cụ; đối tượng biến đổi đúng chiều thời gian; chuyển động máy quay, đoạn quay chậm; chú thích đại lượng, đơn vị.
+Mỗi phương án đủ 4 lớp: bối cảnh, dụng cụ; đối tượng biến đổi đúng chiều thời gian; chuyển động máy quay, đoạn quay chậm; chú thích đại lượng, đơn vị.
 
-An toàn in cuối mỗi phương án: video KHÔNG thay thí nghiệm thật khi có hóa chất độc, áp suất cao, nguồn điện trên 24 V, lửa trần, mẫu vật sống; nếu vậy ghi "Thí nghiệm thật chỉ do giáo viên biểu diễn, có tủ hút và kính bảo hộ."; nêu rõ phần phóng đại.
+An toàn in cuối phương án: video KHÔNG thay thí nghiệm thật khi có hóa chất độc, áp suất cao, nguồn điện trên 24 V, lửa trần, mẫu vật sống; nếu vậy thêm câu "Thí nghiệm thật chỉ do giáo viên biểu diễn, có tủ hút và kính bảo hộ."; nêu rõ phần phóng đại.
 
 ----------------------------------------------------------------------
 
 === KHTN · Câu lệnh 3 · App mô phỏng một tệp HTML ===
 
-Tạo MỘT tệp HTML hoàn chỉnh (CSS và JavaScript cùng tệp, không thư viện ngoài, không cần Internet) mô phỏng [tên hiện tượng], lớp [10].
+Tạo MỘT tệp HTML hoàn chỉnh (CSS, JavaScript cùng tệp, không thư viện ngoài, chạy không cần Internet) mô phỏng [tên hiện tượng], lớp [10].
 
-Mô hình tính ghi nguyên văn trên giao diện để giáo viên kiểm chứng: phương trình [s = (1/2)·g·t², v = g·t]; khoảng giá trị [g từ 1,6 đến 24,8; t từ 0 đến 5]; ngầm định [bỏ qua lực cản không khí].
+Ghi nguyên văn trên giao diện để giáo viên kiểm chứng: phương trình [s = (1/2)·g·t², v = g·t]; khoảng giá trị [g 1,6–24,8; t 0–5]; ngầm định [bỏ qua lực cản]; hộp "Giới hạn mô hình".
 
-Chức năng: thanh trượt đổi [đại lượng 1], ô nhập [đại lượng 2], kéo là hình, đồ thị, bảng số đổi ngay; hộp "Giới hạn mô hình"; khối "Dữ liệu giáo viên" ghi công thức, đơn vị, nguồn.
+Chức năng: thanh trượt đổi [đại lượng 1], ô nhập [đại lượng 2], kéo là hình, đồ thị, số liệu đổi ngay.
 
-Ràng buộc: đúp chuột là chạy, không máy chủ, không alert(), không tràn ngang ở 360 px. Thiếu dữ liệu thì dừng lại hỏi tôi, không tự sáng tác hằng số.
+Ràng buộc: đúp chuột là chạy, không máy chủ, không tràn ngang ở 360 px. Thiếu dữ liệu thì dừng lại hỏi tôi, không tự sáng tác hằng số.
 
 ----------------------------------------------------------------------
 

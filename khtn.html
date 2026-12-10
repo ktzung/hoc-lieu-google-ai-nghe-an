@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Khối KHTN · Học liệu Google &amp; AI Nghệ An 2026</title>
-<meta name="description" content="Thực hành 6 bước, câu lệnh mẫu có ràng buộc an toàn thí nghiệm và rubrik khối Lí – Hóa – Sinh.">
+<meta name="description" content="Thực hành 6 bước, câu lệnh mẫu kèm ràng buộc an toàn thí nghiệm, sản phẩm mẫu và rubrik khối Lí – Hóa – Sinh.">
 <link rel="icon" href="favicon.svg">
 <link rel="stylesheet" href="assets/site.css">
 </head>
@@ -37,10 +37,10 @@
 <main class="wrap">
 <ul class="toc">
   <li><a href="#muc-tieu">Mục tiêu</a></li>
-  <li><a href="#thong-tin">Thông tin buổi học</a></li>
+  <li><a href="#thong-tin">Thông tin</a></li>
   <li><a href="#chuan-bi">Chuẩn bị</a></li>
-  <li><a href="#thuc-hanh">Thực hành 6 bước</a></li>
-  <li><a href="#cau-lenh">Câu lệnh mẫu</a></li>
+  <li><a href="#thuc-hanh">6 bước</a></li>
+  <li><a href="#cau-lenh">Câu lệnh</a></li>
   <li><a href="#mau">Sản phẩm mẫu</a></li>
   <li><a href="#phantap">Phân hóa</a></li>
   <li><a href="#rubrik">Rubrik</a></li>
@@ -48,154 +48,141 @@
 </ul>
 
 <section class="band" id="muc-tieu">
-  <h2>1. Mục tiêu và sản phẩm phải nộp</h2>
-  <div class="grid c2">
-    <div class="card"><span class="kicker">Sản phẩm A</span><h3>Slide có video mô phỏng hoặc app tương tác</h3><p>Google Slides 8–12 trang, nộp kèm .pptx, có video Veo 3 hoặc tệp HTML tự chứa kèm dòng giới hạn an toàn.</p></div>
-    <div class="card"><span class="kicker">Sản phẩm B</span><h3>Phiếu học tập 4C cho tiết dạy đó</h3><p>Bốn hoạt động Khởi động – Hình thành – Luyện tập – Vận dụng, mỗi hoạt động có sản phẩm học sinh.</p></div>
-  </div>
-  <div class="callout"><strong>Chuẩn “làm được”</strong><p>Tắt mạng vẫn chiếu được slide và chạy được app cho đúng tiết đó.</p></div>
+<h2>1. Mục tiêu và sản phẩm phải nộp</h2>
+<div class="grid c2">
+<div class="card"><span class="kicker">Sản phẩm A</span><h3>Slide có video mô phỏng hoặc app tương tác</h3><p>Slides 8–12 trang kèm .pptx, có video Veo 3 hoặc tệp HTML tự chứa và dòng giới hạn an toàn.</p></div>
+<div class="card"><span class="kicker">Sản phẩm B</span><h3>Phiếu học tập 4C cho tiết dạy đó</h3><p>Bốn hoạt động Khởi động – Hình thành – Luyện tập – Vận dụng, mỗi hoạt động có sản phẩm học sinh.</p></div>
+</div>
+<div class="callout"><strong>Chuẩn “làm được”</strong><p>Tắt mạng vẫn chiếu được slide và chạy được app cho đúng tiết đó.</p></div>
 </section>
 
 <section class="band" id="thong-tin">
-  <h2>2. Thông tin buổi học</h2>
-  <div class="table-scroll"><table>
-    <tr><th>Đối tượng</th><td>Giáo viên Vật lí, Hóa học, Sinh học; chia phòng theo môn.</td></tr>
-    <tr><th>Thời lượng</th><td>180 phút thực hành liên tục.</td></tr>
-    <tr><th>Công cụ chính</th><td>NotebookLM, Veo 3, Google AI Studio, Gemini Canvas, Google Slides.</td></tr>
-    <tr><th>Vật liệu thật</th><td>Một bài đang dạy kèm trang mô tả thí nghiệm; danh mục dụng cụ, hóa chất.</td></tr>
-    <tr><th>Cách nộp</th><td>Liên kết Slides chế độ “Bất kỳ ai có liên kết: Xem” + .pptx + HTML trong thư mục Drive.</td></tr>
-  </table></div>
+<h2>2. Thông tin buổi học</h2>
+<div class="table-scroll"><table>
+<tr><th>Đối tượng</th><td>Giáo viên Vật lí, Hóa học, Sinh học; chia phòng theo môn.</td></tr>
+<tr><th>Thời lượng</th><td>180 phút thực hành liên tục.</td></tr>
+<tr><th>Công cụ chính</th><td>NotebookLM, Veo 3, Google AI Studio, Gemini Canvas, Google Slides.</td></tr>
+<tr><th>Vật liệu thật</th><td>Một bài đang dạy kèm trang mô tả thí nghiệm; danh mục dụng cụ, hóa chất.</td></tr>
+<tr><th>Cách nộp</th><td>Liên kết Slides “Bất kỳ ai có liên kết: Xem” + .pptx + HTML trong thư mục Drive.</td></tr>
+</table></div>
 </section>
 
 <section class="band" id="chuan-bi">
-  <h2>3. Chuẩn bị trước khi vào lớp</h2>
-  <ul class="check">
-    <li>Tài khoản đã bật Gemini, Google AI Studio, NotebookLM (<a href="chuan-bi.html">trang Chuẩn bị</a>).</li>
-    <li>Đã tạo thư mục <code>BUOI-KHTN/&lt;ten&gt;</code> gồm <code>01_Tai-lieu</code>, <code>02_Veo</code>, <code>03_App</code>, <code>04_Slide</code>.</li>
-    <li>Chọn bài có thí nghiệm; ghi tên bài, lớp, số tiết, yêu cầu cần đạt nguyên văn từ phân phối chương trình.</li>
-    <li>Thiếu dụng cụ, thiếu hóa chất hoặc không được phép làm thì ưu tiên mô phỏng.</li>
-  </ul>
+<h2>3. Chuẩn bị trước khi vào lớp</h2>
+<ul class="check">
+<li>Tài khoản đã bật Gemini, Google AI Studio, NotebookLM (<a href="chuan-bi.html">trang Chuẩn bị</a>).</li>
+<li>Thư mục <code>BUOI-KHTN/&lt;ten&gt;</code> gồm <code>01_Tai-lieu</code>, <code>02_Veo</code>, <code>03_App</code>, <code>04_Slide</code>.</li>
+<li>Chọn bài có thí nghiệm; ghi tên bài, lớp, số tiết và yêu cầu cần đạt theo phân phối chương trình thật.</li>
+<li>Thiếu dụng cụ, hóa chất hoặc không được phép làm thì ưu tiên mô phỏng.</li>
+</ul>
 </section>
 
 <section class="band" id="thuc-hanh">
-  <h2>4. Thực hành 6 bước</h2>
-  <ol class="steps">
-    <li><b>NotebookLM — 20 phút</b>
-      <p><em>Nơi:</em> notebooklm.google.com; tải chương sách đang dạy.</p>
-      <p><em>Làm:</em> Chạy <a href="#cl-1">Câu lệnh 1</a> trích hiện tượng, điều kiện, kết quả, nguy hiểm.</p>
-      <p><em>Kiểm tra:</em> Mỗi dòng có nguồn bấm được.</p>
-    </li>
-    <li><b>Mô tả cảnh Veo 3 — 25 phút</b>
-      <p><em>Nơi:</em> Veo trong Gemini hoặc flow.google.com.</p>
-      <p><em>Làm:</em> <a href="#cl-2">Câu lệnh 2</a> viết mô tả bốn lớp cho biến đổi theo thời gian.</p>
-      <p><em>Kiểm tra:</em> Dưới 8 giây, đúng chiều thời gian.</p>
-    </li>
-    <li><b>Google AI Studio — 30 phút</b>
-      <p><em>Nơi:</em> aistudio.google.com → Gem mới, dán <a href="#cl-3">Câu lệnh 3</a>.</p>
-      <p><em>Làm:</em> Tải HTML, mở đúp chuột, kéo thanh trượt về hai biên.</p>
-      <p><em>Kiểm tra:</em> g = 9,8, t = 2 s cho s = 19,6 m; tắt mạng vẫn chạy.</p>
-    </li>
-    <li><b>Gemini Canvas — 25 phút</b>
-      <p><em>Nơi:</em> gemini.google.com → Canvas, dán mã HTML.</p>
-      <p><em>Làm:</em> <a href="#cl-3">Câu lệnh 3</a> sửa từng việc: Việt hóa nhãn, tăng cỡ chữ, thêm cột sai số.</p>
-      <p><em>Kiểm tra:</em> Hết chữ tiếng Anh, không tràn ở 360 px.</p>
-    </li>
-    <li><b>Nhúng vào Slides — 45 phút</b>
-      <p><em>Nơi:</em> Google Slides, Chèn → Video.</p>
-      <p><em>Làm:</em> 8–12 trang: video kèm 2 câu hỏi, trang app, phiếu 4C, giới hạn.</p>
-      <p><em>Kiểm tra:</em> Bấm là video chạy; cảnh báo an toàn không bị che.</p>
-    </li>
-    <li><b>Xuất PowerPoint — 35 phút</b>
-      <p><em>Nơi:</em> Slides → Tệp → Tải xuống → .pptx.</p>
-      <p><em>Làm:</em> Mở trên Windows soát font mất dấu; chép HTML vào thư mục nộp.</p>
-      <p><em>Kiểm tra:</em> Cả hai mở được khi chưa nối mạng.</p>
-    </li>
-  </ol>
+<h2>4. Thực hành 6 bước</h2>
+<ol class="steps">
+<li><b>NotebookLM — 20 phút</b>
+<p><em>Nơi:</em> notebooklm.google.com; tải chương sách đang dạy.</p>
+<p><em>Làm:</em> <a href="#cl-1">Câu lệnh 1</a> trích hiện tượng, điều kiện, kết quả, nguy hiểm.</p>
+<p><em>Kiểm tra:</em> Mỗi dòng có nguồn bấm được.</p></li>
+<li><b>Mô tả cảnh Veo — 25 phút</b>
+<p><em>Nơi:</em> Veo trong Gemini hoặc flow.google.com.</p>
+<p><em>Làm:</em> <a href="#cl-2">Câu lệnh 2</a> viết mô tả bốn lớp cho biến đổi theo thời gian.</p>
+<p><em>Kiểm tra:</em> Dưới 8 giây, đúng chiều thời gian.</p></li>
+<li><b>Google AI Studio — 30 phút</b>
+<p><em>Nơi:</em> aistudio.google.com → Gem mới, dán <a href="#cl-3">Câu lệnh 3</a>.</p>
+<p><em>Làm:</em> Tải HTML, mở đúp chuột, kéo thanh trượt về hai biên.</p>
+<p><em>Kiểm tra:</em> g = 9,8, t = 2 s cho s = 19,6 m.</p></li>
+<li><b>Gemini Canvas — 25 phút</b>
+<p><em>Nơi:</em> gemini.google.com → Canvas, dán mã HTML.</p>
+<p><em>Làm:</em> <a href="#cl-3">Câu lệnh 3</a> sửa từng việc: Việt hóa nhãn, tăng cỡ chữ.</p>
+<p><em>Kiểm tra:</em> Hết chữ tiếng Anh, không tràn ở 360 px.</p></li>
+<li><b>Nhúng vào Slides — 45 phút</b>
+<p><em>Nơi:</em> Google Slides, Chèn → Video.</p>
+<p><em>Làm:</em> 8–12 trang: video, 2 câu hỏi, trang app, phiếu 4C, giới hạn.</p>
+<p><em>Kiểm tra:</em> Bấm là video chạy; cảnh báo an toàn không bị che.</p></li>
+<li><b>Xuất PowerPoint — 35 phút</b>
+<p><em>Nơi:</em> Slides → Tệp → Tải xuống → .pptx.</p>
+<p><em>Làm:</em> Mở trên Windows soát font mất dấu; chép HTML vào thư mục nộp.</p>
+<p><em>Kiểm tra:</em> Cả hai mở được khi chưa nối mạng.</p></li>
+</ol>
 </section>
 
 <section class="band" id="cau-lenh">
-  <h2>5. Câu lệnh mẫu</h2>
-  <div class="prompt">
-    <header><b id="cl-1">Câu lệnh 1 · Trích hiện tượng, điều kiện</b><button class="copy" data-target="cl-1-body">Sao chép</button></header>
-    <pre id="cl-1-body">Chuẩn bị tiết [Vật lí] lớp [10] có thí nghiệm. Nguồn duy nhất: [dán đoạn sách đang dạy].
+<h2>5. Câu lệnh mẫu</h2>
+<div class="prompt">
+<header><b id="cl-1">Câu lệnh 1 · Trích hiện tượng, điều kiện</b><button class="copy" data-target="cl-1-body">Sao chép</button></header>
+<pre id="cl-1-body">Chuẩn bị tiết [Vật lí] lớp [10] có thí nghiệm. Nguồn duy nhất: [dán đoạn sách đang dạy].
 
 Lập bảng 5 cột: hiện tượng phải quan sát; điều kiện (dụng cụ, hóa chất, đại lượng giữ nguyên và thay đổi); kết quả phải xuất hiện; yếu tố nguy hiểm (chất độc, áp suất, nguồn điện, lửa trần); số trang.
 
 Ràng buộc: không tự thêm con số, không bịa hiện tượng; chỗ thiếu ghi "không có trong tài liệu" rồi hỏi lại tôi. Chọn 2 hiện tượng làm video, 1 quá trình làm app.</pre>
-  </div>
+</div>
+<div class="prompt">
+<header><b id="cl-2">Câu lệnh 2 · Mô tả cảnh Veo 3</b><button class="copy" data-target="cl-2-body">Sao chép</button></header>
+<pre id="cl-2-body">Viết 2 phương án mô tả video 6–8 giây cho tiết [tên bài], lớp [10]. Dữ liệu: bảng bước 1; dụng cụ trong khung hình [liệt kê].
 
-  <div class="prompt">
-    <header><b id="cl-2">Câu lệnh 2 · Mô tả cảnh Veo 3</b><button class="copy" data-target="cl-2-body">Sao chép</button></header>
-    <pre id="cl-2-body">Viết 2 phương án mô tả video 6–8 giây cho tiết [tên bài], lớp [10]. Dữ liệu: bảng bước 1; dụng cụ trong khung hình [liệt kê].
-
-Mỗi phương án đủ 4 lớp: bối cảnh và dụng cụ; đối tượng biến đổi đúng chiều thời gian; chuyển động máy quay và đoạn quay chậm; chú thích đại lượng, đơn vị.
+Mỗi phương án đủ 4 lớp: bối cảnh, dụng cụ; đối tượng biến đổi đúng chiều thời gian; chuyển động máy quay, đoạn quay chậm; chú thích đại lượng, đơn vị.
 
 An toàn in cuối phương án: video KHÔNG thay thí nghiệm thật khi có hóa chất độc, áp suất cao, nguồn điện trên 24 V, lửa trần, mẫu vật sống; nếu vậy thêm câu "Thí nghiệm thật chỉ do giáo viên biểu diễn, có tủ hút và kính bảo hộ."; nêu rõ phần phóng đại.</pre>
-  </div>
-
-  <div class="prompt">
-    <header><b id="cl-3">Câu lệnh 3 · App mô phỏng một tệp HTML</b><button class="copy" data-target="cl-3-body">Sao chép</button></header>
-    <pre id="cl-3-body">Tạo MỘT tệp HTML hoàn chỉnh (CSS, JavaScript cùng tệp, không thư viện ngoài, chạy không cần Internet) mô phỏng [tên hiện tượng], lớp [10].
+</div>
+<div class="prompt">
+<header><b id="cl-3">Câu lệnh 3 · App mô phỏng một tệp HTML</b><button class="copy" data-target="cl-3-body">Sao chép</button></header>
+<pre id="cl-3-body">Tạo MỘT tệp HTML hoàn chỉnh (CSS, JavaScript cùng tệp, không thư viện ngoài, chạy không cần Internet) mô phỏng [tên hiện tượng], lớp [10].
 
 Ghi nguyên văn trên giao diện để giáo viên kiểm chứng: phương trình [s = (1/2)·g·t², v = g·t]; khoảng giá trị [g 1,6–24,8; t 0–5]; ngầm định [bỏ qua lực cản]; hộp "Giới hạn mô hình".
 
-Chức năng: thanh trượt đổi [đại lượng 1], ô nhập [đại lượng 2], kéo là hình, đồ thị, bảng số đổi ngay.
+Chức năng: thanh trượt đổi [đại lượng 1], ô nhập [đại lượng 2], kéo là hình, đồ thị, số liệu đổi ngay.
 
 Ràng buộc: đúp chuột là chạy, không máy chủ, không tràn ngang ở 360 px. Thiếu dữ liệu thì dừng lại hỏi tôi, không tự sáng tác hằng số.</pre>
-  </div>
+</div>
 </section>
 
 <section class="band" id="mau">
-  <h2>6. Sản phẩm mẫu đã điền nội dung</h2>
-  <div class="callout rule"><strong>Ví dụ minh họa · Dữ liệu giả định</strong><p>Nhóm giảng viên tự điền để minh họa mức chi tiết; tên bài, số trang và yêu cầu cần đạt phải đối chiếu phân phối chương trình thật.</p></div>
-  <div class="table-scroll"><table>
-    <caption>Bảng thiết kế thí nghiệm ảo (mẫu đã điền)</caption>
-    <thead><tr><th>Môn và bài</th><th>Hiện tượng cần mô phỏng</th><th>Điều kiện thật</th><th>Giới hạn an toàn trên slide</th></tr></thead>
-    <tbody>
-      <tr><td>Vật lí 10 · Sự rơi tự do</td><td>Bi thép và lông gà trong ống hút khí rơi nhanh như nhau</td><td>Ống dài, bơm hút khí, hai vật khối lượng khác</td><td>Bỏ qua lực cản nên lệch với rơi trong lớp.</td></tr>
-      <tr><td>Hóa học 10 · Sắt cháy trong clo</td><td>Dây sắt cháy sáng, khói nâu xám bám thành bình</td><td>Khí clo tại chỗ, bình chịu nhiệt, kẹp gỗ</td><td>Khí clo độc: chỉ làm trong tủ hút, có kính bảo hộ.</td></tr>
-      <tr><td>Sinh học 11 · Quang hợp cây thủy sinh</td><td>Nhánh cây tỏa bọt khí nhanh dần khi tăng ánh sáng</td><td>Cốc thủy tinh, dung dịch loãng, đèn bàn</td><td>Đếm bọt khí chỉ là ước lượng.</td></tr>
-    </tbody>
-  </table></div>
-  <details><summary>Mô tả cảnh Veo 3 đã chọn, 3 điểm kiểm tra, phiếu 4C (mẫu)</summary><div class="inside">
-    <p><em>Mô tả Veo:</em> ống thủy tinh thẳng đứng trên bàn gỗ; bi thép và lông gà rơi cùng lúc trong tia nắng; quay tĩnh rồi chậm ở hai giây cuối; nhãn "g = 9,8", "g gần 0".</p>
-    <p><em>Kiểm tra:</em> hai vật rời đáy cùng lúc; không sai dấu; nhãn đọc được trên điện thoại. <em>Câu hỏi:</em> Vì sao ngoài lớp lông gà rơi chậm hơn bi?</p>
-    <p><em>Phiếu 4C:</em> Khởi động — "Chắc trong ống đó không có không khí." Hình thành kiến thức — t = 2 s thì s = 19,6 m. Luyện tập — dự đoán t = 4 s thì s = 78,4 m, app ra đúng. Vận dụng — vì sao mô hình lệch thí nghiệm thật.</p>
-  </div></details>
+<h2>6. Sản phẩm mẫu đã điền nội dung</h2>
+<div class="callout rule"><strong>Ví dụ minh họa · Dữ liệu giả định</strong><p>Nhóm giảng viên điền minh họa; tên bài, số trang, yêu cầu cần đạt phải đối chiếu phân phối chương trình thật.</p></div>
+<div class="table-scroll"><table>
+<thead><tr><th>Môn và bài</th><th>Hiện tượng cần mô phỏng</th><th>Điều kiện thật</th><th>Giới hạn an toàn trên slide</th></tr></thead>
+<tr><td>Vật lí 10 · Sự rơi tự do</td><td>Bi và lông gà trong ống hút khí rơi nhanh như nhau</td><td>Ống dài, bơm hút khí</td><td>Bỏ qua lực cản nên lệch với rơi trong lớp.</td></tr>
+<tr><td>Hóa học 10 · Sắt cháy trong clo</td><td>Dây sắt cháy sáng, khói nâu xám bám thành bình</td><td>Khí clo tại chỗ, bình chịu nhiệt</td><td>Khí clo độc: tủ hút, kính bảo hộ.</td></tr>
+<tr><td>Sinh học 11 · Quang hợp cây thủy sinh</td><td>Nhánh cây tỏa bọt khí nhanh dần khi tăng ánh sáng</td><td>Cốc thủy tinh, dung dịch loãng, đèn bàn</td><td>Đếm bọt khí chỉ là ước lượng.</td></tr>
+</table></div>
+<details><summary>Mô tả cảnh Veo 3 đã chọn, 3 điểm kiểm tra, phiếu 4C</summary><div class="inside">
+<p><em>Mô tả Veo:</em> ống thủy tinh thẳng đứng trên bàn gỗ; bi và lông gà rơi cùng lúc trong tia nắng; quay tĩnh rồi chậm ở hai giây cuối; nhãn "g = 9,8".</p>
+<p><em>Kiểm tra:</em> hai vật rời đáy cùng lúc; không sai dấu; nhãn đọc được trên điện thoại. <em>Câu hỏi:</em> Vì sao ngoài lớp lông gà rơi chậm hơn bi?</p>
+<p><em>Phiếu 4C:</em> Khởi động — "Chắc trong ống đó không có không khí." Hình thành — t = 2 s thì s = 19,6 m. Luyện tập — đoán t = 4 s được 78,4 m, app ra đúng. Vận dụng — vì sao mô hình lệch thí nghiệm thật.</p>
+</div></details>
 </section>
 
 <section class="band" id="phantap">
-  <h2>7. Phân hóa theo môn và theo học sinh</h2>
-  <div class="grid c3">
-    <div class="card"><h3>Phòng Vật lí</h3><p>Ưu tiên app vì nhiều đại lượng đo được: thanh trượt, đồ thị, bảng số đối chiếu công thức. Video cho cái khó nhìn như trường, cảm ứng điện từ.</p></div>
-    <div class="card"><h3>Phòng Hóa học</h3><p>Ưu tiên video cho phản ứng có khí độc, tỏa nhiệt mạnh, cần tủ hút. Hiện phương trình đã cân bằng, ghi rõ màu khói là phóng đại.</p></div>
-    <div class="card"><h3>Phòng Sinh học</h3><p>Mô phỏng quá trình chậm hoặc ở mức tế bào: quang hợp, nguyên phân. App cho đổi một yếu tố môi trường; video không tái dựng cảnh mổ.</p></div>
-  </div>
-  <div class="callout warn"><strong>Học sinh thiếu thiết bị hoặc thiếu mạng</strong><p>Chạy app trên một máy nối máy chiếu, cả lớp ghi phiếu giấy; video tải về phát cục bộ; lớp thiếu điện thoại thì dùng thẻ A, B, C, D.</p></div>
+<h2>7. Phân hóa theo môn và theo học sinh</h2>
+<div class="grid c3">
+<div class="card"><h3>Phòng Vật lí</h3><p>Ưu tiên app vì nhiều đại lượng đo được; video cho cái khó nhìn như trường, cảm ứng.</p></div>
+<div class="card"><h3>Phòng Hóa học</h3><p>Ưu tiên video cho phản ứng có khí độc, tỏa nhiệt; hiện phương trình đã cân bằng, ghi rõ màu khói là phóng đại.</p></div>
+<div class="card"><h3>Phòng Sinh học</h3><p>Mô phỏng quá trình chậm hoặc ở mức tế bào; app cho đổi một yếu tố môi trường; không tái dựng cảnh mổ.</p></div>
+</div>
+<div class="callout warn"><strong>Học sinh thiếu thiết bị hoặc thiếu mạng</strong><p>Chạy app trên một máy nối máy chiếu, cả lớp ghi phiếu giấy; video tải về phát cục bộ.</p></div>
 </section>
 
 <section class="band" id="rubrik">
-  <h2>8. Rubrik chấm tại lớp</h2>
-  <div class="table-scroll"><table>
-    <thead><tr><th>Tiêu chí</th><th>Mức 3 · Đạt</th><th>Mức 2 · Cần sửa</th><th>Mức 1 · Chưa đạt</th></tr></thead>
-    <tbody>
-      <tr><td>Độ đúng khoa học</td><td>Số liệu và chiều biến đổi khớp tài liệu gốc, có mốc trang.</td><td>Chưa đối chiếu tài liệu, đại lượng lệch không nêu lý do.</td><td>Số liệu AI tự thêm, mô tả sai bản chất.</td></tr>
-      <tr><td>An toàn và giới hạn</td><td>Slide nêu ai được làm, nguy cơ gì, mô hình bỏ qua gì.</td><td>Nhắc an toàn chung chung, không nêu ngưỡng nguy hiểm.</td><td>Không ghi giới hạn; học sinh bắt chước làm thật.</td></tr>
-      <tr><td>App chạy offline</td><td>Mất mạng vẫn đổi tham số, cập nhật đồ thị, có khối ghi công thức.</td><td>Còn phụ thuộc thư viện ngoài, đồ thị không theo thanh trượt.</td><td>Lỗi khi mở, không ghi mô hình tính.</td></tr>
-      <tr><td>Phiếu 4C có sản phẩm học sinh</td><td>Đủ bốn hoạt động, mỗi hoạt động có sản phẩm dự kiến.</td><td>Chưa có hoạt động nào học sinh viết ra sản phẩm.</td><td>Chỉ liệt kê hoạt động của giáo viên.</td></tr>
-    </tbody>
-  </table></div>
-  <p class="note-src">Rubrik tổng hợp và phiếu tự kiểm ở <a href="rubrik.html">trang Rubrik</a>.</p>
+<h2>8. Rubrik chấm tại lớp</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>Tiêu chí</th><th>Mức 3 · Đạt</th><th>Mức 2 · Cần sửa</th><th>Mức 1 · Chưa đạt</th></tr></thead>
+<tr><td>Độ đúng khoa học</td><td>Số liệu và chiều biến đổi khớp tài liệu.</td><td>Chưa đối chiếu; lệch số liệu không nêu lý do.</td><td>AI tự thêm số liệu, sai bản chất.</td></tr>
+<tr><td>An toàn và giới hạn</td><td>Nêu ai được làm, nguy cơ, mô hình bỏ qua gì.</td><td>An toàn chung chung, thiếu ngưỡng nguy hiểm.</td><td>Không ghi giới hạn; học sinh bắt chước làm thật.</td></tr>
+<tr><td>App chạy offline</td><td>Mất mạng vẫn đổi tham số, vẽ lại đồ thị, hiện công thức.</td><td>Còn thư viện ngoài; đồ thị không theo thanh trượt.</td><td>Lỗi khi mở, không ghi mô hình tính.</td></tr>
+<tr><td>Phiếu 4C có sản phẩm học sinh</td><td>Đủ bốn hoạt động, mỗi hoạt động có sản phẩm.</td><td>Chưa hoạt động nào cho ra sản phẩm.</td><td>Chỉ liệt kê hoạt động của giáo viên.</td></tr>
+</table></div>
+<p class="note-src">Rubrik tổng hợp ở <a href="rubrik.html">trang Rubrik</a>.</p>
 </section>
 
 <section class="band" id="offline">
-  <h2>9. Phương án khi mất mạng hoặc không có tài khoản</h2>
-  <ul class="check">
-    <li>Bảng thiết kế thí nghiệm ảo: điền tay trên mẫu in ở <a href="phieu-bai-tap.html">trang phiếu bài tập</a>, nhập lại sau.</li>
-    <li>Không có tài khoản AI Studio: dùng tệp HTML mẫu trên USB, chỉ sửa công thức, khoảng giá trị, nhãn.</li>
-    <li>Không có Veo: ghép ảnh chụp thí nghiệm thật của trường thành chuỗi có chú thích, dùng hiệu ứng Ken Burns.</li>
-    <li>Một máy tính, một tài khoản: làm theo cặp, một người thao tác, một người ghi nguyên văn câu lệnh.</li>
-  </ul>
+<h2>9. Phương án khi mất mạng hoặc không có tài khoản</h2>
+<ul class="check">
+<li>Không vào được NotebookLM: điền tay bảng thiết kế trên mẫu in ở <a href="phieu-bai-tap.html">trang phiếu bài tập</a>.</li>
+<li>Không có AI Studio: dùng tệp HTML mẫu trên USB, chỉ sửa công thức, khoảng giá trị, nhãn.</li>
+<li>Không có Veo: ghép ảnh thí nghiệm thật của trường thành chuỗi có chú thích, hiệu ứng Ken Burns.</li>
+<li>Một máy tính, một tài khoản: làm theo cặp, một người thao tác, một người ghi câu lệnh.</li>
+</ul>
 </section>
 
 <div class="pager">
