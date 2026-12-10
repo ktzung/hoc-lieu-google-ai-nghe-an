@@ -52,6 +52,8 @@ Riêng `cau-lenh.html` và `cau-lenh.txt` **không sửa tay**: câu lệnh nằ
 
 ## GitHub Pages
 
-Repo này publish nguyên trạng thư mục gốc (không có thư mục `docs/` riêng, không có bước build),
-cài Pages từ nhánh `main` ở thư mục gốc. Trang chạy được cả khi mở từ file cục bộ lẫn từ Pages,
-nhờ toàn bộ liên kết là tương đối.
+Bản live: <https://ktzung.github.io/hoc-lieu-google-ai-nghe-an/>
+
+Repo publish nguyên trạng thư mục gốc (`build_type: legacy`, nguồn nhánh `main` thư mục `/`), không có
+thư mục `docs/` riêng và không có bước build. Trang chạy được cả khi mở từ file cục bộ lẫn từ Pages,
+nhờ toàn bộ liên kết là tương đối và không có tài nguyên ngoài.
