@@ -52,6 +52,8 @@ for (const f of pages) {
   const soPrompt = (s.match(/<div class="prompt">/g) || []).length;
   const soCopy = (s.match(/class="copy"/g) || []).length;
   assert.equal(soPrompt, soCopy, f + ": số khối câu lệnh (" + soPrompt + ") khác số nút Sao chép (" + soCopy + ")");
+  const soNhan = (s.match(/<p class="p-meta">/g) || []).length;
+  assert.equal(soPrompt, soNhan, f + ": số khối câu lệnh (" + soPrompt + ") khác số nhãn Căn cứ (" + soNhan + ")");
 
   for (const a of s.matchAll(/<a href="#([^"]+)"/g)) {
     assert.ok(new RegExp('id="' + a[1] + '"').test(s), f + ": mục lục trỏ tới neo không có: #" + a[1]);
@@ -72,7 +74,7 @@ const css = readFileSync(join(root, "assets/site.css"), "utf8");
 const js = readFileSync(join(root, "assets/site.js"), "utf8");
 assert.ok(!/@import\s+url|https?:\/\//.test(css), "site.css tham chiếu tài nguyên ngoài");
 assert.ok(!/https?:\/\//.test(js), "site.js gọi ra ngoài");
-for (const cls of ["band", "card", "prompt", "copy", "steps", "check", "pill", "toc", "pager", "kicker", "cta", "f-btn", "lib"]) {
+for (const cls of ["band", "card", "prompt", "copy", "steps", "check", "pill", "toc", "pager", "kicker", "cta", "f-btn", "lib", "p-meta"]) {
   assert.ok(css.includes("." + cls), "site.css thiếu định nghĩa ." + cls + " đang được trang dùng");
 }
 
