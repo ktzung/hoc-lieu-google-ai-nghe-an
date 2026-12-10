@@ -30,6 +30,9 @@ SAU BẢNG, VIẾT THÊM:
 
 RÀNG BUỘC: tổng phút đúng bằng thời lượng tôi cho; không hoạt động nào chỉ có nghe và chép; nếu thiếu dữ liệu thì dừng lại hỏi tôi, không tự sáng tác.
 
+* Căn cứ Tên mô hình 4C lấy theo Thông báo của Sở; cột ánh xạ bốn hoạt động theo khung kế hoạch bài dạy tại Phụ lục IV Công văn 5512/BGDĐT-GDTrH — bảng đối chiếu ở mục 1 trang Căn cứ.
+* Độ tin cậy Khuôn do nhóm soạn, đã dò từng cột với mẫu giáo án nhưng chưa nghiệm thu ở một tiết học thật. Dữ liệu nhạy nhất là yêu cầu cần đạt: phải dán nguyên văn từ phân phối chương trình của trường mình, vì đây là chỗ AI chép ngược cấp lớp và tự đặt tên bài.
+
 ----------------------------------------------------------------------
 
 === Dùng chung · Apps Script · Chuyển dàn ý 4C đã duyệt thành Google Slides ===
@@ -117,6 +120,9 @@ function tongPhut(danY) {
   return t;
 }
 
+* Căn cứ Không xuất phát từ văn bản nào — đây là khuôn kỹ thuật để chuyển dàn ý đã duyệt thành slide.
+* Độ tin cậy Mã viết theo dịch vụ SlidesApp đang có nhưng chưa chạy trên tài khoản Google của thầy/cô; hai chỗ hay vấp là quyền truy cập ở lần Run đầu tiên và dấu tiếng Việt trong tên biến. Script chỉ tạo tệp slide mới, không sửa tệp đang dùng, nên chạy hỏng không mất hồ sơ.
+
 ----------------------------------------------------------------------
 
 === Cán bộ quản lý · Câu lệnh a · Khung kế hoạch năm học, báo cáo sơ kết ===
@@ -128,6 +134,9 @@ DỮ LIỆU, nguồn duy nhất được dùng: [dán số liệu rút gọn: s�
 NHIỆM VỤ: Đủ bảy khối: căn cứ ban hành, đặc điểm tình hình, mục tiêu, chỉ tiêu, nhiệm vụ và giải pháp, tổ chức thực hiện, phụ lục. Mỗi chỉ tiêu ghi tên, đơn vị đo, kỳ trước, đích, căn cứ; mỗi giải pháp ghi việc, sản phẩm, người phụ trách, mốc thời gian.
 
 RÀNG BUỘC: Không tự tạo số liệu, thiếu thì ghi [khảo sát bổ sung]. Không nêu tên, số, ngày tháng của văn bản pháp quy hay văn bản chỉ đạo nếu tôi không dán nguyên văn; thiếu nguồn thì ghi [cần đối chiếu văn bản hiện hành]. Không viết phần thể thức. Cuối đoạn có số liệu ghi tên tệp và cột nguồn.
+
+* Căn cứ Bảy khối bố cục theo tập quán soạn văn bản quản lý ở trường phổ thông, không phải mẫu in trong văn bản nào; thể thức và thẩm quyền ký do nhà trường chịu trách nhiệm.
+* Độ tin cậy Khung nội dung dùng được ngay, số liệu thì không: ràng buộc "thiếu thì ghi [khảo sát bổ sung]" bắt buộc giữ nguyên. Một con số sai trong kế hoạch năm học là phải đính chính cả văn bản, nên mọi số đều phải truy lại tên tệp nguồn ở cột cuối.
 
 ----------------------------------------------------------------------
 
@@ -145,6 +154,9 @@ NHIỆM VỤ:
 
 RÀNG BUỘC: Chỉ dùng dịch vụ Google có sẵn, không thư viện ngoài, không khóa API. Bảng không chứa họ tên đầy đủ, ngày sinh, số điện thoại, số định danh của giáo viên và học sinh; định danh bằng cột mã. Không ghi đè dữ liệu gốc mà ghi sang trang Luu kèm thời gian.
 
+* Căn cứ Khuôn kỹ thuật Apps Script; ràng buộc dữ liệu cá nhân do nhóm soạn theo nguyên tắc tối thiểu hoá, không dẫn một điều khoản cụ thể nào.
+* Độ tin cậy Chưa chạy thử trên bảng nào — bước đặt trigger hằng ngày và quyền tạo lịch là hai phần dễ hỏng nhất. Thiết kế an toàn ở chỗ thư nhắc chỉ được soạn ra trang ThuNhac để người quản lý bấm gửi, tiện ích không tự gửi mail.
+
 ----------------------------------------------------------------------
 
 === Cán bộ quản lý · Câu lệnh c · Khung slide điều hành dựng từ bảng KPI ===
@@ -160,6 +172,9 @@ NHIỆM VỤ:
 4) Liệt kê số liệu thiếu và câu hỏi phải xác minh trước khi trình.
 
 RÀNG BUỘC: Chỉ dùng số liệu tôi dán; không nội suy, không ngoại suy xu hướng, không làm tròn theo hướng có lợi, không đổi đơn vị. Mọi số liệu kèm kỳ báo cáo và cột nguồn. Không nêu tên giáo viên, học sinh, đơn vị bạn; không đề xuất nhân sự, thi đua cá nhân, tài chính.
+
+* Căn cứ Bảng KPI dùng mã chỉ báo là ký hiệu quy ước của tài liệu bồi dưỡng, không phải mã in trong văn bản — xem mục 4 trang Căn cứ.
+* Độ tin cậy Cách chọn loại biểu đồ theo câu hỏi quản trị thì áp dụng được ngay; phần còn lại chỉ tin được đúng bằng bảng dán vào. Không nội suy, không làm tròn có lợi, thiếu cột nguồn hoặc kỳ báo cáo thì chưa trình hội đồng.
 
 ----------------------------------------------------------------------
 
@@ -180,6 +195,9 @@ NHIỆM VỤ, trả về đúng bảy mục:
 
 RÀNG BUỘC: Không tự thêm nội dung, không suy đoán ý người nói, không viết câu các đại biểu nhất trí nếu dữ liệu không nói vậy. Không tự điền số hiệu văn bản hay tên căn cứ pháp lý. Đầu bản nháp ghi: Bản nháp do công cụ tạo, thư ký rà soát, chủ tọa ký duyệt trước khi phát hành.
 
+* Căn cứ Không có căn cứ pháp lý cho bản nháp — biên bản chỉ có giá trị khi thư ký rà soát và chủ tọa ký.
+* Độ tin cậy Thấp nhất trong bốn câu lệnh của nhóm này: bản chuyển lời từ tệp ghi âm hay nhận dạng sai tên riêng, chức danh và con số. Mục 7 (danh sách nghi vấn) là chỗ phải nghe lại từng điểm; tuyệt đối không phát hành nguyên bản nháp.
+
 ----------------------------------------------------------------------
 
 === Ngữ văn · Câu lệnh 1 · Kịch bản 4C cho một tiết Ngữ văn ===
@@ -191,7 +209,7 @@ DỮ LIỆU TÔI CUNG CẤP (bắt buộc bám sát, không tự thêm chi tiế
 - Yêu cầu cần đạt của tiết, nguyên văn từ phân phối chương trình: [dán]
 - Học sinh của tôi: [mô tả thật: sĩ số, trình độ, điểm yếu phổ biến]
 
-NHIỆM VỤ: Lập kịch bản tiết học theo mô hình 4C (Khởi động – Hình thành kiến thức – Luyện tập – Vận dụng).
+NHIỆM VỤ: Lập kịch bản tiết học theo mô hình 4C (Challenge – Construct – Apply – Communicate, tương ứng bốn hoạt động Mở đầu – Hình thành kiến thức mới – Luyện tập – Vận dụng trong mẫu giáo án).
 Mỗi hoạt động ghi đủ 5 dòng:
 1) Tên hoạt động và thời lượng phút;
 2) Việc của giáo viên;
@@ -204,6 +222,9 @@ RÀNG BUỘC:
 - Ít nhất một hoạt động học sinh nói hoặc viết ra sản phẩm cụ thể; không chấp nhận hoạt động chỉ nghe.
 - Sau kịch bản, liệt kê riêng: 3 chi tiết nghệ thuật cần hỏi học sinh và 2 câu hỏi dễ gây tranh luận.
 - Đánh dấu những chỗ bạn suy đoán ngoài dữ liệu tôi đưa bằng chữ [cần kiểm chứng].
+
+* Căn cứ Bốn hoạt động theo khung kế hoạch bài dạy tại Phụ lục IV Công văn 5512/BGDĐT-GDTrH; mức độ cần đạt lấy từ chương trình môn Ngữ văn — xem mục 5 trang Căn cứ.
+* Độ tin cậy Phụ thuộc vào đoạn trích thầy/cô dán: công cụ chỉ sắp xếp những gì có trong văn bản, không biết bản sách nào đang dùng. Trước khi vào lớp, đọc lại mọi chỗ bị đánh dấu [cần kiểm chứng] và đối chiếu chi tiết nghệ thuật với đúng bản sách của trường.
 
 ----------------------------------------------------------------------
 
@@ -223,6 +244,9 @@ Kèm mỗi phương án:
 - 3 điều phải kiểm tra sau khi tạo (độ đúng lịch sử, chữ viết xuất hiện trong khung hình, khuôn mặt bị méo);
 - 1 câu hỏi dành cho học sinh sau khi xem;
 - cảnh báo nếu mô tả dễ sinh chi tiết sai lệch so với văn bản.
+
+* Căn cứ Veo 3 nằm trong danh mục công cụ Thông báo nêu; giới hạn về bạo lực và chân dung tác giả thật do nhóm soạn bổ sung, không lấy từ văn bản.
+* Độ tin cậy Video là sản phẩm hư cấu, không phải tư liệu lịch sử. Hai chỗ hỏng nhiều nhất là chữ lạ xuất hiện trong khung hình và khuôn mặt bị méo; phải soát ba điều đã nêu rồi mới chiếu cho học sinh.
 
 ----------------------------------------------------------------------
 
@@ -245,6 +269,9 @@ RÀNG BUỘC KỸ THUẬT:
 - Mở bằng đúp chuột là chạy, không cần máy chủ.
 - Không dùng alert(); mọi phản hồi hiển thị trong trang.
 - Nếu thiếu dữ liệu ở ngân hàng câu hỏi, dừng lại và hỏi tôi bổ sung, không tự sáng tác câu hỏi.
+
+* Căn cứ Không dựa văn bản nào; đây là khuôn sản phẩm công nghệ cho yêu cầu "trò chơi học tập" của Thông báo.
+* Độ tin cậy Đáp án và căn cứ từng câu là của thầy/cô, công cụ chỉ dựng giao diện, nên rủi ro nằm ở ngân hàng câu hỏi chưa chuẩn chứ không ở mã. Phải mở tệp bằng đúp chuột trên đúng máy dùng ở lớp, tự chơi hết một vòng và đối chiếu phần chú thích cuối tệp.
 
 ----------------------------------------------------------------------
 
@@ -271,6 +298,9 @@ KIỂM CHỨNG BẮT BUỘC:
 - Liệt kê mục "Sai sót thường gặp khi AI sinh đề": đáp án sai do tính nhầm, đề vô nghiệm, hai phương án trùng giá trị, hình vẽ không khớp số liệu, dữ liệu bịa đặt; kèm cách phát hiện mỗi loại trong 30 giây.
 - KHÔNG tự sáng tác dữ liệu đề, số liệu thống kê hay tình huống thực tế. Thiếu dữ liệu thì dừng lại hỏi tôi, không tự điền.
 
+* Căn cứ Bốn mức nhận biết – thông hiểu – vận dụng – vận dụng cao theo hướng dẫn kiểm tra, đánh giá tại Công văn 5512/BGDĐT-GDTrH; yêu cầu xây đề trên ma trận và bản đặc tả nằm trong Thông tư 22/2021/TT-BGDĐT — xem mục 5 trang Căn cứ.
+* Độ tin cậy Chưa làm xong phần KIỂM CHỨNG BẮT BUỘC thì chưa được dùng: đáp án tính nhầm và đề vô nghiệm là hai lỗi phổ biến nhất của đề do AI sinh. Muốn lấy làm điểm định kỳ chính thức, xem thêm giới hạn ở mục kiểm chứng trang Toán.
+
 ----------------------------------------------------------------------
 
 === Toán · Câu lệnh 2 · Nhập đề vào Google Forms tự chấm ===
@@ -288,6 +318,9 @@ NHIỆM VỤ: trả lời dạng thao tác, nêu đúng tên mục trong giao di
 RÀNG BUỘC:
 - Không nêu tính năng không có trong Google Forms của tài khoản cá nhân. Nếu cần tài khoản trường quản lý hoặc tiện ích bên thứ ba thì báo ngay, kèm cách thay thế.
 - Không tự thêm câu hỏi, không tự đổi thang điểm; thiếu đáp án hoặc điểm thì hỏi lại tôi, không tự sáng tác.
+
+* Căn cứ Điều kiện để kết quả trên máy tính được dùng làm điểm kiểm tra định kỳ theo Thông tư 89/2026/TT-BGDĐT — xem mục 1 trang Căn cứ.
+* Độ tin cậy Tên mục trong giao diện Google đổi theo thời gian, vì vậy phải mở một form thật để đối chiếu từng bước thay vì tin câu trả lời. Luyện tập và tự chấm thì làm ngay; lấy làm điểm chính thức thì cần quy trình trường, phương án dự phòng, và với lớp 9 vẫn phải theo đề chung của Sở ở những môn Sở ra đề.
 
 ----------------------------------------------------------------------
 
@@ -314,37 +347,49 @@ RÀNG BUỘC:
 - Hình đúng bản chất toán học: góc vuông đúng 90 độ, tam giác đều có ba cạnh bằng nhau thật, không vẽ minh họa lệch số liệu.
 - Không tự chọn số khi dữ liệu thiếu; hỏi lại tôi trước. Không dùng alert().
 
+* Căn cứ Khuôn kỹ thuật cho hồ sơ in và trang hình học động, không dẫn chiếu văn bản nào.
+* Độ tin cậy Hình TikZ dựng từ tọa độ tính ra dữ liệu đã cho nên khớp số liệu hơn ảnh minh họa, nhưng góc và tỉ lệ vẫn phải đo lại trên bản in thử A4. Bảng tọa độ kèm cuối tệp là để thầy/cô đối chiếu, không phải để tin.
+
 ----------------------------------------------------------------------
 
 === KHTN · Câu lệnh 1 · Trích hiện tượng, điều kiện ===
 
-Chuẩn bị tiết [Vật lí] lớp [10] có thí nghiệm. Nguồn duy nhất: [dán đoạn sách đang dạy].
+Chuẩn bị tiết [Khoa học tự nhiên] lớp [8] có thí nghiệm. Nguồn duy nhất: [dán đoạn sách đang dạy].
 
 Lập bảng 5 cột: hiện tượng phải quan sát; điều kiện (dụng cụ, hóa chất, đại lượng giữ nguyên và thay đổi); kết quả phải xuất hiện; yếu tố nguy hiểm (chất độc, áp suất, nguồn điện, lửa trần); số trang.
 
 Ràng buộc: không tự thêm con số, không bịa hiện tượng; chỗ thiếu ghi "không có trong tài liệu" rồi hỏi lại tôi. Chọn 2 hiện tượng làm video, 1 quá trình làm app.
 
+* Căn cứ Yêu cầu về thí nghiệm, thực hành nêu trong Thông báo; ngữ liệu duy nhất là đoạn sách đang dạy do thầy/cô dán.
+* Độ tin cậy Cột yếu tố nguy hiểm phải được tổ chuyên môn hoặc phụ trách thiết bị duyệt lại: công cụ liệt kê theo chữ trong sách, không biết hoá chất và dụng cụ thật của trường có hay không.
+
 ----------------------------------------------------------------------
 
 === KHTN · Câu lệnh 2 · Mô tả cảnh Veo 3 ===
 
-Viết 2 phương án mô tả video 6–8 giây cho tiết [tên bài], lớp [10]. Dữ liệu: bảng bước 1; dụng cụ trong khung hình [liệt kê].
+Viết 2 phương án mô tả video 6–8 giây cho tiết [tên bài], lớp [6/7/8/9]. Dữ liệu: bảng bước 1; dụng cụ trong khung hình [liệt kê].
 
 Mỗi phương án đủ 4 lớp: bối cảnh, dụng cụ; đối tượng biến đổi đúng chiều thời gian; chuyển động máy quay, đoạn quay chậm; chú thích đại lượng, đơn vị.
 
 An toàn in cuối phương án: video KHÔNG thay thí nghiệm thật khi có hóa chất độc, áp suất cao, nguồn điện trên 24 V, lửa trần, mẫu vật sống; nếu vậy thêm câu "Thí nghiệm thật chỉ do giáo viên biểu diễn, có tủ hút và kính bảo hộ."; nêu rõ phần phóng đại.
 
+* Căn cứ Veo 3 do Thông báo nêu tên; các dòng cảnh báo an toàn do nhóm soạn.
+* Độ tin cậy Video mô phỏng dễ sai chiều biến đổi và sai thứ tự thời gian. Chiếu thử, tự viết lại kết quả thấy trên màn hình rồi mới dùng; không thay thí nghiệm thật khi có hoá chất độc, áp suất cao, nguồn điện trên 24 V, lửa trần hoặc mẫu vật sống.
+
 ----------------------------------------------------------------------
 
 === KHTN · Câu lệnh 3 · App mô phỏng một tệp HTML ===
 
-Tạo MỘT tệp HTML hoàn chỉnh (CSS, JavaScript cùng tệp, không thư viện ngoài, chạy không cần Internet) mô phỏng [tên hiện tượng], lớp [10].
+Tạo MỘT tệp HTML hoàn chỉnh (CSS, JavaScript cùng tệp, không thư viện ngoài, chạy không cần Internet) mô phỏng [tên hiện tượng], lớp [6/7/8/9].
 
 Ghi nguyên văn trên giao diện để giáo viên kiểm chứng: phương trình [s = (1/2)·g·t², v = g·t]; khoảng giá trị [g 1,6–24,8; t 0–5]; ngầm định [bỏ qua lực cản]; hộp "Giới hạn mô hình".
 
 Chức năng: thanh trượt đổi [đại lượng 1], ô nhập [đại lượng 2], kéo là hình, đồ thị, số liệu đổi ngay.
 
 Ràng buộc: đúp chuột là chạy, không máy chủ, không tràn ngang ở 360 px. Thiếu dữ liệu thì dừng lại hỏi tôi, không tự sáng tác hằng số.
+
+* Căn cứ Khuôn kỹ thuật; phương trình và khoảng giá trị viết trong câu lệnh chỉ là ví dụ, thầy/cô thay bằng nội dung bài mình đang dạy.
+* Độ tin cậy Trang mô phỏng chỉ đáng tin sau khi đã thay hằng số thật và kiểm tra hai cặp giá trị đối chiếu ở cuối tệp. Mô hình bỏ qua lực cản, hiệu số trên màn hình không phải số thực đo — nói rõ giới hạn đó trước khi cho học sinh kéo thanh trượt.
 
 ----------------------------------------------------------------------
 
@@ -356,6 +401,9 @@ CÂU HỎI: [mốc thời gian] · [vị trí, phân bố] · [con số kèm nă
 
 RÀNG BUỘC: chỉ kết luận từ tài liệu trong sổ; thiếu thì viết "Không tìm thấy trong nguồn", không đoán, không lấy số gần đúng; số liệu kèm cơ quan phát hành và năm; địa danh, thuật ngữ nguyên văn kèm năm nguồn; cuối trả lời liệt kê chỗ phải đối chiếu bản gốc.
 
+* Căn cứ NotebookLM do Thông báo nêu tên; nguyên tắc chỉ kết luận từ tài liệu đã nạp là cách làm Grounded AI — xem mục thực hành trang KHXH.
+* Độ tin cậy Cao nhất trong bộ này vì mốc nguồn trỏ đúng đoạn trong tệp đã nạp, kiểm lại được trong 30 giây. Rủi ro còn lại nằm ở khâu nạp: tên tệp bị cắt, thiếu trang, nạp bản số liệu năm cũ — vì vậy dòng liệt kê chỗ phải đối chiếu bản gốc là bắt buộc đọc trước khi lên lớp.
+
 ----------------------------------------------------------------------
 
 === KHXH · Câu lệnh 2 · Mô tả cảnh Veo 3 dựng bối cảnh lịch sử ===
@@ -365,6 +413,9 @@ Viết 2 phương án mô tả video 6–8 giây dựng bối cảnh tiết [tê
 RANH GIỚI: không tái dựng nhân vật lịch sử có thật theo lối phóng tác về tên, khuôn mặt, cử chỉ, phát ngôn; chỉ dùng nhân vật hư cấu. Không vẽ bản đồ, biên giới, cột mốc, chủ quyền — nội dung này chỉ lấy từ atlát in. Không giả ảnh tư liệu gốc, không tên cơ quan báo chí; chữ trong khung hình phải ghi rõ minh họa hư cấu. Trang phục, phương tiện đúng giai đoạn theo [dán mô tả nguồn].
 
 Mỗi phương án là một đoạn liền mạch, đủ 4 lớp: thời gian, địa điểm; nhân vật, trang phục, đạo cụ; chuyển động máy quay; ánh sáng, tốc độ. Kèm 3 điểm soát (chi tiết hiện đại lạc vào, chữ lạ, mặt và tay méo), 1 câu hỏi cho học sinh, nhãn "Hình ảnh do AI tạo, minh họa kịch bản giảng dạy".
+
+* Căn cứ Ranh giới về nhân vật lịch sử, bản đồ và ảnh tư liệu là quy tắc do nhóm soạn để hạn chế sai lệch; chưa đối chiếu với một văn bản cụ thể nào nên ghi ở mục 7 trang Căn cứ.
+* Độ tin cậy Toàn bộ khung hình là hư cấu nên phải giữ nhãn "Hình ảnh do AI tạo" trong lời dẫn. Nội dung lãnh thổ, mốc chủ quyền chỉ lấy từ atlát in, không lấy từ video.
 
 ----------------------------------------------------------------------
 
@@ -377,6 +428,9 @@ PHIẾU: 8 câu ba mức nhận biết, thông hiểu, vận dụng, tối đa 4
 TÌNH HUỐNG: hư cấu 5–7 dòng, một mâu thuẫn pháp lí, không bạo lực; đáp án ba phần kết luận, lý do, căn cứ. Căn cứ ghi tên văn bản, số điều dẫn chiếu, nội dung cốt lõi, ngày tra; chưa chắc thì ghi "cần tra bản đang hiệu lực", không đoán số điều. Đầu phiếu ghi: "Tình huống xây dựng cho mục đích giảng dạy, không phải tư vấn pháp lý."
 
 RÀNG BUỘC: không bịa tên văn bản, số điều, mốc thời gian, số liệu; thiếu dữ liệu thì ghi "Thiếu nguồn: cần nạp [loại văn bản]" rồi hỏi lại; không dùng phát ngôn suy đoán của nhân vật lịch sử có thật.
+
+* Căn cứ Phiếu dùng ba mức nhận biết – thông hiểu – vận dụng; đề kiểm tra định kỳ môn khác trong bộ này dùng bốn mức theo Công văn 5512/BGDĐT-GDTrH — xem trang Toán. Tình huống là sản phẩm giảng dạy, không phải tư vấn pháp lý.
+* Độ tin cậy Yếu nhất ở dòng căn cứ pháp lý: tên văn bản và số điều phải tra bản đang hiệu lực tại thời điểm dạy. Chưa chắc thì để trống và ghi "cần tra bản đang hiệu lực", không đoán số điều.
 
 ----------------------------------------------------------------------
 

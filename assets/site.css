@@ -70,6 +70,9 @@ ol.steps p{margin:4px 0;font-size:14.5px}
 .prompt header b{font-size:14px}
 .prompt pre{margin:0;padding:14px 16px;white-space:pre-wrap;word-break:break-word;font:13.5px/1.7 var(--mono);background:#fff;max-height:none}
 button.copy{border:1px solid var(--green);background:#fff;color:var(--green);border-radius:8px;padding:5px 11px;font-size:12.5px;cursor:pointer;font-family:inherit;white-space:nowrap}
+.p-meta{margin:0;padding:10px 16px 12px;border-top:1px dashed var(--line);background:#fbfdfb;font-size:12.8px;line-height:1.62;color:var(--muted)}
+.p-meta b{color:var(--green);font-weight:700}
+.p-meta a{color:var(--blue)}
 button.copy:hover{background:var(--green);color:#fff}
 button.copy[data-state="done"]{background:var(--ok);border-color:var(--ok);color:#fff}
 button.copy[data-state="fail"]{background:var(--warn);border-color:var(--warn);color:#fff}
@@ -139,4 +142,6 @@ kbd{font-family:var(--mono);font-size:.85em;border:1px solid var(--line);border-
   details{page-break-inside:avoid}
   details:not([open])>summary::before{content:""}
   a{color:#000;text-decoration:none}
+  .p-meta{border-top:1pt dashed #666;background:#fff;color:#000;page-break-inside:avoid}
+  .p-meta b{color:#000}
 }

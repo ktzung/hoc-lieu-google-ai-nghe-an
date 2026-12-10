@@ -53,7 +53,7 @@
     <thead><tr><th>Chặng</th><th>Công cụ</th><th>Đầu ra</th><th>Thời lượng gợi ý</th></tr></thead>
     <tbody>
       <tr><td>1. Đầu vào thật</td><td>Google Drive, NotebookLM</td><td>Bộ ngữ liệu của tiết học kèm nguồn</td><td>20 phút</td></tr>
-      <tr><td>2. Dàn ý 4C</td><td>Gemini, Google AI Studio</td><td>Kịch bản 4 hoạt động, mỗi hoạt động 5 dòng</td><td>25 phút</td></tr>
+      <tr><td>2. Dàn ý 4C</td><td>Gemini, Google AI Studio</td><td>Kịch bản 4 hoạt động, mỗi hoạt động 6 cột</td><td>25 phút</td></tr>
       <tr><td>3. Người duyệt <span class="pill orange">Người quyết</span></td><td>Google Docs</td><td>Bản dàn ý đã sửa, đánh dấu chỗ AI sai</td><td>20 phút</td></tr>
       <tr><td>4. Xuất slide</td><td>Google AI Studio, Apps Script</td><td>12–16 trang Google Slides có ghi chú giảng viên</td><td>35 phút</td></tr>
       <tr><td>5. Nhúng tương tác <span class="pill orange">Người quyết</span></td><td>Slides, Forms, Veo 3, AI Studio</td><td>Video, câu hỏi tức thời, trò chơi hoặc phiếu</td><td>50 phút</td></tr>
@@ -74,7 +74,7 @@
 
 <section class="band" id="chang-2">
   <h2>Chặng 2 · Dàn ý kịch bản sư phạm theo mô hình 4C</h2>
-  <p>Bốn chữ C: <b>Challenge</b> mở vấn đề, <b>Construct</b> hình thành kiến thức, <b>Apply</b> luyện tập, <b>Communicate</b> trình bày và vận dụng. Mỗi hoạt động phải ghi đủ năm dòng: tên và thời lượng, việc của giáo viên, việc của học sinh kèm sản phẩm, dấu hiệu kiểm tra đạt, câu chuyển tiếp.</p>
+  <p>Bốn chữ C: <b>Challenge</b> mở vấn đề, <b>Construct</b> hình thành kiến thức, <b>Apply</b> luyện tập, <b>Communicate</b> trình bày và vận dụng. Mỗi hoạt động phải ghi đủ sáu cột: tên và thời lượng, hoạt động này thuộc bước nào trong mẫu giáo án trường đang dùng, việc của giáo viên, việc của học sinh kèm sản phẩm, dấu hiệu kiểm tra đạt, câu chuyển tiếp.</p>
   <div class="prompt">
     <header><b id="cl-4c">Câu lệnh khuôn · Dàn ý 4C dùng cho mọi môn</b><button class="copy" data-target="cl-4c-body">Sao chép</button></header>
     <pre id="cl-4c-body">Bạn là tổ trưởng chuyên môn đang duyệt giáo án. Hãy lập kịch bản tiết học theo mô hình 4C.
@@ -102,6 +102,7 @@ SAU BẢNG, VIẾT THÊM:
 - 1 phương án dạy khi mất điện hoặc mất mạng.
 
 RÀNG BUỘC: tổng phút đúng bằng thời lượng tôi cho; không hoạt động nào chỉ có nghe và chép; nếu thiếu dữ liệu thì dừng lại hỏi tôi, không tự sáng tác.</pre>
+  <p class="p-meta"><b>Căn cứ</b> Tên mô hình 4C lấy theo Thông báo của Sở; cột ánh xạ bốn hoạt động theo khung kế hoạch bài dạy tại Phụ lục IV Công văn 5512/BGDĐT-GDTrH — bảng đối chiếu ở <a href="can-cu.html#bon-vb">mục 1 trang Căn cứ</a>.<br><b>Độ tin cậy</b> Khuôn do nhóm soạn, đã dò từng cột với mẫu giáo án nhưng chưa nghiệm thu ở một tiết học thật. Dữ liệu nhạy nhất là yêu cầu cần đạt: phải dán nguyên văn từ phân phối chương trình của trường mình, vì đây là chỗ AI chép ngược cấp lớp và tự đặt tên bài.</p>
   </div>
   <div class="callout rule"><strong>Chạy câu lệnh ở đâu</strong><p>Gemini cho bản nhanh; Google AI Studio khi cần cửa sổ ngữ cảnh lớn (nguyên tệp đề, nhiều tài liệu) hoặc khi muốn lưu thành Gem dùng lại cho cả tổ. Cùng một câu lệnh nên chạy ở hai công cụ để thấy khác biệt, chọn bản tốt hơn.</p></div>
   <h3>Kịch bản 4C chép vào mẫu giáo án của trường như thế nào</h3>
@@ -227,6 +228,7 @@ function tongPhut(danY) {
   danY.hoatDong.forEach(function (hd) { t += hd.phut; });
   return t;
 }</pre>
+  <p class="p-meta"><b>Căn cứ</b> Không xuất phát từ văn bản nào — đây là khuôn kỹ thuật để chuyển dàn ý đã duyệt thành slide.<br><b>Độ tin cậy</b> Mã viết theo dịch vụ SlidesApp đang có nhưng chưa chạy trên tài khoản Google của thầy/cô; hai chỗ hay vấp là quyền truy cập ở lần Run đầu tiên và dấu tiếng Việt trong tên biến. Script chỉ tạo tệp slide mới, không sửa tệp đang dùng, nên chạy hỏng không mất hồ sơ.</p>
   </div>
   <div class="callout"><strong>Kiểm chặng này</strong><p>Không trang nào thân bài quá 40 chữ. Mọi trang có ghi chú giảng viên. Mở bản trình chiếu trên máy khác, không đăng nhập, vẫn xem được.</p></div>
 </section>

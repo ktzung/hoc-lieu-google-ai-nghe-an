@@ -39,6 +39,9 @@ Cần Node 18+. Không có dependency, không có bước cài đặt.
 
 - **Câu lệnh mẫu** luôn có chỗ `[dữ liệu thật]` bắt buộc điền, và giữ hai ràng buộc chống bịa:
   "đánh dấu [cần kiểm chứng] chỗ bạn suy đoán" và "nếu thiếu dữ liệu thì dừng lại hỏi tôi".
+- **Mọi khối câu lệnh phải có nhãn** `<p class="p-meta">` ngay sau `</pre>`, gồm đúng hai dòng *Căn cứ*
+  (dẫn văn bản nào, hoặc nói rõ không dựa văn bản nào) và *Độ tin cậy* (chỗ nào dùng được ngay, chỗ nào bắt
+  buộc kiểm lại). `build-kho-cau-lenh.mjs` và `kiem-tra.mjs` sẽ báo lỗi nếu thiếu hoặc lệch số lượng.
 - **Mã chỉ báo** TC1/TC2 và cách đánh số ATM1–ATM8 là *quy ước của tài liệu bồi dưỡng*, không phải mã do
   Bộ ban hành; mọi chỗ xuất hiện đều kèm nhãn đó. NC1 chưa xác định được nguồn — để trống và ghi rõ đang chờ.
 - **Số liệu trong sản phẩm mẫu** là ví dụ minh họa có nhãn; số liệu thật của trường do học viên điền.
