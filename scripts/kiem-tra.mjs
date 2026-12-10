@@ -1,0 +1,104 @@
+// Kiểm tra toàn bộ site trước khi phát hành. Chạy: node scripts/kiem-tra.mjs
+import {readFileSync, readdirSync, existsSync} from "node:fs";
+import {fileURLToPath} from "node:url";
+import {dirname, join} from "node:path";
+import assert from "node:assert/strict";
+
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+const pages = readdirSync(root).filter((f) => f.endsWith(".html")).sort();
+const CAN_CO = ["index.html", "chuan-bi.html", "quy-trinh-4c.html", "cbql.html", "ngu-van.html", "toan.html", "khtn.html", "khxh.html", "cau-lenh.html", "phieu-bai-tap.html", "rubrik.html", "can-cu.html"];
+for (const f of CAN_CO) assert.ok(pages.includes(f), "thiếu trang " + f);
+assert.ok(existsSync(join(root, "cau-lenh.txt")), "thiếu cau-lenh.txt — chạy node scripts/build-kho-cau-lenh.mjs");
+assert.ok(pages.length >= CAN_CO.length, "số trang ít bất thường: " + pages.length);
+
+const CJK = /[\u3000-\u30ff\u3400-\u9fff\uac00-\ud7af\uff00-\uffef]/;
+const NON_ASCII_LAT = /[āăâêôơưđĀĂÂÊÔƠƯĐ]/;
+let totalLinks = 0;
+const bao = [];
+
+for (const f of pages) {
+  const s = readFileSync(join(root, f), "utf8");
+
+  const cjk = s.match(new RegExp(CJK.source, "g"));
+  assert.ok(!cjk, f + ": còn " + (cjk || []).length + " ký tự CJK/fullwidth — sửa lại thành tiếng Việt");
+
+  assert.ok(/<link rel="icon" href="favicon\.svg">/.test(s), f + ': thiếu <link rel="icon" href="favicon.svg"> — trình duyệt sẽ đòi favicon.ico và báo 404');
+  assert.ok(/<html lang="vi">/.test(s), f + ": thiếu lang=\"vi\"");
+  assert.ok(/<meta charset="utf-8">/.test(s), f + ": thiếu khai báo charset");
+  assert.ok(/<meta name="viewport"/.test(s), f + ": thiếu viewport");
+  assert.ok(/<title>([^<]{10,})<\/title>/.test(s), f + ": title thiếu hoặc quá ngắn");
+  assert.ok(/<meta name="description" content="[^"]{40,}">/.test(s), f + ": meta description thiếu hoặc quá ngắn");
+
+  const ext = [...s.matchAll(/(?:src|href)="(?:https?:)?\/\/[^"]*"/g)];
+  assert.ok(ext.length === 0, f + ": có liên kết ra ngoài (" + ext.length + ") — site phải chạy offline: " + ext.map((m) => m[0]).join(" "));
+  assert.equal((s.match(/<script src="assets\/site\.js">/g) || []).length, 1, f + ": thiếu hoặc trùng script điều hướng");
+  assert.ok(/<link rel="stylesheet" href="assets\/site\.css">/.test(s), f + ": thiếu stylesheet nội bộ");
+
+  const nav = s.match(/<nav class="top">[\s\S]*?<\/nav>/);
+  assert.ok(nav, f + ": thiếu thanh điều hướng");
+  const navLinks = [...nav[0].matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
+  assert.equal(navLinks.length, 12, f + ": điều hướng phải có 12 liên kết, đang có " + navLinks.length);
+
+  const links = [...s.matchAll(/href="([^"#][^"]*?)(?:#[^"]*)?"/g)]
+    .map((m) => m[1])
+    .filter((h) => !/^(mailto:|tel:|javascript:)/.test(h));
+  const dead = [...new Set(links)].filter((h) => !existsSync(join(root, h)));
+  assert.ok(dead.length === 0, f + ": liên kết gãy → " + dead.join(", "));
+  totalLinks += links.length;
+
+  for (const b of s.matchAll(/<button class="copy" data-target="([^"]+)">/g)) {
+    assert.ok(new RegExp('id="' + b[1] + '"').test(s), f + ": nút Sao chép trỏ tới id không tồn tại: " + b[1]);
+  }
+  const soPrompt = (s.match(/<div class="prompt">/g) || []).length;
+  const soCopy = (s.match(/class="copy"/g) || []).length;
+  assert.equal(soPrompt, soCopy, f + ": số khối câu lệnh (" + soPrompt + ") khác số nút Sao chép (" + soCopy + ")");
+
+  for (const a of s.matchAll(/<a href="#([^"]+)"/g)) {
+    assert.ok(new RegExp('id="' + a[1] + '"').test(s), f + ": mục lục trỏ tới neo không có: #" + a[1]);
+  }
+  assert.ok(!/TODO|Lorem ipsum|\{\{|\[\.\.\.\]|chưa viết|placeholder/i.test(s), f + ": còn placeholder chưa viết xong");
+  assert.ok(!s.includes(String.fromCharCode(160)), f + ": có ký tự U+00A0 — dễ hỏng khi copy sang Word");
+
+  const ids = [...s.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]);
+  assert.equal(new Set(ids).size, ids.length, f + ": có id trùng nhau trong cùng một trang");
+
+  const emoji = s.match(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/gu);
+  assert.ok(!emoji, f + ": có emoji (" + (emoji || []).join("") + ") — bộ học liệu không dùng emoji");
+
+  if (!NON_ASCII_LAT.test(s)) bao.push(f + ": cảnh báo — không thấy ký tự có dấu tiếng Việt, kiểm tra lại encoding");
+}
+
+const css = readFileSync(join(root, "assets/site.css"), "utf8");
+const js = readFileSync(join(root, "assets/site.js"), "utf8");
+assert.ok(!/@import\s+url|https?:\/\//.test(css), "site.css tham chiếu tài nguyên ngoài");
+assert.ok(!/https?:\/\//.test(js), "site.js gọi ra ngoài");
+for (const cls of ["band", "card", "prompt", "copy", "steps", "check", "pill", "toc", "pager", "kicker", "cta", "f-btn", "lib"]) {
+  assert.ok(css.includes("." + cls), "site.css thiếu định nghĩa ." + cls + " đang được trang dùng");
+}
+
+const txt = join(root, "cau-lenh.txt");
+if (existsSync(txt)) {
+  const n = (readFileSync(txt, "utf8").match(/^=== /gm) || []).length;
+  assert.ok(n >= 12, "cau-lenh.txt chỉ có " + n + " câu lệnh");
+}
+
+// Mọi công cụ Thông báo nêu tên phải xuất hiện ở ít nhất một trang.
+const toanBo = pages.map((f) => readFileSync(join(root, f), "utf8")).join("\n");
+const dungTen = ["Gemini", "Google AI Studio", "NotebookLM", "Veo 3", "Canvas", "Gems", "AppSheet", "Forms", "Calendar", "Apps Script", "Gmail", "Docs", "Sheets", "Slides", "Drive", "Canva", "Claude", "ChatGPT", "4C"];
+const thieu = dungTen.filter((t) => !toanBo.toLowerCase().includes(t.toLowerCase()));
+assert.ok(thieu.length === 0, " Thông báo nêu nhưng học liệu chưa nhắc: " + thieu.join(", "));
+
+// Mỗi trang khối phải nêu đúng sản phẩm Phụ lục yêu cầu nộp.
+for (const [f, canCo] of [["cbql.html", ["Kế hoạch", "tiến độ", "biểu đồ"]], ["ngu-van.html", ["Veo 3", "trò chơi"]], ["toan.html", ["Forms", "LaTeX"]], ["khtn.html", ["mô phỏng", "4C"]], ["khxh.html", ["Grounded AI", "pháp luật"]]]) {
+  const s = readFileSync(join(root, f), "utf8");
+  const thieu = canCo.filter((t) => !s.toLowerCase().includes(t.toLowerCase()));
+  assert.ok(thieu.length === 0, f + ": thiếu nội dung bắt buộc của Phụ lục → " + thieu.join(", "));
+}
+// Bảng chỉ báo phải nói rõ NC1 chưa xác định được nguồn.
+const cancu = readFileSync(join(root, "can-cu.html"), "utf8");
+assert.ok(/NC1[\s\S]{0,400}(chưa|Không)/.test(cancu), "can-cu.html: chưa ghi rõ trạng thái NC1");
+assert.ok(/quy ước của tài liệu bồi dưỡng/.test(cancu), "can-cu.html: thiếu nhãn quy ước cho mã chỉ báo");
+
+console.log("PASS: " + pages.length + " trang · " + totalLinks + " liên nội bộ đều còn sống · 0 liên kết ngoài · 0 CJK · 0 emoji");
+console.log("PASS: site.css/site.js không gọi tài nguyên ngoài");
+if (bao.length) console.log("LƯU Ý:\n  " + bao.join("\n  "));

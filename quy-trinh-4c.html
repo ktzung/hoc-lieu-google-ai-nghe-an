@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quy trình 4C sang bài giảng trình chiếu · Học liệu Google &amp; AI Nghệ An 2026</title>
+<meta name="description" content="Đường ống khép kín: dàn ý kịch bản sư phạm 4C trên Gemini và Google AI Studio, xuất tự động sang Google Slides, nhúng câu hỏi tương tác và video, xuất PowerPoint.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Mục 3 của Thông báo · Dùng chung cho cả bốn khối môn</p>
+      <h2 class="page">Quy trình chuẩn: kịch bản 4C → slide → nhúng tương tác → PowerPoint</h2>
+      <p class="lead">Sáu chặng, mỗi chặng có sản phẩm kiểm tra được. Mục tiêu cuối cùng là giáo viên hoàn thành một bài giảng trình chiếu hoàn chỉnh ngay tại lớp tập huấn, không phải mang về nhà làm nốt.</p>
+    </div>
+    <div class="brand"><span class="mark">4C</span><div><strong style="font-size:14px">Học liệu Google &amp; AI</strong><p class="lead" style="font-size:13px;margin:0">Nghệ An · Đợt bồi dưỡng chuyên sâu</p></div></div>
+  </div>
+</header>
+<nav class="top"><div class="wrap"><ul>
+  <li><a href="index.html">Tổng quan</a></li>
+  <li><a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a></li>
+  <li><a href="quy-trinh-4c.html">Quy trình 4C</a></li>
+  <li><a href="cbql.html">Cán bộ quản lý</a></li>
+  <li><a href="ngu-van.html">Ngữ văn</a></li>
+  <li><a href="toan.html">Toán</a></li>
+  <li><a href="khtn.html">KHTN</a></li>
+  <li><a href="khxh.html">KHXH</a></li>
+  <li><a href="cau-lenh.html">Kho câu lệnh</a></li>
+  <li><a href="phieu-bai-tap.html">Phiếu bài tập</a></li>
+  <li><a href="rubrik.html">Rubrik</a></li>
+  <li><a href="can-cu.html">Căn cứ</a></li>
+</ul></div></nav>
+
+<main class="wrap">
+<ul class="toc">
+  <li><a href="#su-do">Bản đồ đường ống</a></li>
+  <li><a href="#chang-1">Chặng 1 · Đầu vào thật</a></li>
+  <li><a href="#chang-2">Chặng 2 · Dàn ý 4C</a></li>
+  <li><a href="#chang-3">Chặng 3 · Người duyệt</a></li>
+  <li><a href="#chang-4">Chặng 4 · Xuất slide</a></li>
+  <li><a href="#chang-5">Chặng 5 · Nhúng tương tác</a></li>
+  <li><a href="#chang-6">Chặng 6 · Xuất PowerPoint</a></li>
+  <li><a href="#nghiem-thu">Checklist nghiệm thu</a></li>
+</ul>
+
+<section class="band" id="su-do">
+  <h2>Bản đồ đường ống</h2>
+  <p>Nguyên tắc: AI chỉ được dùng ở chặng tạo bản nháp. Hai chặng có dấu <span class="pill orange">Người quyết</span> không được giao cho máy.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Chặng</th><th>Công cụ</th><th>Đầu ra</th><th>Thời lượng gợi ý</th></tr></thead>
+    <tbody>
+      <tr><td>1. Đầu vào thật</td><td>Google Drive, NotebookLM</td><td>Bộ ngữ liệu của tiết học kèm nguồn</td><td>20 phút</td></tr>
+      <tr><td>2. Dàn ý 4C</td><td>Gemini, Google AI Studio</td><td>Kịch bản 4 hoạt động, mỗi hoạt động 5 dòng</td><td>25 phút</td></tr>
+      <tr><td>3. Người duyệt <span class="pill orange">Người quyết</span></td><td>Google Docs</td><td>Bản dàn ý đã sửa, đánh dấu chỗ AI sai</td><td>20 phút</td></tr>
+      <tr><td>4. Xuất slide</td><td>Google AI Studio, Apps Script</td><td>12–16 trang Google Slides có ghi chú giảng viên</td><td>35 phút</td></tr>
+      <tr><td>5. Nhúng tương tác <span class="pill orange">Người quyết</span></td><td>Slides, Forms, Veo 3, AI Studio</td><td>Video, câu hỏi tức thời, trò chơi hoặc phiếu</td><td>50 phút</td></tr>
+      <tr><td>6. Xuất PowerPoint</td><td>Slides → .pptx</td><td>Tệp mở được trên máy Windows không có Google</td><td>30 phút</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="band" id="chang-1">
+  <h2>Chặng 1 · Đưa dữ liệu thật vào, không mô tả bằng lời</h2>
+  <ol class="steps">
+    <li><b>Tạo thư mục buổi học</b><p>Trong Drive: <code>BUOI-TEN/&lt;ho-ten&gt;</code>, bên trong bốn thư mục con <code>01_Ngu-lieu</code>, <code>02_Dan-y</code>, <code>03_Slide</code>, <code>04_Xuat</code>. Đặt tên tệp theo quy ước <code>mon_lop_bai_bienban</code> để lần sau tìm lại được.</p></li>
+    <li><b>Nạp ngữ liệu vào NotebookLM</b><p>Đoạn trích văn bản, đề thi cũ, phiếu học tập, bảng số liệu của lớp mình. Không nạp cả cuốn sách giáo khoa khi chưa có quyền.</p></li>
+    <li><b>Ghi lại ba câu hỏi mở đầu</b><p>Hỏi thẳng vào ngữ liệu: nội dung nào học sinh hay sai nhất, chi tiết nào cần trực quan hóa, dữ liệu nào tôi đang thiếu. Trả lời của NotebookLM chính là nguyên liệu cho chặng 2.</p></li>
+  </ol>
+  <div class="callout"><strong>Kiểm chặng này</strong><p>Mở lại mỗi câu trả lời và bấm được vào mốc nguồn. Nếu công cụ trả lời mà không trích nguồn, coi như chưa có gì.</p></div>
+</section>
+
+<section class="band" id="chang-2">
+  <h2>Chặng 2 · Dàn ý kịch bản sư phạm theo mô hình 4C</h2>
+  <p>Bốn chữ C: <b>Challenge</b> mở vấn đề, <b>Construct</b> hình thành kiến thức, <b>Apply</b> luyện tập, <b>Communicate</b> trình bày và vận dụng. Mỗi hoạt động phải ghi đủ năm dòng: tên và thời lượng, việc của giáo viên, việc của học sinh kèm sản phẩm, dấu hiệu kiểm tra đạt, câu chuyển tiếp.</p>
+  <div class="prompt">
+    <header><b id="cl-4c">Câu lệnh khuôn · Dàn ý 4C dùng cho mọi môn</b><button class="copy" data-target="cl-4c-body">Sao chép</button></header>
+    <pre id="cl-4c-body">Bạn là tổ trưởng chuyên môn đang duyệt giáo án. Hãy lập kịch bản tiết học theo mô hình 4C.
+
+DỮ LIỆU CỦA TÔI (chỉ dùng những gì tôi đưa; không tự thêm sự kiện, số liệu, trích dẫn):
+- Môn và lớp: [ví dụ Ngữ văn 8]
+- Tên bài hoặc đoạn trích: [dán]
+- Yêu cầu cần đạt của tiết, nguyên văn từ phân phối chương trình trường tôi: [dán]
+- Thời lượng: [45] phút
+- Đặc điểm học sinh: [sĩ số, trình độ, lỗi phổ biến]
+- Thiết bị có ở lớp: [máy chiếu một màn / học sinh có điện thoại / không có mạng]
+
+ĐẦU RA:
+Bảng 4 hàng theo thứ tự Challenge – Construct – Apply – Communicate. Mỗi hàng đủ 5 cột:
+1) Tên hoạt động và số phút;
+2) Việc của giáo viên (lời nói cụ thể, không viết "giảng viên hướng dẫn");
+3) Việc của học sinh và SẢN PHẨM học sinh tạo ra (sản phẩm phải thu được, nhìn được);
+4) Dấu hiệu kiểm tra: dựa vào gì để kết luận đạt, mức nào thì chưa;
+5) Câu chuyển tiếp giáo viên nói khi sang hoạt động sau.
+
+SAU BẢNG, VIẾT THÊM:
+- 3 điểm dễ khiến tiết học thất bại với đúng nhóm học sinh tôi mô tả;
+- 2 vị trí nên chèn video hoặc mô phỏng, ghi rõ video đó trả lời câu hỏi gì của học sinh;
+- 1 phương án dạy khi mất điện hoặc mất mạng.
+
+RÀNG BUỘC: tổng phút đúng bằng thời lượng tôi cho; không hoạt động nào chỉ có nghe và chép; nếu thiếu dữ liệu thì dừng lại hỏi tôi, không tự sáng tác.</pre>
+  </div>
+  <div class="callout rule"><strong>Chạy câu lệnh ở đâu</strong><p>Gemini cho bản nhanh; Google AI Studio khi cần cửa sổ ngữ cảnh lớn (nguyên tệp đề, nhiều tài liệu) hoặc khi muốn lưu thành Gem dùng lại cho cả tổ. Cùng một câu lệnh nên chạy ở hai công cụ để thấy khác biệt, chọn bản tốt hơn.</p></div>
+</section>
+
+<section class="band" id="chang-3">
+  <h2>Chặng 3 · Người duyệt dàn ý</h2>
+  <p>Đây là chặng không được bỏ. Sao dàn ý sang Google Docs và làm bốn việc bằng tay:</p>
+  <ul class="check">
+    <li>Đối chiếu từng hoạt động với yêu cầu cần đạt đã dán ở đầu câu lệnh; xóa hoạt động không ánh xạ vào yêu cầu nào.</li>
+    <li>Sửa lại thời lượng cho khớp thực tế lớp mình; chỗ nào máy chia đều 10–10–10–15 phút thì chia lại.</li>
+    <li>Kiểm tra mọi tên riêng, số liệu, trích dẫn: đánh dấu <code>[cần kiểm chứng]</code> vào chỗ không chắc, tự tra lại, không giữ nguyên lời AI.</li>
+    <li>Ghi chú vào lề những chỗ sẽ dùng video hoặc mô phỏng, kèm câu hỏi mà video đó phải trả lời.</li>
+  </ul>
+  <div class="callout warn"><strong>Dấu hiệu bản dàn ý chưa đạt</strong><p>Thay tên bài khác vào mà kịch bản vẫn dùng được nghĩa là bản đó chung chung, chưa bám dữ liệu lớp bạn.</p></div>
+</section>
+
+<section class="band" id="chang-4">
+  <h2>Chặng 4 · Xuất dàn ý thành Google Slides</h2>
+  <p>Có ba cách, chọn theo thiết bị của phòng học.</p>
+  <div class="grid c3">
+    <div class="card"><span class="kicker">Cách 1 · Nhanh nhất</span><h4>Gem trong AI Studio</h4><p>Lưu câu lệnh dàn ý thành Gem, mỗi lần đổi bài chỉ sửa phần dữ liệu. Yêu cầu Gem trả về dàn ý dạng bảng để dán sang slide.</p></div>
+    <div class="card"><span class="kicker">Cách 2 · Tự động</span><h4>Apps Script</h4><p>Dán dàn ý đã duyệt vào script bên dưới, chạy một lần ra cả bộ slide có ghi chú giảng viên.</p></div>
+    <div class="card"><span class="kicker">Cách 3 · Đẹp nhanh</span><h4>Canva hoặc mẫu có sẵn</h4><p>Dán dàn ý vào công cụ thiết kế để lấy bố cục; bắt buộc soát lại chữ tràn và font.</p></div>
+  </div>
+  <div class="prompt">
+    <header><b id="cl-script">Apps Script · Chuyển dàn ý 4C đã duyệt thành Google Slides</b><button class="copy" data-target="cl-script-body">Sao chép</button></header>
+    <pre id="cl-script-body">/**
+ * Chuyen dan y 4C da duyet thanh mot bo Google Slides.
+ * Cach dung: Google Sheets &gt; Extensions &gt; Apps Script, dan doan nay,
+ * dien noi dung cua minh vao doi tuong danY roi bam Run.
+ * Lan chay dau tien se hoi quyen; cho phep va chay lai.
+ */
+function taoSlideTuDanY() {
+  var danY = {
+    tieuDe: 'THAY TEN BAI DAY VAO DAY',
+    lop: 'Lop 8',
+    hoatDong: [
+      {ten: 'Challenge - Mo van de', phut: 5,
+       giaoVien: 'Chieu doan video 6 giay va hoi dieu gi bat ngo',
+       hocSinh: 'Viet 1 cau tra loi ra giay note',
+       sanPham: 'Cau tra loi cua moi hoc sinh',
+       kiemTra: '100% hoc sinh co 1 cau, khong trung nhau'},
+      {ten: 'Construct - Hinh thanh kien thuc', phut: 15,
+       giaoVien: 'To chuc doc tim hieu theo nhom, dot len bang so sanh',
+       hocSinh: 'Lap bang so sanh va trinh bay 1 phut',
+       sanPham: 'Bang so sanh nho duoc 4 y',
+       kiemTra: 'Co dan bang so dong trong van ban'},
+      {ten: 'Apply - Luyen tap', phut: 15,
+       giaoVien: 'Mở tro choi doc hieu tren man chieu',
+       hocSinh: 'Choi va ghi cau minh chon sai',
+       sanPham: 'Ket qua choi luu lai',
+       kiemTra: 'Dat tu 5/8 cau va giai thich duoc 1 cau sai'},
+      {ten: 'Communicate - Van dung', phut: 10,
+       giaoVien: 'Giao nhiem vu viet doan van',
+       hocSinh: 'Viet doan van 5-7 cau vao Google Docs',
+       sanPham: 'Doan van cua hoc sinh',
+       kiemTra: 'Co 1 dan cho va 1 lien he thuc te'}
+    ]
+  };
+
+  var prs = SlidesApp.create(danY.tieuDe + ' — ' + danY.lop);
+  var W = prs.getPageWidth();
+  var H = prs.getPageHeight();
+
+  var trangDau = prs.getSlides()[0];
+  trangDau.getTextShapes().forEach(function (h) { h.remove(); });
+  themChu(trangDau, danY.tieuDe, W * 0.08, H * 0.34, W * 0.84, H * 0.22, 34, true);
+  themChu(trangDau, danY.lop, W * 0.08, H * 0.58, W * 0.84, H * 0.10, 20, false);
+  themGhiChu(trangDau, 'Kiem tra tong thoi luong truoc khi vao lop: ' + tongPhut(danY) + ' phut.');
+
+  danY.hoatDong.forEach(function (hd, i) {
+    var s = prs.appendSlide(SlidesApp.PrebuiltLayout.BLANK);
+    themChu(s, (i + 1) + '. ' + hd.ten + ' — ' + hd.phut + ' phút',
+      W * 0.06, H * 0.08, W * 0.88, H * 0.12, 28, true);
+
+    var dong = [
+      ['Việc của giáo viên', hd.giaoVien],
+      ['Việc của học sinh', hd.hocSinh],
+      ['Sản phẩm cần thu', hd.sanPham],
+      ['Dấu hiệu kiểm tra đạt', hd.kiemTra]
+    ];
+    dong.forEach(function (hang, j) {
+      var y = H * (0.25 + j * 0.17);
+      themChu(s, hang[0], W * 0.06, y, W * 0.26, H * 0.15, 15, true);
+      themChu(s, hang[1], W * 0.35, y, W * 0.59, H * 0.15, 15, false);
+    });
+    themGhiChu(s, 'Chuyển tiếp: nêu lại 1 ý của hoạt động này rồi nối sang hoạt động sau.');
+  });
+
+  Logger.log('Đã tạo bộ slide: ' + prs.getUrl());
+}
+
+function themChu(trang, chu, x, y, w, h, size, dam) {
+  var box = trang.insertTextBox(chu, x, y, w, h);
+  box.getTextStyle().setFontSize(size).setBold(!!dam);
+  return box;
+}
+
+function themGhiChu(trang, chu) {
+  var notes = trang.getNotesSlide();
+  if (notes) { notes.getTextShape().setText(chu); }
+}
+
+function tongPhut(danY) {
+  var t = 0;
+  danY.hoatDong.forEach(function (hd) { t += hd.phut; });
+  return t;
+}</pre>
+  </div>
+  <div class="callout"><strong>Kiểm chặng này</strong><p>Không trang nào thân bài quá 40 chữ. Mọi trang có ghi chú giảng viên. Mở bản trình chiếu trên máy khác, không đăng nhập, vẫn xem được.</p></div>
+</section>
+
+<section class="band" id="chang-5">
+  <h2>Chặng 5 · Nhúng câu hỏi tương tác, video và đồ họa</h2>
+  <div class="grid c3">
+    <div class="card"><h4>Câu hỏi tức thời</h4><p>Google Forms làm đề tự chấm rồi lấy liên kết nhúng vào trang chiếu; hoặc dùng câu hỏi thảo luận ngay trong Slides. Bắt buộc có phản hồi vì sao sai, không chỉ báo đúng/sai.</p></div>
+    <div class="card"><h4>Video và mô phỏng</h4><p>Veo 3 cho bối cảnh, mô phỏng quá trình; web app một tệp do AI Studio sinh cho thí nghiệm ảo và đồ thị tương tác. Tải tệp về máy để phát khi mất mạng.</p></div>
+    <div class="card"><h4>Đồ họa trực quan</h4><p>Sơ đồ tư duy, timeline, bảng so sánh dựng bằng hình khối có sẵn trong Slides. Mỗi hình phải trả lời một câu hỏi của bài, không trang trí.</p></div>
+  </div>
+  <ul class="check">
+    <li>Mỗi phương tiện chèn vào đều gắn với một câu hỏi của học sinh; ghi câu hỏi đó vào phần ghi chú của trang.</li>
+    <li>Video dưới 8 giây cho khởi động, dưới 30 giây cho giải thích một quá trình.</li>
+    <li>Kiểm tra chữ và số liệu hiển thị trong video, biểu đồ; đây là chỗ AI hay sai nhất.</li>
+    <li>Ghi lại nguyên văn câu lệnh đã tạo video hoặc app vào ghi chú — đó là bằng chứng nguồn gốc và giúp người khác sửa được.</li>
+  </ul>
+</section>
+
+<section class="band" id="chang-6">
+  <h2>Chặng 6 · Xuất PowerPoint và nghiệm thu chéo</h2>
+  <ol class="steps">
+    <li><b>Xuất tệp</b><p>Google Slides → Tệp → Tải xuống → Microsoft PowerPoint (.pptx). Đồng thời lưu một bản PDF để in.</p></li>
+    <li><b>Mở trên máy Windows</b><p>Kiểm font bị đổi, biểu đồ vỡ, video không phát, chữ tràn khỏi khung. Sửa bằng font hệ thống và xuất lại.</p></li>
+    <li><b>Nghiệm thu chéo</b><p>Đổi máy cho đồng nghiệp ngồi cạnh. Người đó dạy thử 5 phút bằng slide của bạn và báo lại chỗ phải giải thích thêm. Chỗ nào cần giải thích tức là slide chưa tự nói được.</p></li>
+    <li><b>Nộp</b><p>Đặt liên kết Slides ở chế độ "Bất kỳ ai có liên kết: Xem", dán vào biểu mẫu thu sản phẩm kèm tệp .pptx.</p></li>
+  </ol>
+</section>
+
+<section class="band" id="nghiem-thu">
+  <h2>Checklist nghiệm thu trước khi nộp</h2>
+  <div class="grid c2">
+    <ul class="check">
+      <li>Mỗi hoạt động ánh xạ đúng một yêu cầu cần đạt của tiết.</li>
+      <li>Tổng thời lượng khớp số phút được phân công.</li>
+      <li>Mọi hoạt động đều có sản phẩm của học sinh.</li>
+      <li>Không trang nào quá 40 chữ phần thân.</li>
+      <li>Số liệu, tên riêng, trích dẫn đã kiểm chứng bằng nguồn thật.</li>
+    </ul>
+    <ul class="check">
+      <li>Video và app mở được khi ngắt mạng.</li>
+      <li>Câu hỏi tương tác có phản hồi giải thích lý do.</li>
+      <li>Tệp .pptx mở tốt trên máy không có Google.</li>
+      <li>Ghi chú giảng viên có ở các trang cần.</li>
+      <li>Câu lệnh tạo nội dung AI được lưu lại trong tệp.</li>
+    </ul>
+  </div>
+  <div class="callout warn"><strong>Không nộp khi còn thiếu</strong><p>Thiếu bất kỳ mục nào ở cột trái nghĩa là sản phẩm mới ở mức bản nháp. Buổi tập huấn chấm theo sản phẩm chạy được, không chấm ý định.</p></div>
+</section>
+
+<div class="pager">
+  <a href="chuan-bi.html"><span>Trước</span><b>Chuẩn bị tài khoản &amp; an toàn</b></a>
+  <a href="cbql.html" style="text-align:right"><span>Tiếp theo</span><b>Lớp Cán bộ quản lý</b></a>
+</div>
+</main>
+
+<footer class="site"><div class="wrap">Học liệu bồi dưỡng chuyên sâu AI · Hệ sinh thái Google · Nghệ An 2026. Nội dung thực hành và ví dụ do nhóm giảng viên biên soạn cho lớp tập huấn; yêu cầu của Sở GD&amp;ĐT ghi tại <a href="can-cu.html">trang Căn cứ</a>.</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

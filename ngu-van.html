@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Khối Ngữ văn · Học liệu Google &amp; AI Nghệ An 2026</title>
+<meta name="description" content="Đề cương, thao tác từng bước, câu lệnh mẫu, phiếu bài tập và rubrik cho khối Ngữ văn: bài giảng tích hợp video bối cảnh văn học và trò chơi tương tác.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Nhóm thực hành 1 / 4 · Khối môn</p>
+      <h2 class="page">Ngữ văn — Bài giảng có video bối cảnh và trò chơi tương tác</h2>
+      <p class="lead">Sản phẩm bắt buộc tại lớp theo Phụ lục: 01 bài giảng PowerPoint hoặc Google Slides tích hợp video bối cảnh lịch sử – văn học tạo bằng Veo 3 và một trò chơi tương tác. Toàn bộ quy trình làm trên Hệ sinh thái Google, có bản sao sang PowerPoint.</p>
+    </div>
+    <div class="brand"><span class="mark">NV</span><div><strong style="font-size:14px">Học liệu Google &amp; AI</strong><p class="lead" style="font-size:13px;margin:0">Nghệ An · Đợt bồi dưỡng chuyên sâu</p></div></div>
+  </div>
+</header>
+<nav class="top"><div class="wrap"><ul>
+  <li><a href="index.html">Tổng quan</a></li>
+  <li><a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a></li>
+  <li><a href="quy-trinh-4c.html">Quy trình 4C</a></li>
+  <li><a href="cbql.html">Cán bộ quản lý</a></li>
+  <li><a href="ngu-van.html">Ngữ văn</a></li>
+  <li><a href="toan.html">Toán</a></li>
+  <li><a href="khtn.html">KHTN</a></li>
+  <li><a href="khxh.html">KHXH</a></li>
+  <li><a href="cau-lenh.html">Kho câu lệnh</a></li>
+  <li><a href="phieu-bai-tap.html">Phiếu bài tập</a></li>
+  <li><a href="rubrik.html">Rubrik</a></li>
+  <li><a href="can-cu.html">Căn cứ</a></li>
+</ul></div></nav>
+
+<main class="wrap">
+<ul class="toc">
+  <li><a href="#muc-tieu">Mục tiêu</a></li>
+  <li><a href="#thong-tin">Thông tin buổi học</a></li>
+  <li><a href="#chuan-bi">Chuẩn bị</a></li>
+  <li><a href="#thuc-hanh">Thực hành 6 bước</a></li>
+  <li><a href="#cau-lenh">Câu lệnh mẫu</a></li>
+  <li><a href="#mau">Sản phẩm mẫu đã điền</a></li>
+  <li><a href="#phantap">Phân hóa theo lớp</a></li>
+  <li><a href="#rubrik">Rubrik chấm tại lớp</a></li>
+  <li><a href="#offline">Phương án mất mạng</a></li>
+</ul>
+
+<section class="band" id="muc-tieu">
+  <h2>1. Mục tiêu và sản phẩm phải nộp</h2>
+  <p>Sau buổi thực hành, mỗi học viên rời lớp với đúng hai tệp đã chạy được, không phải bản ý tưởng:</p>
+  <div class="grid c2">
+    <div class="card"><span class="kicker">Sản phẩm A</span><h3>Bài giảng trình chiếu 12–16 trang</h3><p>Google Slides (bản chính) và tệp .pptx (bản sao nộp). Có ít nhất một video bối cảnh do Veo 3 tạo, chúng minh được nguồn gốc bằng ghi chú trong trang.</p></div>
+    <div class="card"><span class="kicker">Sản phẩm B</span><h3>Một trò chơi tương tác 5–8 câu</h3><p>HTML/JS tự chứa mở bằng trình duyệt, hoặc Google Slides có liên kết câu hỏi tức thời. Kèm 3 câu hỏi kiểm tra đọc hiểu đã có đáp án và căn cứ.</p></div>
+  </div>
+  <div class="callout"><strong>Chuẩn “làm được” của buổi này</strong><p>Giáo viên khác mở tệp của bạn và dạy được ngay tiết học đó mà không phải hỏi lại. Nếu còn chỗ phải giải thích bằng lời, phần đó chưa xong.</p></div>
+</section>
+
+<section class="band" id="thong-tin">
+  <h2>2. Thông tin buổi học</h2>
+  <div class="table-scroll"><table>
+    <tr><th>Đối tượng</th><td>Giáo viên Ngữ văn THCS, chia phòng theo khối 6, 7, 8, 9 (không dạy gộp bốn khối một phòng).</td></tr>
+    <tr><th>Thời lượng</th><td>180 phút hoạt động liên tục; giảng viên tự bố trí giải lao, không tính vào thời lượng thực hành.</td></tr>
+    <tr><th>Công cụ chính</th><td>Gemini (Gems, Storybook), Google AI Studio, NotebookLM, Veo 3, Google Slides; bản xuất sang PowerPoint hoặc Canva.</td></tr>
+    <tr><th>Vật liệu thật</th><td>Một văn bản cụ thể trong sách đang dạy, giáo án bản mềm, ảnh tư liệu có quyền dùng, phiếu học tập đang dùng ở trường.</td></tr>
+    <tr><th>Cách nộp</th><td>Liên kết Google Slides đặt quyền “Bất kỳ ai có liên kết: Xem” + tệp .pptx tải về. Dán liên kết vào biểu mẫu thu sản phẩm của Ban Tổ chức.</td></tr>
+  </table></div>
+</section>
+
+<section class="band" id="chuan-bi">
+  <h2>3. Chuẩn bị trước khi vào lớp</h2>
+  <ul class="check">
+    <li>Tài khoản Google cá nhân đã nâng cấp Gemini và đã bật Google AI Studio, NotebookLM (xem <a href="chuan-bi.html">trang Chuẩn bị &amp; an toàn</a>).</li>
+    <li>Đã tạo một thư mục Drive tên <code>BUOI-NV/&lt;ten&gt;</code>, trong đó có <code>01_Van-ban</code>, <code>02_Slide</code>, <code>03_Veo</code>, <code>04_Tro-choi</code>.</li>
+    <li>Chọn trước một văn bản và ghi vào giấy: tên văn bản, tác giả, lớp, số tiết, yêu cầu cần đạt của tiết học lấy nguyên văn từ phân phối chương trình của trường.</li>
+    <li>Chuẩn bị 2–3 ảnh tư liệu về bối cảnh lịch sử hoặc đời sống liên quan bài học; kiểm tra nguồn và ghi lại đường dẫn.</li>
+    <li>Không tải văn bản sách giáo khoa nguyên bản lên công cụ khi chưa được phép; dùng đoạn trích phục vụ đúng tiết dạy.</li>
+  </ul>
+</section>
+
+<section class="band" id="thuc-hanh">
+  <h2>4. Thực hành 6 bước</h2>
+  <p>Mỗi bước ghi rõ <em>nơi thao tác</em>, <em>việc làm</em> và <em>dấu hiệu kiểm tra đã xong</em>. Làm theo thứ tự; bước 4 phụ thuộc kết quả bước 3.</p>
+  <ol class="steps">
+    <li><b>Đọc văn bản vào NotebookLM — 20 phút</b>
+      <p><em>Nơi:</em> notebooklm.google.com → Tạo sổ mới → Dán đoạn trích hoặc tải tệp văn bản, tài liệu phê bình.</p>
+      <p><em>Làm:</em> Đặt ba câu hỏi buộc dẫn nguồn: (1) Ba chi tiết nghệ thuật nào quyết định ý nghĩa đoạn trích? (2) Bối cảnh lịch sử nào cần cho học sinh hiểu đoạn này? (3) Có bao nhiêu cách hiểu khác nhau về kết thúc? Đọc trích dẫn nguồn mà NotebookLM đánh dấu.</p>
+      <p><em>Kiểm tra:</em> Mỗi câu trả lời có ít nhất một mốc nguồn bấm được; không còn câu trả lời chung chung.</p>
+    </li>
+    <li><b>Dựng kịch bản 4C bằng Gemini — 25 phút</b>
+      <p><em>Nơi:</em> gemini.google.com, dán <a href="#cl-1">Câu lệnh 1</a>.</p>
+      <p><em>Làm:</em> Nhận dàn ý bốn đoạn Khởi động–Hình thành kiến thức–Luyện tập–Vận dụng, mỗi đoạn có thời lượng, sản phẩm học sinh, cách kiểm tra. Sửa lại yêu cầu cần đạt cho khớp văn bản thật trước khi chạy tiếp.</p>
+      <p><em>Kiểm tra:</em> Tổng thời lượng đúng số phút của tiết; mỗi hoạt động có sản phẩm quan sát được.</p>
+    </li>
+    <li><b>Tạo video bối cảnh bằng Veo 3 — 30 phút</b>
+      <p><em>Nơi:</em> Veo trong Gemini hoặc flow.google.com.</p>
+      <p><em>Làm:</em> Viết mô tả cảnh theo bốn lớp: bối cảnh thời gian – địa điểm; nhân vật và trang phục; chuyển động máy quay; ánh sáng và không khí. Dùng <a href="#cl-2">Câu lệnh 2</a>. Tạo 2 phương án, chọn phương án không có chữ sai và không méo khuôn mặt.</p>
+      <p><em>Kiểm tra:</em> Video dưới 8 giây, xem trên điện thoại vẫn rõ; ghi lại nguyên văn câu lệnh tạo video vào ghi chú trang chiếu.</p>
+    </li>
+    <li><b>Xuất dàn ý sang Google Slides — 30 phút</b>
+      <p><em>Nơi:</em> Google AI Studio (Gem) hoặc Apps Script, theo <a href="quy-trinh-4c.html">Quy trình 4C</a>, mục xuất slide.</p>
+      <p><em>Làm:</em> Dán dàn ý đã duyệt, yêu cầu sinh 12–16 trang có tiêu đề, luận điểm, gợi ý hình ảnh, ô ghi chú giảng viên. Sau khi sinh, sửa tay lỗi chữ tràn, xóa trang trùng ý.</p>
+      <p><em>Kiểm tra:</em> Không trang nào quá 40 chữ phần thân; trang nào cũng có ghi chú giảng viên.</p>
+    </li>
+    <li><b>Nhúng video và dựng trò chơi — 40 phút</b>
+      <p><em>Nơi:</em> Google Slides (Chèn → Video) và Google AI Studio cho trò chơi.</p>
+      <p><em>Làm:</em> Chèn video vào đúng trang khởi động, viết 2 câu hỏi xem video. Sau đó dùng <a href="#cl-3">Câu lệnh 3</a> sinh trò chơi HTML một tệp: 5–8 câu đọc hiểu, có phản hồi đúng/sai kèm lý do, tính điểm, chạy offline.</p>
+      <p><em>Kiểm tra:</em> Mở tệp trò chơi bằng trình duyệt trên máy khác, không mạng vẫn chơi được hết; bấm sai có lý do, không chỉ báo “sai”.</p>
+    </li>
+    <li><b>Xuất PowerPoint và tự kiểm — 35 phút</b>
+      <p><em>Nơi:</em> Google Slides → Tệp → Tải xuống → Microsoft PowerPoint (.pptx).</p>
+      <p><em>Làm:</em> Mở tệp .pptx, kiểm tra font bị lỗi, video có phát, biểu đồ không vỡ. Điền <a href="phieu-bai-tap.html">phiếu tự kiểm</a> và dán liên kết nộp.</p>
+      <p><em>Kiểm tra:</em> Cả hai sản phẩm mở được trên máy Windows không cài Google Workspace.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="band" id="cau-lenh">
+  <h2>5. Câu lệnh mẫu</h2>
+  <p>Ba câu lệnh dưới đây đã điền đủ chỗ trống để chạy ngay. Thay đúng phần trong <code>[ ]</code> bằng dữ liệu thật của tiết dạy; giữ nguyên phần ràng buộc.</p>
+
+  <div class="prompt">
+    <header><b id="cl-1">Câu lệnh 1 · Kịch bản 4C cho một tiết Ngữ văn</b><button class="copy" data-target="cl-1-body">Sao chép</button></header>
+    <pre id="cl-1-body">Bạn là giáo viên Ngữ văn THCS đang soạn tiết [tên văn bản] cho học sinh lớp [6/7/8/9], thời lượng [45] phút.
+
+DỮ LIỆU TÔI CUNG CẤP (bắt buộc bám sát, không tự thêm chi tiết ngoài văn bản):
+- Đoạn trích: [dán đoạn trích hoặc tóm tắt các tình tiết chính]
+- Yêu cầu cần đạt của tiết, nguyên văn từ phân phối chương trình: [dán]
+- Học sinh của tôi: [mô tả thật: sĩ số, trình độ, điểm yếu phổ biến]
+
+NHIỆM VỤ: Lập kịch bản tiết học theo mô hình 4C (Khởi động – Hình thành kiến thức – Luyện tập – Vận dụng).
+Mỗi hoạt động ghi đủ 5 dòng:
+1) Tên hoạt động và thời lượng phút;
+2) Việc của giáo viên;
+3) Việc của học sinh và sản phẩm học sinh phải tạo ra;
+4) Cách kiểm tra: dựa vào dấu hiệu nào thì kết luận đạt;
+5) Câu lệnh chuyển tiếp (lời nói của giáo viên, 1–2 câu).
+
+RÀNG BUỘC:
+- Tổng thời lượng đúng [45] phút.
+- Ít nhất một hoạt động học sinh nói hoặc viết ra sản phẩm cụ thể; không chấp nhận hoạt động chỉ nghe.
+- Sau kịch bản, liệt kê riêng: 3 chi tiết nghệ thuật cần hỏi học sinh và 2 câu hỏi dễ gây tranh luận.
+- Đánh dấu những chỗ bạn suy đoán ngoài dữ liệu tôi đưa bằng chữ [cần kiểm chứng].</pre>
+  </div>
+
+  <div class="prompt">
+    <header><b id="cl-2">Câu lệnh 2 · Mô tả cảnh cho Veo 3</b><button class="copy" data-target="cl-2-body">Sao chép</button></header>
+    <pre id="cl-2-body">Viết 2 phương án mô tả video 6–8 giây cho tiết Ngữ văn [tên văn bản], lớp [6/7/8/9].
+
+Mục đích video: giúp học sinh hình dung bối cảnh lịch sử – không gian sống của nhân vật trước khi đọc đoạn trích. Video KHÔNG minh họa trực tiếp cảnh bạo lực, không tái dựng chân dung tác giả thật.
+
+Mỗi phương án trình bày đủ 4 lớp, viết liền mạch một đoạn để dán trực tiếp vào Veo:
+1) Bối cảnh thời gian, địa điểm cụ thể theo đúng giai đoạn của tác phẩm;
+2) Nhân vật hoặc vật thể trong khung hình, trang phục và đạo cụ phù hợp giai đoạn;
+3) Chuyển động máy quay và chuyển động trong khung hình;
+4) Ánh sáng, màu sắc, không khí, tốc độ.
+
+Kèm mỗi phương án:
+- 3 điều phải kiểm tra sau khi tạo (độ đúng lịch sử, chữ viết xuất hiện trong khung hình, khuôn mặt bị méo);
+- 1 câu hỏi dành cho học sinh sau khi xem;
+- cảnh báo nếu mô tả dễ sinh chi tiết sai lệch so với văn bản.</pre>
+  </div>
+
+  <div class="prompt">
+    <header><b id="cl-3">Câu lệnh 3 · Trò chơi đọc hiểu một tệp HTML</b><button class="copy" data-target="cl-3-body">Sao chép</button></header>
+    <pre id="cl-3-body">Tạo cho tôi MỘT tệp HTML hoàn chỉnh (nội dung CSS và JavaScript nằm trong cùng tệp, không dùng thư viện ngoài, không cần Internet) làm trò chơi đọc hiểu cho tiết [tên văn bản], lớp [6/7/8/9].
+
+DỮ LIỆU:
+- Ngân hàng câu hỏi tôi soạn: [dán 5–8 câu, mỗi câu ghi rõ 4 lựa chọn, đáp án đúng, căn cứ là câu/chi tiết nào trong văn bản]
+
+YÊU CẦU SẢN PHẨM:
+- Tên trò chơi: [đặt tên]; màn hình mở đầu có hướng dẫn 2 câu.
+- Lần lượt từng câu; sau khi chọn, hiện NGAY phản hồi: đúng/sai, giải thích vì sao đúng và vì sao các lựa chọn kia sai, kèm trích dẫn chi tiết trong văn bản làm căn cứ.
+- Có điểm, số câu đã làm, thanh tiến trình; kết thúc hiện bảng xếp hạng cục bộ lưu bằng localStorage.
+- Nút “Chơi lại”, nút “Xem lại câu sai”.
+- Giao diện chữ đủ lớn cho học sinh ngồi cuối lớp (thân bài tối thiểu 18px), dùng được trên điện thoại, không tràn ngang.
+- Cuối tệp, trong phần chú thích, ghi rõ: số câu, đáp án, căn cứ từng câu để giáo viên đối chiếu.
+
+RÀNG BUỘC KỸ THUẬT:
+- Mở bằng đúp chuột là chạy, không cần máy chủ.
+- Không dùng alert(); mọi phản hồi hiển thị trong trang.
+- Nếu thiếu dữ liệu ở ngân hàng câu hỏi, dừng lại và hỏi tôi bổ sung, không tự sáng tác câu hỏi.</pre>
+  </div>
+</section>
+
+<section class="band" id="mau">
+  <h2>6. Sản phẩm mẫu đã điền nội dung</h2>
+  <p>Bản mẫu dưới đây dùng dữ liệu giả định để minh họa mức độ chi tiết cần đạt. Đây là mẫu để phân tích và sửa, không phải kế hoạch chính thức của đơn vị nào.</p>
+  <div class="callout rule"><strong>Ví dụ minh họa · Lớp 8, tiết 45 phút</strong><p>Văn bản giả định “Chiếc lược ngà” được thay bằng dữ liệu của chính thầy cô khi làm. Yêu cầu cần đạt trong mẫu là diễn đạt minh họa, phải đối chiếu phân phối chương trình thật của trường.</p></div>
+  <div class="table-scroll"><table>
+    <caption>Trích đoạn kịch bản 4C đã điền</caption>
+    <thead><tr><th>Hoạt động</th><th>Thời lượng</th><th>Sản phẩm học sinh</th><th>Dấu hiệu kiểm tra</th></tr></thead>
+    <tbody>
+      <tr><td>Khởi động · Xem video bối cảnh</td><td>5 phút</td><td>1 câu trả lời miệng: “Điều gì khiến em bất ngờ trong 6 giây đầu?”</td><td>Học sinh chỉ được bất kỳ chi tiết nào trong video, không lặp lại nguyên văn câu hỏi.</td></tr>
+      <tr><td>Hình thành kiến thức · Đọc phân vai</td><td>15 phút</td><td>Bảng so sánh 2 dòng: lời nói và cử chỉ của nhân vật ở hai thời điểm</td><td>Điền đủ 4 ô, có trích dẫn số dòng trong văn bản.</td></tr>
+      <tr><td>Luyện tập · Trò chơi đọc hiểu</td><td>15 phút</td><td>Kết quả chơi trên điện thoại hoặc máy tính</td><td>Đạt từ 5/8 câu; giải thích được 1 câu mình chọn sai.</td></tr>
+      <tr><td>Vận dụng</td><td>10 phút</td><td>Đoạn văn 5–7 câu viết vào Google Docs</td><td>Có một chi tiết dẫn từ văn bản và một liên hệ thực tế.</td></tr>
+    </tbody>
+  </table></div>
+  <details><summary>Kịch bản video Veo 3 đã chọn (bản mẫu)</summary><div class="inside">
+    <p><em>Mô tả đã dùng:</em> Làng quê Nam Bộ những năm 1960, buổi chiều trên sàn nhà gỗ; một đứa bé khoảng tám tuổi ngồi xếp bằng, tay cầm lược sừng, ánh nắng xiên qua kẽ ván, bụi bay trong cột sáng; máy quay đẩy chậm từ đôi bàn tay lên khuôn mặt; gam màu nâu vàng, hạt phim nhẹ, chuyển động chậm.</p>
+    <p><em>Kiểm sau khi tạo:</em> trang phục và đồ vật không hiện đại hóa; không có chữ lạ trong khung hình; khuôn mặt không méo.</p>
+    <p><em>Câu hỏi cho học sinh:</em> Chi tiết nào trong video khiến em nghĩ tới hoàn cảnh sống của nhân vật? Vì sao?</p>
+  </div></details>
+</section>
+
+<section class="band" id="phantap">
+  <h2>7. Phân hóa theo khối và theo học sinh</h2>
+  <div class="grid c2">
+    <div class="card"><h3>Khối 6–7</h3><p>Ưu tiên trực quan hóa bối cảnh và nhân vật. Trò chơi dùng câu hỏi nhận biết – thông hiểu, mỗi câu có ảnh. Video tập trung không gian, trang phục, sinh hoạt.</p></div>
+    <div class="card"><h3>Khối 8–9</h3><p>Tăng câu hỏi phân tích và tranh luận; trò chơi có câu vận dụng cao yêu cầu giải thích bằng dẫn chứng. Video dùng để đối chiếu với chi tiết trong văn bản, chỉ ra chỗ AI làm sai lệch.</p></div>
+  </div>
+  <div class="callout warn"><strong>Học sinh thiếu thiết bị hoặc mạng</strong><p>Chạy trò chơi trên một máy chiếu, cả lớp giơ thẻ A/B/C/D; hoặc in phiếu câu hỏi kèm đáp án đã trích xuất từ tệp HTML. Video tải về máy trước, phát tệp cục bộ.</p></div>
+</section>
+
+<section class="band" id="rubrik">
+  <h2>8. Rubrik chấm tại lớp</h2>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Tiêu chí</th><th>Mức 3 · Đạt yêu cầu nộp</th><th>Mức 2 · Cần sửa</th><th>Mức 1 · Chưa đạt</th></tr></thead>
+    <tbody>
+      <tr><td>Yêu cầu cần đạt</td><td>Mỗi hoạt động ánh xạ đúng một yêu cầu cần dẫn của tiết; nêu được dấu hiệu học sinh đạt.</td><td>Còn hoạt động không gắn yêu cầu cần đạt cụ thể.</td><td>Kịch bản chung chung, thay tên văn bản khác vẫn dùng được.</td></tr>
+      <tr><td>Video bối cảnh</td><td>Ngắn, rõ, không sai lệch lịch sử; có ghi chú câu lệnh tạo và mục đích sư phạm.</td><td>Dài hoặc chưa kiểm chứng độ khớp với văn bản.</td><td>Không có video, hoặc video chỉ mang tính trang trí.</td></tr>
+      <tr><td>Trò chơi tương tác</td><td>Chạy offline, phản hồi có lý do và dẫn chứng, hiển thị tốt trên điện thoại.</td><td>Chạy được nhưng phản hồi chỉ báo đúng/sai.</td><td>Lỗi khi mở hoặc phụ thuộc mạng.</td></tr>
+      <tr><td>Bản nộp</td><td>Liên kết Slides mở được + tệp .pptx hiển thị đúng trên Windows.</td><td>Thiếu một trong hai.</td><td>Không nộp hoặc quyền truy cập sai.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note-src">Rubrik chi tiết và phiếu tự kiểm nằm ở <a href="rubrik.html">trang Rubrik</a>.</p>
+</section>
+
+<section class="band" id="offline">
+  <h2>9. Phương án khi mất mạng hoặc không có tài khoản</h2>
+  <ul class="check">
+    <li>Kịch bản 4C: dùng mẫu in sẵn 5 cột ở <a href="phieu-bai-tap.html">phiếu bài tập</a>, điền tay rồi nhập lại sau.</li>
+    <li>Slide: dựng trực tiếp trong PowerPoint với dàn ý đã viết tay; phần Google Slides làm sau ở nhà.</li>
+    <li>Video: dùng ảnh tư liệu tải từ thư viện số nhà trường, thay bằng hiệu ứng Ken Burns trong PowerPoint.</li>
+    <li>Trò chơi: giáo viên giữ tệp HTML trên máy, trình chiếu và cho học sinh trả lời bằng thẻ.</li>
+  </ul>
+</section>
+
+<div class="pager">
+  <a href="quy-trinh-4c.html"><span>Trước</span><b>Quy trình 4C → slide</b></a>
+  <a href="toan.html" style="text-align:right"><span>Tiếp theo</span><b>Khối Toán</b></a>
+</div>
+</main>
+
+<footer class="site"><div class="wrap">Học liệu bồi dưỡng chuyên sâu AI · Hệ sinh thái Google · Nghệ An 2026. Nội dung thực hành và ví dụ do nhóm giảng viên biên soạn cho lớp tập huấn; yêu cầu của Sở GD&amp;ĐT ghi tại <a href="can-cu.html">trang Căn cứ</a>.</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

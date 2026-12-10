@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Khối Toán · Học liệu Google &amp; AI Nghệ An 2026</title>
+<meta name="description" content="Đề cương, thao tác từng bước, câu lệnh mẫu, ma trận đề và rubrik cho khối Toán: bộ đề kiểm tra phân hóa tự chấm trên Google Forms, mã LaTeX, slide trực quan hóa hình học.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Nhóm thực hành 2 / 4 · Khối môn</p>
+      <h2 class="page">Toán — Bộ đề kiểm tra phân hóa tự chấm và slide trực quan hóa hình học</h2>
+      <p class="lead">Sản phẩm bắt buộc tại lớp theo Phụ lục: 01 bộ đề kiểm tra phân hóa dựng trên Google Forms kèm bản LaTeX, 01 slide PowerPoint trực quan hóa hình học hoặc đồ thị. Toàn bộ quy trình làm trên Hệ sinh thái Google; ChatGPT hoặc Claude chỉ dùng ở khâu sinh mã LaTeX.</p>
+    </div>
+    <div class="brand"><span class="mark">TO</span><div><strong style="font-size:14px">Học liệu Google &amp; AI</strong><p class="lead" style="font-size:13px;margin:0">Nghệ An · Đợt bồi dưỡng chuyên sâu</p></div></div>
+  </div>
+</header>
+<nav class="top"><div class="wrap"><ul>
+  <li><a href="index.html">Tổng quan</a></li>
+  <li><a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a></li>
+  <li><a href="quy-trinh-4c.html">Quy trình 4C</a></li>
+  <li><a href="cbql.html">Cán bộ quản lý</a></li>
+  <li><a href="ngu-van.html">Ngữ văn</a></li>
+  <li><a href="toan.html">Toán</a></li>
+  <li><a href="khtn.html">KHTN</a></li>
+  <li><a href="khxh.html">KHXH</a></li>
+  <li><a href="cau-lenh.html">Kho câu lệnh</a></li>
+  <li><a href="phieu-bai-tap.html">Phiếu bài tập</a></li>
+  <li><a href="rubrik.html">Rubrik</a></li>
+  <li><a href="can-cu.html">Căn cứ</a></li>
+</ul></div></nav>
+
+<main class="wrap">
+<ul class="toc">
+  <li><a href="#muc-tieu">Mục tiêu</a></li>
+  <li><a href="#thong-tin">Thông tin buổi học</a></li>
+  <li><a href="#chuan-bi">Chuẩn bị</a></li>
+  <li><a href="#thuc-hanh">Thực hành 6 bước</a></li>
+  <li><a href="#cau-lenh">Câu lệnh mẫu</a></li>
+  <li><a href="#mau">Sản phẩm mẫu đã điền</a></li>
+  <li><a href="#phantap">Phân hóa theo lớp</a></li>
+  <li><a href="#rubrik">Rubrik chấm tại lớp</a></li>
+  <li><a href="#offline">Phương án mất mạng</a></li>
+</ul>
+
+<section class="band" id="muc-tieu">
+  <h2>1. Mục tiêu và sản phẩm phải nộp</h2>
+  <p>Sau buổi thực hành, mỗi học viên rời lớp với đúng hai sản phẩm đã chạy được, không phải bản ý tưởng:</p>
+  <div class="grid c2">
+    <div class="card"><span class="kicker">Sản phẩm A</span><h3>Bộ đề kiểm tra phân hóa tự chấm</h3><p>Ma trận 4 mức (nhận biết, thông hiểu, vận dụng, vận dụng cao) và bộ đề đã nhập vào Google Forms ở chế độ Bài kiểm tra: có đáp án, điểm từng câu, phản hồi tự động. Kèm bản LaTeX dịch ra PDF.</p></div>
+    <div class="card"><span class="kicker">Sản phẩm B</span><h3>Slide trực quan hóa hình học hoặc đồ thị</h3><p>8–10 trang PowerPoint về một đối tượng biến thiên: tham số đồ thị hàm số, đường cao, quỹ tích. Mỗi trang có hình đúng tỉ lệ, số đo kèm theo, ghi chú giảng viên; kèm một trang hình học động mở offline.</p></div>
+  </div>
+  <div class="callout"><strong>Chuẩn “làm được” của buổi này</strong><p>Người khác nộp thử đề của bạn trên máy khác, Forms tự cộng điểm đúng ma trận và hiện phản hồi phù hợp; trang hình động mở bằng đúp chuột vẫn chạy, kéo hết cỡ thanh trượt không làm sai giả thiết. Còn chỗ phải giải thích miệng mới hiểu thì phần đó chưa xong.</p></div>
+</section>
+
+<section class="band" id="thong-tin">
+  <h2>2. Thông tin buổi học</h2>
+  <div class="table-scroll"><table>
+    <tr><th>Đối tượng</th><td>Giáo viên Toán THCS, chia phòng theo khối 6, 7, 8, 9 (không gộp bốn khối một phòng vì ma trận đề khác nhau).</td></tr>
+    <tr><th>Thời lượng</th><td>180 phút hoạt động liên tục; giảng viên tự bố trí giải lao, không tính vào thời lượng thực hành.</td></tr>
+    <tr><th>Công cụ chính</th><td>NotebookLM, Google AI Studio, Gemini Canvas, Google Forms; ChatGPT hoặc Claude cho mã LaTeX; GeoGebra; Google Slides và bản xuất PowerPoint.</td></tr>
+    <tr><th>Vật liệu thật</th><td>Một đề kiểm tra học kỳ trường đang dùng, bảng phân phối chương trình của tổ, bảng điểm đã ẩn danh của lớp mình, hình vẽ hoặc đồ thị đang dạy.</td></tr>
+    <tr><th>Cách nộp</th><td>Liên kết Google Forms đã bật tự chấm + tệp .pptx + tệp .tex và PDF của đề. Dán liên kết vào biểu mẫu thu sản phẩm của Ban Tổ chức.</td></tr>
+  </table></div>
+</section>
+
+<section class="band" id="chuan-bi">
+  <h2>3. Chuẩn bị trước khi vào lớp</h2>
+  <ul class="check">
+    <li>Tài khoản Google đã bật Gemini, Google AI Studio, NotebookLM và Google Forms (xem <a href="chuan-bi.html">trang Chuẩn bị &amp; an toàn</a>).</li>
+    <li>Tạo thư mục Drive <code>BUOI-TOAN/&lt;ten&gt;</code> gồm <code>01_De-cu</code>, <code>02_Ma-tran</code>, <code>03_Forms</code>, <code>04_LaTeX</code>, <code>05_Slide</code>.</li>
+    <li>Chọn trước một đề kiểm tra thật của trường (lớp, số tiết đã dạy, thời lượng 45 hay 90 phút, số câu dự kiến) và chép nguyên văn yêu cầu cần đạt của chương từ bảng phân phối chương trình của tổ; chưa có thì để trống, không đoán.</li>
+    <li>Một máy có trình duyệt và một máy có Office để kiểm tệp .pptx; không cài được phần mềm thì mang USB chứa sẵn tệp.</li>
+    <li>Không tải bài làm hoặc bảng điểm có tên học sinh lên công cụ; chỉ dùng đề và số liệu đã ẩn danh.</li>
+  </ul>
+</section>
+
+<section class="band" id="thuc-hanh">
+  <h2>4. Thực hành 6 bước</h2>
+  <p>Mỗi bước ghi rõ <em>nơi thao tác</em>, <em>việc làm</em>, <em>dấu hiệu đã xong</em>. Bước 3 chỉ nhập được khi bước 2 đã có đáp án kiểm chứng.</p>
+  <ol class="steps">
+    <li><b>Khai thác đề sẵn có bằng NotebookLM — 20 phút</b>
+      <p><em>Nơi:</em> notebooklm.google.com → Tạo sổ mới → tải 2–3 đề kiểm tra và bảng phân phối chương trình của tổ.</p>
+      <p><em>Làm:</em> Đặt ba câu buộc dẫn nguồn: đề cũ phân bố câu theo chương ra sao, mỗi câu mấy điểm; câu nào trùng một kỹ năng; câu nào học sinh hay sai nhất.</p>
+      <p><em>Kiểm tra:</em> Có bảng câu hỏi cũ theo chương kèm số điểm; mọi kết luận bấm được vào nguồn.</p>
+    </li>
+    <li><b>Sinh ma trận và bộ đề bằng AI Studio hoặc Gemini Canvas — 25 phút</b>
+      <p><em>Nơi:</em> aistudio.google.com hoặc gemini.google.com (Canvas), dán <a href="#cl-1">Câu lệnh 1</a>.</p>
+      <p><em>Làm:</em> Nhận ma trận 4 mức và bộ câu hỏi có lời giải, rồi thử lại <strong>từng đáp án</strong> bằng bảng tính hoặc hình vẽ nháp: thế nghiệm, tính lại tỉ số diện tích, xét điều kiện để phương trình có nghiệm. Câu không khớp thì xóa, không để “sửa sau”.</p>
+      <p><em>Kiểm tra:</em> Mọi câu có dòng “Kiểm chứng” ghi phép thử cụ thể; không hai câu trùng đáp án.</p>
+    </li>
+    <li><b>Nhập đề tự chấm vào Google Forms — 40 phút</b>
+      <p><em>Nơi:</em> forms.google.com, mỗi phần của đề một section, theo <a href="#cl-2">Câu lệnh 2</a>.</p>
+      <p><em>Làm:</em> Câu trắc nghiệm dùng loại Trắc nghiệm; câu có đáp số duy nhất dùng Trả lời ngắn và thêm đủ các khóa chấp nhận cho cùng một số. Vào Cài đặt → Bài kiểm tra để chỉ định đáp án, nhập điểm từng câu, chọn gửi phản hồi ngay; dựng nhánh phản hồi theo khoảng điểm ở section cuối. Công thức và hình chèn dưới dạng ảnh qua mục Thêm hình ảnh.</p>
+      <p><em>Kiểm tra:</em> Nộp thử ba lần trên máy khác — toàn đúng, sai rải rác, bỏ trống — điểm khớp ma trận, phản hồi đúng nhánh.</p>
+    </li>
+    <li><b>Sinh mã LaTeX cho công thức và hình — 25 phút</b>
+      <p><em>Nơi:</em> ChatGPT hoặc Claude theo <a href="#cl-3">Câu lệnh 3</a>, rồi dịch bằng TeX Live hoặc một trình soạn LaTeX trực tuyến.</p>
+      <p><em>Làm:</em> Nhận tệp .tex hoàn chỉnh: đầu đề, ghi chú làm bài, câu đánh số tự động, hình TikZ vẽ theo tọa độ tính từ dữ liệu, cuối tệp có đáp án. Đối chiếu ảnh TikZ với số liệu trong đề; lệch tỉ lệ thì sửa tọa độ, không kéo lệch bằng mắt.</p>
+      <p><em>Kiểm tra:</em> Dịch không lỗi, PDF in vừa khổ A4, nhãn điểm không chồng nét vẽ.</p>
+    </li>
+    <li><b>Dựng trang hình học động — 40 phút</b>
+      <p><em>Nơi:</em> GeoGebra Classroom cho đối tượng cần ràng buộc chặt; Google AI Studio cho tệp HTML tự chứa.</p>
+      <p><em>Làm:</em> GeoGebra: dựng theo giả thiết bằng công cụ trung điểm và đường vuông góc, gắn thanh trượt cho tham số, khóa đối tượng cố định, lấy liên kết nhúng vào slide. Tệp HTML: dán <a href="#cl-3">Câu lệnh 3</a> để có thanh trượt, ô số đo, nút phát, ô dự đoán. Kéo tới hai giá trị biên rồi đối chiếu với lời giải bước 2.</p>
+      <p><em>Kiểm tra:</em> Hệ thức vẫn đúng ở mọi vị trí kéo; tệp mở offline vẫn chạy.</p>
+    </li>
+    <li><b>Xuất PowerPoint và tự kiểm — 30 phút</b>
+      <p><em>Nơi:</em> Google Slides → Tệp → Tải xuống → Microsoft PowerPoint (.pptx).</p>
+      <p><em>Làm:</em> Đưa ảnh TikZ hoặc ảnh xuất từ GeoGebra vào slide kèm số đo, viết hai câu hỏi quan sát cho mỗi trang, thêm ghi chú giảng viên. Mở tệp .pptx trên máy có Office để kiểm font, vị trí nhãn, liên kết trang động. Điền <a href="phieu-bai-tap.html">phiếu tự kiểm</a> rồi dán liên kết nộp.</p>
+      <p><em>Kiểm tra:</em> Hai sản phẩm mở được trên Windows không cài Google Workspace; đề giấy và đề Forms khớp từng câu.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="band" id="cau-lenh">
+  <h2>5. Câu lệnh mẫu</h2>
+  <p>Thay đúng phần trong <code>[ ]</code> bằng dữ liệu thật; giữ nguyên các dòng ràng buộc, nhất là điều khoản kiểm chứng.</p>
+
+  <div class="prompt">
+    <header><b id="cl-1">Câu lệnh 1 · Ma trận 4 mức và bộ đề có kiểm chứng</b><button class="copy" data-target="cl-1-body">Sao chép</button></header>
+    <pre id="cl-1-body">Bạn là giáo viên Toán THCS soạn đề kiểm tra [giữa kì] môn [Đại số] lớp [8], thời gian làm bài [45] phút, hình thức [8 câu trắc nghiệm + 3 câu tự luận].
+
+DỮ LIỆU TÔI CUNG CẤP (không mở rộng ngoài chủ đề đã học):
+- Chủ đề đã dạy kèm số tiết: [liệt kê]
+- Đề trường tôi đang dùng: [dán nguyên văn]
+- Yêu cầu cần đạt lấy từ phân phối chương trình của tổ: [dán nguyên văn]
+- Tỉ lệ 4 mức: nhận biết [40]%, thông hiểu [30]%, vận dụng [20]%, vận dụng cao [10]%
+- Lớp tôi: [sĩ số, trình độ, lỗi phổ biến]
+
+NHIỆM VỤ:
+1) Ma trận đề: mỗi dòng một chủ đề, mỗi cột một mức, ô ghi số câu và số điểm, có dòng tổng.
+2) Sinh [11] câu theo đúng ma trận, đánh số C1, C2. Mỗi câu đủ: nội dung, bốn lựa chọn A B C D, đáp án, lời giải rút gọn, mức, điểm.
+3) Ba phương án sai phải ứng với ba lỗi thật (nhầm dấu khi chuyển vế, quên điều kiện, đọc sai đơn vị), nêu rõ mỗi phương án lộ lỗi gì.
+
+KIỂM CHỨNG BẮT BUỘC:
+- Mỗi câu thử lại bằng con đường khác (thế nghiệm vào phương trình, tính lại diện tích) rồi ghi "Kiểm chứng: [phép thử] cho kết quả [giá trị]". Không trình bày kết quả chưa thử lại.
+- Câu chứa tham số: nêu điều kiện để có nghiệm trên miền đã cho; tập nghiệm rỗng thì tự đánh dấu "câu này loại".
+- Rà toàn đề: không trùng đáp án, không hai câu cùng kiểm tra một kỹ năng; thấy trùng thì đổi dữ liệu câu và ghi rõ đã đổi gì.
+- Liệt kê mục "Sai sót thường gặp khi AI sinh đề": đáp án sai do tính nhầm, đề vô nghiệm, hai phương án trùng giá trị, hình vẽ không khớp số liệu, dữ liệu bịa đặt; kèm cách phát hiện mỗi loại trong 30 giây.
+- KHÔNG tự sáng tác dữ liệu đề, số liệu thống kê hay tình huống thực tế. Thiếu dữ liệu thì dừng lại hỏi tôi, không tự điền.</pre>
+  </div>
+
+  <div class="prompt">
+    <header><b id="cl-2">Câu lệnh 2 · Nhập đề vào Google Forms tự chấm</b><button class="copy" data-target="cl-2-body">Sao chép</button></header>
+    <pre id="cl-2-body">Bạn là giáo viên Toán hướng dẫn tôi đưa [11] câu đã duyệt vào Google Forms để form tự chấm. Dữ liệu câu hỏi, đáp án, điểm từng câu: [dán danh sách].
+
+NHIỆM VỤ: trả lời dạng thao tác, nêu đúng tên mục trong giao diện tiếng Việt, không lý thuyết.
+1) Bật chế độ Bài kiểm tra ở Cài đặt, chọn hiển thị điểm và thời điểm gửi phản hồi.
+2) Với từng câu: chọn loại câu hỏi (Trắc nghiệm, Trả lời ngắn, Checkboxes), cách chỉ định đáp án ở Khóa câu trả lời, cách nhập điểm, cách đặt điểm thưởng.
+3) Câu Trả lời ngắn có nhiều cách viết cùng một số (phân số, số thập phân, dấu chấm thay dấu phẩy): cách thêm nhiều khóa hợp lệ để không chấm oan.
+4) Công thức và hình vẽ: nói rõ Forms không nhận mã LaTeX, phải xuất thành ảnh rồi chèn bằng Thêm hình ảnh; cách giữ nét khi xem trên điện thoại.
+5) Viết sẵn phản hồi cho từng câu: câu đúng và câu sai khác nhau, câu sai chỉ rõ chủ đề cần ôn.
+6) Nhánh phản hồi theo khoảng điểm: section cuối có câu hỏi "Em đạt khoảng điểm nào" sau khi xem điểm, mỗi lựa chọn chuyển tới một section ôn tập tương ứng.
+
+RÀNG BUỘC:
+- Không nêu tính năng không có trong Google Forms của tài khoản cá nhân. Nếu cần tài khoản trường quản lý hoặc tiện ích bên thứ ba thì báo ngay, kèm cách thay thế.
+- Không tự thêm câu hỏi, không tự đổi thang điểm; thiếu đáp án hoặc điểm thì hỏi lại tôi, không tự sáng tác.</pre>
+  </div>
+
+  <div class="prompt">
+    <header><b id="cl-3">Câu lệnh 3 · Mã LaTeX cho đề và trang hình học động</b><button class="copy" data-target="cl-3-body">Sao chép</button></header>
+    <pre id="cl-3-body">Bạn là người hỗ trợ giáo viên Toán soạn hồ sơ in và trang trực quan. Làm hai sản phẩm cho đề [kiểm tra giữa kì lớp 8], dữ liệu:
+- Danh sách câu đã duyệt kèm đáp án và lời giải kiểm chứng: [dán]
+- Hình cần vẽ: [tên hình, độ dài và góc đã cho]
+- Đại lượng cho thay đổi ở trang động: [ví dụ AB chạy từ 6 đến 8]
+
+SẢN PHẨM 1 — một tệp .tex hoàn chỉnh in đề:
+- Font tiếng Việt, khổ A4, đầu đề ghi lớp và thời gian, ghi chú làm bài, mỗi câu đánh số tự động, chừa chỗ trả lời cho câu tự luận.
+- Hình TikZ vẽ theo tọa độ tính từ dữ liệu đã cho, nhãn điểm đặt ngoài hình, không chồng nét, không tràn lề; kèm bảng tọa độ để đối chiếu.
+- Cuối tệp có đáp án và lời giải ngắn tách sang trang riêng; nêu lệnh dịch chạy trên TeX Live cơ bản.
+
+SẢN PHẨM 2 — MỘT tệp HTML hoàn chỉnh mô phỏng động, CSS và JavaScript nằm trong cùng tệp, không thư viện ngoài, không cần Internet:
+- Mô phỏng [đối tượng thay đổi]: thanh trượt, nút phát và dừng, nút về cấu hình ban đầu, ô nhập giá trị.
+- Luôn hiển thị số đo biến thiên, giả thiết còn giữ sau khi kéo, điều kiện để hình tồn tại. Kéo tới giá trị vi phạm điều kiện thì dừng và ghi rõ lý do bằng tiếng Việt.
+- Có câu dự đoán "Khi [đại lượng] tăng thì [kết quả] thay đổi thế nào" và nút hiện đáp án.
+- Chữ thân tối thiểu 18px, dùng được bằng chuột và cảm ứng, không tràn ngang ở màn 360px; đúp chuột là chạy.
+- Cuối tệp ghi chú thích: công thức tính, miền giá trị tham số, hai cặp giá trị kiểm chứng để đối chiếu với lời giải.
+
+RÀNG BUỘC:
+- Hình đúng bản chất toán học: góc vuông đúng 90 độ, tam giác đều có ba cạnh bằng nhau thật, không vẽ minh họa lệch số liệu.
+- Không tự chọn số khi dữ liệu thiếu; hỏi lại tôi trước. Không dùng alert().</pre>
+  </div>
+</section>
+
+<section class="band" id="mau">
+  <h2>6. Sản phẩm mẫu đã điền nội dung</h2>
+  <p>Bản mẫu dùng dữ liệu giả định để minh họa mức chi tiết cần đạt; đây là mẫu để phân tích và sửa, không phải đề chính thức của đơn vị nào.</p>
+  <div class="callout rule"><strong>Ví dụ minh họa · Lớp 8, đề 45 phút, 11 câu, 10 điểm</strong><p>Chủ đề, tỉ lệ, số liệu đều giả định. Yêu cầu cần đạt và thang điểm trong mẫu là diễn đạt minh họa, phải đối chiếu bảng phân phối chương trình thật của trường và quy định kiểm tra đang áp dụng trước khi dùng.</p></div>
+  <div class="table-scroll"><table>
+    <caption>Ma trận đề minh họa đã điền</caption>
+    <thead><tr><th>Chủ đề</th><th>Nhận biết</th><th>Thông hiểu</th><th>Vận dụng</th><th>Vận dụng cao</th><th>Tổng</th></tr></thead>
+    <tbody>
+      <tr><td>Phân thức đại số</td><td>C1 · 1,0đ</td><td>C4 · 1,0đ</td><td>C9 · 1,0đ</td><td>—</td><td>3 câu · 3,0đ</td></tr>
+      <tr><td>Phương trình bậc nhất một biến</td><td>C2, C3 · 2,0đ</td><td>C5 · 1,0đ</td><td>C10 · 1,0đ</td><td>C11a · 0,5đ</td><td>5 câu · 4,5đ</td></tr>
+      <tr><td>Tam giác đồng dạng</td><td>C6 · 1,0đ</td><td>C7 · 1,0đ</td><td>—</td><td>C11b · 0,5đ</td><td>3 câu · 2,5đ</td></tr>
+      <tr><td><strong>Tổng</strong></td><td>4 câu · 4,0đ</td><td>3 câu · 3,0đ</td><td>2 câu · 2,0đ</td><td>2 câu · 1,0đ</td><td>11 câu · 10,0đ</td></tr>
+    </tbody>
+  </table></div>
+  <div class="table-scroll"><table>
+    <caption>Trích đoạn 3 câu hỏi có đáp án và căn cứ kiểm chứng</caption>
+    <thead><tr><th>Câu · mức</th><th>Nội dung</th><th>Đáp án và phương án sai</th><th>Căn cứ kiểm chứng</th></tr></thead>
+    <tbody>
+      <tr><td>C1 · nhận biết · 1,0đ</td><td>Điều kiện xác định của phân thức có tử x - 2 và mẫu x + 3</td><td>x khác -3. Phương án lấy x khác 2 nhầm tử với mẫu; phương án gộp hai giá trị nhầm điều kiện bằng 0</td><td>Thay x = -3 vào mẫu được 0 nên phân thức không xác định; thay x = 2 mẫu vẫn khác 0.</td></tr>
+      <tr><td>C5 · thông hiểu · 1,0đ</td><td>Giải phương trình 3x - 7 = 2x + 5</td><td>x = 12. Phương án x = -2 do quên đổi dấu khi chuyển vế; x = 2 do lấy 7 trừ 5</td><td>Thay x = 12: hai vế đều 29. Thử x = -2 cho vế trái -13, vế phải 1 nên loại.</td></tr>
+      <tr><td>C11b · vận dụng cao · 0,5đ</td><td>Tam giác ABC vuông tại A, AB = 6, AC = 8, đường cao AH; tính tỉ số diện tích ABH và ACH</td><td>9 phần 16</td><td>BC = 10, BH = 3,6; HC = 6,4; AH = 4,8. Hai diện tích 8,64 và 15,36, thương 0,5625 trùng 9 phần 16.</td></tr>
+    </tbody>
+  </table></div>
+  <details><summary>Trang slide mô tả hình học (bản mẫu)</summary><div class="inside">
+    <p><em>Tiêu đề:</em> Đường cao AH lớn nhất khi nào? Tam giác ABC vuông tại A, cạnh huyền BC = 10 cố định.</p>
+    <p><em>Phần tử trên trang:</em> hình tam giác vuông với H là chân đường cao; bên phải là đồ thị AH theo AB khi AB chạy từ 6 đến 8; bảng ba giá trị AB = 6 cho AH = 4,80, AB = 5 căn 2 cho AH = 5,00, AB = 8 cho AH = 4,80; phía dưới là liên kết tệp HTML và trang GeoGebra mở cùng màn hình.</p>
+    <p><em>Câu hỏi quan sát:</em> Vì sao AB = 6 và AB = 8 cho cùng độ dài AH? AH lớn nhất khi tam giác có dạng gì?</p>
+    <p><em>Ghi chú giảng viên:</em> AH bằng tích AB nhân AC chia BC; kiểm tra nhanh bằng tam giác vuông cân, khi đó AH bằng nửa BC tức 5.</p>
+  </div></details>
+</section>
+
+<section class="band" id="phantap">
+  <h2>7. Phân hóa theo khối và theo học sinh</h2>
+  <div class="grid c2">
+    <div class="card"><h3>Khối 6–7</h3><p>Đề tự chấm toàn bộ bằng câu trắc nghiệm và trả lời ngắn về số học, phân số, hình phẳng; công thức viết bằng ký tự thường, chưa dùng LaTeX phức tạp. Ma trận thiên về nhận biết và thông hiểu. Slide trực quan hóa theo hướng đo đạc rồi dự đoán: chu vi, diện tích, tỉ lệ thuận nghịch.</p></div>
+    <div class="card"><h3>Khối 8–9</h3><p>Có câu tự luận chấm tay ở vận dụng cao; dùng LaTeX và TikZ cho biểu thức cùng hình vẽ. Câu chứa tham số bắt buộc nêu điều kiện nghiệm. Slide khảo sát biến thiên của đồ thị hàm số và quỹ tích, kèm trang hình động để học sinh tự kiểm tra dự đoán.</p></div>
+  </div>
+  <div class="callout warn"><strong>Học sinh thiếu thiết bị hoặc mạng</strong><p>Xuất đề Forms ra PDF để in, chấm tay theo bảng đáp án rồi nhập điểm sau. Trang hình động chạy trên một máy nối máy chiếu, cả lớp lần lượt lên kéo thanh trượt và ghi số đo vào phiếu; học sinh chép bảng giá trị từ slide thay vì mở tệp.</p></div>
+</section>
+
+<section class="band" id="rubrik">
+  <h2>8. Rubrik chấm tại lớp</h2>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Tiêu chí</th><th>Mức 3 · Đạt yêu cầu nộp</th><th>Mức 2 · Cần sửa</th><th>Mức 1 · Chưa đạt</th></tr></thead>
+    <tbody>
+      <tr><td>Độ chính xác toán học</td><td>Mọi câu có dòng kiểm chứng ghi rõ phép thử; đáp án khớp lời giải; điều kiện của tham số nêu đầy đủ.</td><td>Còn vài câu chỉ có đáp án, chưa thử lại.</td><td>Đáp án sai, phương trình vô nghiệm mà không phát hiện, dữ liệu đề tự bịa.</td></tr>
+      <tr><td>Ma trận phân hóa</td><td>Bốn mức rõ ràng, mỗi câu đúng mức và điểm, phương án sai tương ứng lỗi học sinh thật.</td><td>Thiên lệch nhận biết, phương án sai chọn tùy ý.</td><td>Không có ma trận, hoặc tổng điểm không khớp đề.</td></tr>
+      <tr><td>Đề tự chấm chạy được</td><td>Forms tự cộng điểm đúng thang, phản hồi theo câu và theo khoảng điểm; nộp thử ba lần cho kết quả như mong đợi.</td><td>Chấm được nhưng thiếu phản hồi hoặc lệch thang điểm.</td><td>Chưa bật chế độ Bài kiểm tra, vẫn phải chấm tay.</td></tr>
+      <tr><td>Slide không vẽ sai hình</td><td>Hình đúng tỉ lệ và đúng giả thiết, số đo cập nhật khi kéo, có câu hỏi quan sát và ghi chú giảng viên.</td><td>Hình đẹp nhưng lệch tỉ lệ, thiếu số đo kiểm chứng.</td><td>Hình sai bản chất, ví dụ góc vuông không đúng 90 độ.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note-src">Bản nộp đạt gồm liên kết Forms, tệp .pptx, tệp .tex và PDF mở được trên máy khác. Rubrik chi tiết và phiếu tự kiểm ở <a href="rubrik.html">trang Rubrik</a>.</p>
+</section>
+
+<section class="band" id="offline">
+  <h2>9. Phương án khi mất mạng hoặc không có tài khoản</h2>
+  <ul class="check">
+    <li>Ma trận đề: dùng mẫu in sẵn ở <a href="phieu-bai-tap.html">phiếu bài tập</a>, điền tay bốn mức rồi nhập lại sau.</li>
+    <li>Công thức: gõ bằng Chèn phương trình trong Word hoặc LibreOffice, giữ nguyên cấu trúc câu để chuyển sang LaTeX khi có mạng.</li>
+    <li>Google Forms: lưu câu hỏi và đáp án trong tờ tính trên máy; mất mạng thì in đề PDF, chấm tay theo bảng đáp án đã chuẩn bị.</li>
+    <li>Hình học động và slide: giữ tệp HTML trên máy mở bằng đúp chuột, dựng slide trực tiếp trong PowerPoint với dàn ý viết tay và ảnh xuất từ GeoGebra bản cài đặt.</li>
+    <li>Không có tài khoản Google: dùng tài khoản trường hoặc form gốc của giảng viên, học viên sao chép form về tệp riêng rồi nộp liên kết bản sao.</li>
+  </ul>
+</section>
+
+<div class="pager">
+  <a href="quy-trinh-4c.html"><span>Trước</span><b>Quy trình 4C → slide</b></a>
+  <a href="khtn.html" style="text-align:right"><span>Tiếp theo</span><b>Khối KHTN</b></a>
+</div>
+</main>
+
+<footer class="site"><div class="wrap">Học liệu bồi dưỡng chuyên sâu AI · Hệ sinh thái Google · Nghệ An 2026. Nội dung thực hành và ví dụ do nhóm giảng viên biên soạn cho lớp tập huấn; yêu cầu của Sở GD&amp;ĐT ghi tại <a href="can-cu.html">trang Căn cứ</a>.</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

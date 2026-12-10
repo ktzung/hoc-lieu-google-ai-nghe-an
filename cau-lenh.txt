@@ -1,0 +1,382 @@
+KHO CAU LENH - BO HOC LIEU AI, HE SINH THAI GOOGLE VA NANG LUC SO
+Nghe An, dot boi duong chuyen sau thang 12/2026
+----------------------------------------------------------------------
+
+=== Dùng chung · Câu lệnh khuôn · Dàn ý 4C dùng cho mọi môn ===
+
+Bạn là tổ trưởng chuyên môn đang duyệt giáo án. Hãy lập kịch bản tiết học theo mô hình 4C.
+
+DỮ LIỆU CỦA TÔI (chỉ dùng những gì tôi đưa; không tự thêm sự kiện, số liệu, trích dẫn):
+- Môn và lớp: [ví dụ Ngữ văn 8]
+- Tên bài hoặc đoạn trích: [dán]
+- Yêu cầu cần đạt của tiết, nguyên văn từ phân phối chương trình trường tôi: [dán]
+- Thời lượng: [45] phút
+- Đặc điểm học sinh: [sĩ số, trình độ, lỗi phổ biến]
+- Thiết bị có ở lớp: [máy chiếu một màn / học sinh có điện thoại / không có mạng]
+
+ĐẦU RA:
+Bảng 4 hàng theo thứ tự Challenge – Construct – Apply – Communicate. Mỗi hàng đủ 5 cột:
+1) Tên hoạt động và số phút;
+2) Việc của giáo viên (lời nói cụ thể, không viết "giảng viên hướng dẫn");
+3) Việc của học sinh và SẢN PHẨM học sinh tạo ra (sản phẩm phải thu được, nhìn được);
+4) Dấu hiệu kiểm tra: dựa vào gì để kết luận đạt, mức nào thì chưa;
+5) Câu chuyển tiếp giáo viên nói khi sang hoạt động sau.
+
+SAU BẢNG, VIẾT THÊM:
+- 3 điểm dễ khiến tiết học thất bại với đúng nhóm học sinh tôi mô tả;
+- 2 vị trí nên chèn video hoặc mô phỏng, ghi rõ video đó trả lời câu hỏi gì của học sinh;
+- 1 phương án dạy khi mất điện hoặc mất mạng.
+
+RÀNG BUỘC: tổng phút đúng bằng thời lượng tôi cho; không hoạt động nào chỉ có nghe và chép; nếu thiếu dữ liệu thì dừng lại hỏi tôi, không tự sáng tác.
+
+----------------------------------------------------------------------
+
+=== Dùng chung · Apps Script · Chuyển dàn ý 4C đã duyệt thành Google Slides ===
+
+/**
+ * Chuyen dan y 4C da duyet thanh mot bo Google Slides.
+ * Cach dung: Google Sheets > Extensions > Apps Script, dan doan nay,
+ * dien noi dung cua minh vao doi tuong danY roi bam Run.
+ * Lan chay dau tien se hoi quyen; cho phep va chay lai.
+ */
+function taoSlideTuDanY() {
+  var danY = {
+    tieuDe: 'THAY TEN BAI DAY VAO DAY',
+    lop: 'Lop 8',
+    hoatDong: [
+      {ten: 'Challenge - Mo van de', phut: 5,
+       giaoVien: 'Chieu doan video 6 giay va hoi dieu gi bat ngo',
+       hocSinh: 'Viet 1 cau tra loi ra giay note',
+       sanPham: 'Cau tra loi cua moi hoc sinh',
+       kiemTra: '100% hoc sinh co 1 cau, khong trung nhau'},
+      {ten: 'Construct - Hinh thanh kien thuc', phut: 15,
+       giaoVien: 'To chuc doc tim hieu theo nhom, dot len bang so sanh',
+       hocSinh: 'Lap bang so sanh va trinh bay 1 phut',
+       sanPham: 'Bang so sanh nho duoc 4 y',
+       kiemTra: 'Co dan bang so dong trong van ban'},
+      {ten: 'Apply - Luyen tap', phut: 15,
+       giaoVien: 'Mở tro choi doc hieu tren man chieu',
+       hocSinh: 'Choi va ghi cau minh chon sai',
+       sanPham: 'Ket qua choi luu lai',
+       kiemTra: 'Dat tu 5/8 cau va giai thich duoc 1 cau sai'},
+      {ten: 'Communicate - Van dung', phut: 10,
+       giaoVien: 'Giao nhiem vu viet doan van',
+       hocSinh: 'Viet doan van 5-7 cau vao Google Docs',
+       sanPham: 'Doan van cua hoc sinh',
+       kiemTra: 'Co 1 dan cho va 1 lien he thuc te'}
+    ]
+  };
+
+  var prs = SlidesApp.create(danY.tieuDe + ' — ' + danY.lop);
+  var W = prs.getPageWidth();
+  var H = prs.getPageHeight();
+
+  var trangDau = prs.getSlides()[0];
+  trangDau.getTextShapes().forEach(function (h) { h.remove(); });
+  themChu(trangDau, danY.tieuDe, W * 0.08, H * 0.34, W * 0.84, H * 0.22, 34, true);
+  themChu(trangDau, danY.lop, W * 0.08, H * 0.58, W * 0.84, H * 0.10, 20, false);
+  themGhiChu(trangDau, 'Kiem tra tong thoi luong truoc khi vao lop: ' + tongPhut(danY) + ' phut.');
+
+  danY.hoatDong.forEach(function (hd, i) {
+    var s = prs.appendSlide(SlidesApp.PrebuiltLayout.BLANK);
+    themChu(s, (i + 1) + '. ' + hd.ten + ' — ' + hd.phut + ' phút',
+      W * 0.06, H * 0.08, W * 0.88, H * 0.12, 28, true);
+
+    var dong = [
+      ['Việc của giáo viên', hd.giaoVien],
+      ['Việc của học sinh', hd.hocSinh],
+      ['Sản phẩm cần thu', hd.sanPham],
+      ['Dấu hiệu kiểm tra đạt', hd.kiemTra]
+    ];
+    dong.forEach(function (hang, j) {
+      var y = H * (0.25 + j * 0.17);
+      themChu(s, hang[0], W * 0.06, y, W * 0.26, H * 0.15, 15, true);
+      themChu(s, hang[1], W * 0.35, y, W * 0.59, H * 0.15, 15, false);
+    });
+    themGhiChu(s, 'Chuyển tiếp: nêu lại 1 ý của hoạt động này rồi nối sang hoạt động sau.');
+  });
+
+  Logger.log('Đã tạo bộ slide: ' + prs.getUrl());
+}
+
+function themChu(trang, chu, x, y, w, h, size, dam) {
+  var box = trang.insertTextBox(chu, x, y, w, h);
+  box.getTextStyle().setFontSize(size).setBold(!!dam);
+  return box;
+}
+
+function themGhiChu(trang, chu) {
+  var notes = trang.getNotesSlide();
+  if (notes) { notes.getTextShape().setText(chu); }
+}
+
+function tongPhut(danY) {
+  var t = 0;
+  danY.hoatDong.forEach(function (hd) { t += hd.phut; });
+  return t;
+}
+
+----------------------------------------------------------------------
+
+=== Cán bộ quản lý · Câu lệnh a · Khung kế hoạch năm học, báo cáo sơ kết ===
+
+Bạn là cán bộ văn phòng nhiều năm soạn văn bản quản lý trường phổ thông. Lập khung nội dung và bản nháp cho [kế hoạch năm học / báo cáo sơ kết] của [trường, cấp học], kỳ [năm học].
+
+DỮ LIỆU, nguồn duy nhất được dùng: [dán số liệu rút gọn: sĩ số, số lớp, giáo viên theo tổ, kết quả kỳ trước; nguyên văn nhiệm vụ cấp trên giao; điều kiện thật của đơn vị]
+
+NHIỆM VỤ: Đủ bảy khối: căn cứ ban hành, đặc điểm tình hình, mục tiêu, chỉ tiêu, nhiệm vụ và giải pháp, tổ chức thực hiện, phụ lục. Mỗi chỉ tiêu ghi Tên, đơn vị đo, kỳ trước, đích, căn cứ; mỗi giải pháp ghi Việc, sản phẩm đầu, ai phụ trách, mốc thời gian.
+
+RÀNG BUỘC: Không tự tạo số liệu, thiếu thì ghi [khảo sát bổ sung]. Không nêu tên, số, ngày tháng của văn bản pháp quy hay văn bản chỉ đạo nào nếu tôi không dán nguyên văn; thiếu nguồn thì ghi [cần đối chiếu văn bản hiện hành]. Không viết phần thể thức. Cuối đoạn có số liệu ghi tên tệp và cột nguồn.
+
+----------------------------------------------------------------------
+
+=== Cán bộ quản lý · Câu lệnh b · Tiện ích Apps Script nhắc tiến độ ===
+
+Bạn là lập trình viên Google Apps Script. Viết tiện ích chạy trong Google Sheets theo dõi tiến độ [nộp kế hoạch cá nhân theo tổ chuyên môn].
+
+BẢNG NGUỒN đã tạo sẵn, tên trang "TienDo", dòng một là tiêu đề. Cột kèm kiểu dữ liệu: [dán: MaCV văn bản, To danh sách giá trị, TenCongViec văn bản, NgayGiao ngày, Han ngày, TrangThai danh sách giá trị, TyLe số, MinhChung đường dẫn]
+
+NHIỆM VỤ:
+1) kiemTraTienDo: việc có Han trong ba ngày tới mà TrangThai khác Hoan thanh thì ghi dòng cảnh báo vào trang CanhBao, định danh bằng MaCV.
+2) soanThuNhac: gom cảnh báo theo tổ, viết thư cho từng tổ trưởng vào trang ThuNhac để tôi dán vào Gmail, không gửi tự động.
+3) taoLichNhip: tạo sự kiện Calendar cho việc sắp tới hạn, chỉ mời email tổ chức.
+4) Menu "Quan tri Tien do" gọi ba hàm; đọc tên trang và cột từ trang CaiDat; kèm các bước cài đặt, đặt trigger hằng ngày, chỉ rõ dòng tôi phải sửa.
+
+RÀNG BUỘC: Chỉ dùng dịch vụ Google có sẵn, không thư viện ngoài, không khóa API. Bảng không chứa họ tên đầy đủ, ngày sinh, số điện thoại, số định danh của giáo viên và học sinh; định danh bằng cột mã. Không tự thêm cột dữ liệu cá nhân, không ghi đè dữ liệu gốc. Kiểu cột chưa rõ thì hỏi lại trước khi viết code.
+
+----------------------------------------------------------------------
+
+=== Cán bộ quản lý · Câu lệnh c · Khung slide điều hành dựng từ bảng KPI ===
+
+Bạn là chuyên viên phân tích dữ liệu giáo dục hỗ trợ hiệu trưởng chuẩn bị báo cáo điều hành.
+
+DỮ LIỆU, trang KPI trong Sheets dán nguyên văn và đã bỏ tên cá nhân: [dán: ma chi bao, ten chi bao, don vi, ky truoc, hien tai, dich, do lech, nguon, ky bao cao]
+
+NHIỆM VỤ:
+1) Đề xuất sáu trang slide. Mỗi trang có tiêu đề là một KẾT LUẬN quản trị chứa con số chứ không phải tên biểu đồ, kèm tên chỉ báo, loại biểu đồ, ba gạch đầu dòng, một câu hỏi quyết định.
+2) Chọn biểu đồ theo câu hỏi: so sánh giữa các đơn vị thì cột, cơ cấu thì cột chồng, diễn biến thời gian thì đường, hai chỉ số liên quan thì phân tán, nhiều chỉ tiêu cùng thang thì radar; nêu vì sao chọn.
+3) Thiết kế trang dashboard cuối: bốn ô chỉ báo đặt ở đâu, thang màu thế nào để thấy tình trạng dưới đích trong ba giây.
+4) Liệt kê số liệu còn thiếu, mâu thuẫn và câu hỏi phải xác minh trước khi trình.
+
+RÀNG BUỘC: Chỉ dùng số liệu tôi dán; không nội suy, không ngoại suy xu hướng, không làm tròn theo hướng có lợi, không đổi đơn vị. Mọi số liệu kèm kỳ báo cáo và cột nguồn. Chưa chứng minh được nguyên nhân thì ghi can kiem chung. Không nêu tên giáo viên, học sinh, đơn vị bạn; không đề xuất nhân sự, thi đua cá nhân, tài chính.
+
+----------------------------------------------------------------------
+
+=== Cán bộ quản lý · Câu lệnh d · Bản nháp biên bản họp từ tệp ghi âm ===
+
+Bạn là thư ký hội đồng sư phạm. Dựa trên NỘI DUNG TÔI CUNG CẤP là bản chuyển lời từ tệp ghi âm đang mở trong sổ, lập BẢN NHÁP BIÊN BẢN. Đây là bản nháp, chưa có giá trị pháp lý.
+
+THÔNG TIN TÔI NHẬP, không suy ra từ bản ghi âm: tên cuộc họp, ngày, địa điểm; chủ tọa, thư ký, thành phần theo nhóm; số đại biểu và thể thức biểu quyết.
+
+NHIỆM VỤ, trả về đúng bảy mục:
+1) Thời gian, địa điểm, thành phần ghi theo nhóm, để dòng trống cho thư ký điền danh sách kèm chữ ký.
+2) Nội dung tách theo từng vấn đề: ý kiến chính, số liệu nêu tại cuộc họp, căn cứ nếu người phát biểu có dẫn.
+3) Kết luận của chủ tọa: sao nguyên văn câu nghe rõ; đoạn không rõ ghi [đối chiếu ghi chú thư ký].
+4) Biểu quyết: chỉ ghi số ý kiến đúng như bản ghi âm cung cấp, thiếu thì để trống.
+5) Phân công: việc, tổ hoặc bộ phận phụ trách, thời hạn.
+6) Danh mục tệp đính kèm cần bổ sung vào hồ sơ.
+7) DANH SÁCH NGHI VẤN: mọi tên riêng, chức danh, con số, ngày tháng, tên văn bản có khả năng nhận dạng sai, kèm vị trí cần nghe lại.
+
+RÀNG BUỘC: Không tự thêm nội dung, không suy đoán ý người nói, không viết câu các đại biểu nhất trí nếu dữ liệu không nói vậy. Không tự điền số hiệu văn bản hay tên căn cứ pháp lý. Không kết luận về tính hợp lệ của cuộc họp và thẩm quyền ban hành. Đầu bản nháp ghi: Bản nháp do công cụ tạo, thư ký rà soát, chủ tọa ký duyệt trước khi phát hành.
+
+----------------------------------------------------------------------
+
+=== Ngữ văn · Câu lệnh 1 · Kịch bản 4C cho một tiết Ngữ văn ===
+
+Bạn là giáo viên Ngữ văn THCS đang soạn tiết [tên văn bản] cho học sinh lớp [6/7/8/9], thời lượng [45] phút.
+
+DỮ LIỆU TÔI CUNG CẤP (bắt buộc bám sát, không tự thêm chi tiết ngoài văn bản):
+- Đoạn trích: [dán đoạn trích hoặc tóm tắt các tình tiết chính]
+- Yêu cầu cần đạt của tiết, nguyên văn từ phân phối chương trình: [dán]
+- Học sinh của tôi: [mô tả thật: sĩ số, trình độ, điểm yếu phổ biến]
+
+NHIỆM VỤ: Lập kịch bản tiết học theo mô hình 4C (Khởi động – Hình thành kiến thức – Luyện tập – Vận dụng).
+Mỗi hoạt động ghi đủ 5 dòng:
+1) Tên hoạt động và thời lượng phút;
+2) Việc của giáo viên;
+3) Việc của học sinh và sản phẩm học sinh phải tạo ra;
+4) Cách kiểm tra: dựa vào dấu hiệu nào thì kết luận đạt;
+5) Câu lệnh chuyển tiếp (lời nói của giáo viên, 1–2 câu).
+
+RÀNG BUỘC:
+- Tổng thời lượng đúng [45] phút.
+- Ít nhất một hoạt động học sinh nói hoặc viết ra sản phẩm cụ thể; không chấp nhận hoạt động chỉ nghe.
+- Sau kịch bản, liệt kê riêng: 3 chi tiết nghệ thuật cần hỏi học sinh và 2 câu hỏi dễ gây tranh luận.
+- Đánh dấu những chỗ bạn suy đoán ngoài dữ liệu tôi đưa bằng chữ [cần kiểm chứng].
+
+----------------------------------------------------------------------
+
+=== Ngữ văn · Câu lệnh 2 · Mô tả cảnh cho Veo 3 ===
+
+Viết 2 phương án mô tả video 6–8 giây cho tiết Ngữ văn [tên văn bản], lớp [6/7/8/9].
+
+Mục đích video: giúp học sinh hình dung bối cảnh lịch sử – không gian sống của nhân vật trước khi đọc đoạn trích. Video KHÔNG minh họa trực tiếp cảnh bạo lực, không tái dựng chân dung tác giả thật.
+
+Mỗi phương án trình bày đủ 4 lớp, viết liền mạch một đoạn để dán trực tiếp vào Veo:
+1) Bối cảnh thời gian, địa điểm cụ thể theo đúng giai đoạn của tác phẩm;
+2) Nhân vật hoặc vật thể trong khung hình, trang phục và đạo cụ phù hợp giai đoạn;
+3) Chuyển động máy quay và chuyển động trong khung hình;
+4) Ánh sáng, màu sắc, không khí, tốc độ.
+
+Kèm mỗi phương án:
+- 3 điều phải kiểm tra sau khi tạo (độ đúng lịch sử, chữ viết xuất hiện trong khung hình, khuôn mặt bị méo);
+- 1 câu hỏi dành cho học sinh sau khi xem;
+- cảnh báo nếu mô tả dễ sinh chi tiết sai lệch so với văn bản.
+
+----------------------------------------------------------------------
+
+=== Ngữ văn · Câu lệnh 3 · Trò chơi đọc hiểu một tệp HTML ===
+
+Tạo cho tôi MỘT tệp HTML hoàn chỉnh (nội dung CSS và JavaScript nằm trong cùng tệp, không dùng thư viện ngoài, không cần Internet) làm trò chơi đọc hiểu cho tiết [tên văn bản], lớp [6/7/8/9].
+
+DỮ LIỆU:
+- Ngân hàng câu hỏi tôi soạn: [dán 5–8 câu, mỗi câu ghi rõ 4 lựa chọn, đáp án đúng, căn cứ là câu/chi tiết nào trong văn bản]
+
+YÊU CẦU SẢN PHẨM:
+- Tên trò chơi: [đặt tên]; màn hình mở đầu có hướng dẫn 2 câu.
+- Lần lượt từng câu; sau khi chọn, hiện NGAY phản hồi: đúng/sai, giải thích vì sao đúng và vì sao các lựa chọn kia sai, kèm trích dẫn chi tiết trong văn bản làm căn cứ.
+- Có điểm, số câu đã làm, thanh tiến trình; kết thúc hiện bảng xếp hạng cục bộ lưu bằng localStorage.
+- Nút “Chơi lại”, nút “Xem lại câu sai”.
+- Giao diện chữ đủ lớn cho học sinh ngồi cuối lớp (thân bài tối thiểu 18px), dùng được trên điện thoại, không tràn ngang.
+- Cuối tệp, trong phần chú thích, ghi rõ: số câu, đáp án, căn cứ từng câu để giáo viên đối chiếu.
+
+RÀNG BUỘC KỸ THUẬT:
+- Mở bằng đúp chuột là chạy, không cần máy chủ.
+- Không dùng alert(); mọi phản hồi hiển thị trong trang.
+- Nếu thiếu dữ liệu ở ngân hàng câu hỏi, dừng lại và hỏi tôi bổ sung, không tự sáng tác câu hỏi.
+
+----------------------------------------------------------------------
+
+=== Toán · Câu lệnh 1 · Ma trận 4 mức và bộ đề có kiểm chứng ===
+
+Bạn là giáo viên Toán THCS soạn đề kiểm tra [giữa kì] môn [Đại số] lớp [8], thời gian làm bài [45] phút, hình thức [8 câu trắc nghiệm + 3 câu tự luận].
+
+DỮ LIỆU TÔI CUNG CẤP (không mở rộng ngoài chủ đề đã học):
+- Chủ đề đã dạy kèm số tiết: [liệt kê]
+- Đề trường tôi đang dùng: [dán nguyên văn]
+- Yêu cầu cần đạt lấy từ phân phối chương trình của tổ: [dán nguyên văn]
+- Tỉ lệ 4 mức: nhận biết [40]%, thông hiểu [30]%, vận dụng [20]%, vận dụng cao [10]%
+- Lớp tôi: [sĩ số, trình độ, lỗi phổ biến]
+
+NHIỆM VỤ:
+1) Ma trận đề: mỗi dòng một chủ đề, mỗi cột một mức, ô ghi số câu và số điểm, có dòng tổng.
+2) Sinh [11] câu theo đúng ma trận, đánh số C1, C2. Mỗi câu đủ: nội dung, bốn lựa chọn A B C D, đáp án, lời giải rút gọn, mức, điểm.
+3) Ba phương án sai phải ứng với ba lỗi thật (nhầm dấu khi chuyển vế, quên điều kiện, đọc sai đơn vị), nêu rõ mỗi phương án lộ lỗi gì.
+
+KIỂM CHỨNG BẮT BUỘC:
+- Mỗi câu thử lại bằng con đường khác (thế nghiệm vào phương trình, tính lại diện tích) rồi ghi "Kiểm chứng: [phép thử] cho kết quả [giá trị]". Không trình bày kết quả chưa thử lại.
+- Câu chứa tham số: nêu điều kiện để có nghiệm trên miền đã cho; tập nghiệm rỗng thì tự đánh dấu "câu này loại".
+- Rà toàn đề: không trùng đáp án, không hai câu cùng kiểm tra một kỹ năng; thấy trùng thì đổi dữ liệu câu và ghi rõ đã đổi gì.
+- Liệt kê mục "Sai sót thường gặp khi AI sinh đề": đáp án sai do tính nhầm, đề vô nghiệm, hai phương án trùng giá trị, hình vẽ không khớp số liệu, dữ liệu bịa đặt; kèm cách phát hiện mỗi loại trong 30 giây.
+- KHÔNG tự sáng tác dữ liệu đề, số liệu thống kê hay tình huống thực tế. Thiếu dữ liệu thì dừng lại hỏi tôi, không tự điền.
+
+----------------------------------------------------------------------
+
+=== Toán · Câu lệnh 2 · Nhập đề vào Google Forms tự chấm ===
+
+Bạn là giáo viên Toán hướng dẫn tôi đưa [11] câu đã duyệt vào Google Forms để form tự chấm. Dữ liệu câu hỏi, đáp án, điểm từng câu: [dán danh sách].
+
+NHIỆM VỤ: trả lời dạng thao tác, nêu đúng tên mục trong giao diện tiếng Việt, không lý thuyết.
+1) Bật chế độ Bài kiểm tra ở Cài đặt, chọn hiển thị điểm và thời điểm gửi phản hồi.
+2) Với từng câu: chọn loại câu hỏi (Trắc nghiệm, Trả lời ngắn, Checkboxes), cách chỉ định đáp án ở Khóa câu trả lời, cách nhập điểm, cách đặt điểm thưởng.
+3) Câu Trả lời ngắn có nhiều cách viết cùng một số (phân số, số thập phân, dấu chấm thay dấu phẩy): cách thêm nhiều khóa hợp lệ để không chấm oan.
+4) Công thức và hình vẽ: nói rõ Forms không nhận mã LaTeX, phải xuất thành ảnh rồi chèn bằng Thêm hình ảnh; cách giữ nét khi xem trên điện thoại.
+5) Viết sẵn phản hồi cho từng câu: câu đúng và câu sai khác nhau, câu sai chỉ rõ chủ đề cần ôn.
+6) Nhánh phản hồi theo khoảng điểm: section cuối có câu hỏi "Em đạt khoảng điểm nào" sau khi xem điểm, mỗi lựa chọn chuyển tới một section ôn tập tương ứng.
+
+RÀNG BUỘC:
+- Không nêu tính năng không có trong Google Forms của tài khoản cá nhân. Nếu cần tài khoản trường quản lý hoặc tiện ích bên thứ ba thì báo ngay, kèm cách thay thế.
+- Không tự thêm câu hỏi, không tự đổi thang điểm; thiếu đáp án hoặc điểm thì hỏi lại tôi, không tự sáng tác.
+
+----------------------------------------------------------------------
+
+=== Toán · Câu lệnh 3 · Mã LaTeX cho đề và trang hình học động ===
+
+Bạn là người hỗ trợ giáo viên Toán soạn hồ sơ in và trang trực quan. Làm hai sản phẩm cho đề [kiểm tra giữa kì lớp 8], dữ liệu:
+- Danh sách câu đã duyệt kèm đáp án và lời giải kiểm chứng: [dán]
+- Hình cần vẽ: [tên hình, độ dài và góc đã cho]
+- Đại lượng cho thay đổi ở trang động: [ví dụ AB chạy từ 6 đến 8]
+
+SẢN PHẨM 1 — một tệp .tex hoàn chỉnh in đề:
+- Font tiếng Việt, khổ A4, đầu đề ghi lớp và thời gian, ghi chú làm bài, mỗi câu đánh số tự động, chừa chỗ trả lời cho câu tự luận.
+- Hình TikZ vẽ theo tọa độ tính từ dữ liệu đã cho, nhãn điểm đặt ngoài hình, không chồng nét, không tràn lề; kèm bảng tọa độ để đối chiếu.
+- Cuối tệp có đáp án và lời giải ngắn tách sang trang riêng; nêu lệnh dịch chạy trên TeX Live cơ bản.
+
+SẢN PHẨM 2 — MỘT tệp HTML hoàn chỉnh mô phỏng động, CSS và JavaScript nằm trong cùng tệp, không thư viện ngoài, không cần Internet:
+- Mô phỏng [đối tượng thay đổi]: thanh trượt, nút phát và dừng, nút về cấu hình ban đầu, ô nhập giá trị.
+- Luôn hiển thị số đo biến thiên, giả thiết còn giữ sau khi kéo, điều kiện để hình tồn tại. Kéo tới giá trị vi phạm điều kiện thì dừng và ghi rõ lý do bằng tiếng Việt.
+- Có câu dự đoán "Khi [đại lượng] tăng thì [kết quả] thay đổi thế nào" và nút hiện đáp án.
+- Chữ thân tối thiểu 18px, dùng được bằng chuột và cảm ứng, không tràn ngang ở màn 360px; đúp chuột là chạy.
+- Cuối tệp ghi chú thích: công thức tính, miền giá trị tham số, hai cặp giá trị kiểm chứng để đối chiếu với lời giải.
+
+RÀNG BUỘC:
+- Hình đúng bản chất toán học: góc vuông đúng 90 độ, tam giác đều có ba cạnh bằng nhau thật, không vẽ minh họa lệch số liệu.
+- Không tự chọn số khi dữ liệu thiếu; hỏi lại tôi trước. Không dùng alert().
+
+----------------------------------------------------------------------
+
+=== KHTN · Câu lệnh 1 · Trích hiện tượng và điều kiện thí nghiệm ===
+
+Chuẩn bị tiết [Vật lí] lớp [10] có thí nghiệm. Nguồn duy nhất: [dán đoạn sách đang dạy kèm số trang].
+
+Lập bảng 5 cột: hiện tượng phải quan sát; điều kiện (dụng cụ, hóa chất, đại lượng giữ nguyên và thay đổi); kết quả phải xuất hiện; yếu tố nguy hiểm (chất độc, khí, áp suất cao, nguồn điện, lửa trần); số trang căn cứ.
+
+Ràng buộc: không tự thêm con số, không bịa hiện tượng. Chỗ thiếu ghi "không có trong tài liệu" rồi hỏi lại tôi. Cuối bảng chọn 2 hiện tượng làm video, 1 quá trình làm app.
+
+----------------------------------------------------------------------
+
+=== KHTN · Câu lệnh 2 · Mô tả cảnh Veo 3 ===
+
+Viết 2 phương án mô tả video 6–8 giây cho tiết [tên bài], lớp [10], môn [Vật lí]. Dữ liệu: dòng ở bảng bước 1; dụng cụ trong khung hình [liệt kê].
+
+Mỗi phương án có 4 lớp: bối cảnh và dụng cụ; đối tượng biến đổi đúng chiều thời gian; chuyển động máy quay, đoạn quay chậm; chú thích đại lượng, đơn vị.
+
+An toàn in cuối mỗi phương án: video KHÔNG thay thí nghiệm thật khi có hóa chất độc, áp suất cao, nguồn điện trên 24 V, lửa trần, mẫu vật sống; nếu vậy ghi "Thí nghiệm thật chỉ do giáo viên biểu diễn, có tủ hút và kính bảo hộ."; nêu rõ phần phóng đại.
+
+----------------------------------------------------------------------
+
+=== KHTN · Câu lệnh 3 · App mô phỏng một tệp HTML ===
+
+Tạo MỘT tệp HTML hoàn chỉnh (CSS và JavaScript cùng tệp, không thư viện ngoài, không cần Internet) mô phỏng [tên hiện tượng], lớp [10].
+
+Mô hình tính ghi nguyên văn trên giao diện để giáo viên kiểm chứng: phương trình [s = (1/2)·g·t², v = g·t]; khoảng giá trị [g từ 1,6 đến 24,8; t từ 0 đến 5]; ngầm định [bỏ qua lực cản không khí].
+
+Chức năng: thanh trượt đổi [đại lượng 1], ô nhập [đại lượng 2], kéo là hình, đồ thị, bảng số đổi ngay; hộp "Giới hạn mô hình"; khối "Dữ liệu giáo viên" ghi công thức, đơn vị, nguồn.
+
+Ràng buộc: đúp chuột là chạy, không máy chủ, không alert(), không tràn ngang ở 360 px. Thiếu dữ liệu thì dừng lại hỏi tôi, không tự sáng tác hằng số.
+
+----------------------------------------------------------------------
+
+=== KHXH · Câu lệnh 1 · Truy vấn NotebookLM có mốc nguồn ===
+
+Trợ lí nghiên cứu cho giáo viên [Sử / Địa / GDKT&PL], bài [tên bài], lớp [lớp]; sổ đã nạp [kê tên tệp]. Mỗi trả lời đủ 4 dòng: khẳng định tối đa 25 chữ; mốc nguồn kèm tên tệp, vị trí đoạn; bằng chứng nguyên văn; mức chắc chắn.
+
+CÂU HỎI: [mốc thời gian] · [vị trí, phân bố] · [con số kèm năm] · [đơn vị hành chính, mốc áp dụng] · [quyền, nghĩa vụ] · [chi tiết nguồn KHÔNG nêu].
+
+RÀNG BUỘC: chỉ kết luận từ tài liệu trong sổ; thiếu thì viết "Không tìm thấy trong nguồn", không đoán, không lấy số gần đúng; số liệu kèm cơ quan phát hành và năm; địa danh, thuật ngữ nguyên văn kèm năm nguồn; cuối trả lời liệt kê chỗ phải đối chiếu bản gốc.
+
+----------------------------------------------------------------------
+
+=== KHXH · Câu lệnh 2 · Mô tả cảnh Veo 3 dựng bối cảnh lịch sử ===
+
+Viết 2 phương án mô tả video 6–8 giây dựng bối cảnh tiết [tên bài], lớp [lớp], giai đoạn [năm]: không gian sống, phương tiện, trang phục. Không bạo lực.
+
+RANH GIỚI: không tái dựng nhân vật lịch sử có thật theo lối phóng tác về tên, khuôn mặt, cử chỉ, phát ngôn; chỉ dùng nhân vật hư cấu. Không vẽ bản đồ, biên giới, cột mốc, chủ quyền — nội dung này chỉ lấy từ atlát in. Không giả ảnh tư liệu gốc, không tên cơ quan báo chí; chữ trong khung hình phải ghi rõ minh họa hư cấu. Trang phục, phương tiện đúng giai đoạn theo [dán mô tả nguồn].
+
+Mỗi phương án là một đoạn liền mạch, đủ 4 lớp: thời gian, địa điểm; nhân vật, trang phục, đạo cụ; chuyển động máy quay; ánh sáng, tốc độ. Kèm 3 điểm soát (chi tiết hiện đại lạc vào, chữ lạ, mặt và tay méo), 1 câu hỏi cho học sinh, nhãn "Hình ảnh do AI tạo, minh họa kịch bản giảng dạy".
+
+----------------------------------------------------------------------
+
+=== KHXH · Câu lệnh 3 · Phiếu học tập và tình huống pháp luật ===
+
+Tổ chuyên môn soạn phiếu học tập tiết [môn], bài [tên bài], lớp [lớp], [45] phút. DỮ LIỆU dán nguyên văn: [nguồn pháp lí hoặc bảng số liệu đã kiểm chứng] · [yêu cầu cần đạt] · [mô tả thật học sinh].
+
+PHIẾU: 8 câu ba mức nhận biết, thông hiểu, vận dụng, tối đa 40 chữ mỗi câu, kèm đáp án và dòng "Căn cứ: tên tệp nguồn, vị trí đoạn"; một câu đọc bản đồ hoặc bảng số liệu, nêu nhận xét kèm đơn vị, năm.
+
+TÌNH HUỐNG: hư cấu 5–7 dòng, một mâu thuẫn pháp lí, không bạo lực; đáp án ba phần kết luận, lý do, căn cứ. Căn cứ ghi tên văn bản, số điều dẫn chiếu, nội dung cốt lõi, ngày tra; chưa chắc thì ghi "cần tra bản đang hiệu lực", không đoán số điều. Đầu phiếu ghi: "Tình huống xây dựng cho mục đích giảng dạy, không phải tư vấn pháp lý."
+
+RÀNG BUỘC: không bịa tên văn bản, số điều, mốc thời gian, số liệu; thiếu dữ liệu thì ghi "Thiếu nguồn: cần nạp [loại văn bản]" rồi hỏi lại; không dùng phát ngôn suy đoán của nhân vật lịch sử có thật.
+
+----------------------------------------------------------------------
+
+18 cau lenh. Dien het o [vuong] bang du lieu that truoc khi gui; giu nguyen hai cau chong bia so lieu.

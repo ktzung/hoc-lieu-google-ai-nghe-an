@@ -1,0 +1,57 @@
+# Học liệu thực hành: AI, Hệ sinh thái Google và Năng lực số — Nghệ An 12/2026
+
+Bộ học liệu đáp ứng **Thông báo và yêu cầu rút kinh nghiệm sau 02 đợt tập huấn** của Sở GD&amp;ĐT Nghệ An
+(về bồi dưỡng chuyên sâu ứng dụng AI, Hệ sinh thái Google và Năng lực số cho cán bộ quản lý và giáo viên).
+
+Nguyên tắc của bộ tài liệu: **không có mục lý thuyết chung**. Mỗi trang đều dẫn tới một sản phẩm thật
+mà học viên làm xong tại lớp, trên đúng các công cụ Google mà Thông báo nêu tên.
+
+## Mở site
+
+Toàn bộ là tệp tĩnh, không cần build, không gọi tài nguyên ngoài — mở `index.html` bằng trình duyệt là chạy.
+
+```bash
+node scripts/kiem-tra.mjs        # kiểm tra liên kết, CJK, emoji, cấu trúc trước khi phát hành
+node scripts/build-kho-cau-lenh.mjs  # dựng lại cau-lenh.html + cau-lenh.txt từ các trang nguồn
+```
+
+Cần Node 18+. Không có dependency, không có bước cài đặt.
+
+## Cấu trúc trang
+
+| Trang | Nội dung | Mục tiêu use |
+|---|---|---|
+| `index.html` | Tổng quan, bản đồ 5 nhóm, đường ống 6 chặng, mốc thời gian nộp | Người mới vào, Ban Tổ chức |
+| `chuan-bi.html` | Mở khóa 4 tính năng, thiết bị, dữ liệu thật, an toàn thông tin, sự cố | Trước ngày khai giảng |
+| `quy-trinh-4c.html` | Quy trình chuẩn: dàn ý 4C → Google Slides → nhúng tương tác → .pptx, kèm script Apps Script | Dùng cho mọi khối |
+| `cbql.html` | Cán bộ quản lý: 4 nhóm kỹ năng a–b–c–d theo Thông báo mục 4 | Nhóm hiệu trưởng, tổ trưởng |
+| `ngu-van.html` | Bài giảng có video bối cảnh + trò chơi tương tác | Khối Ngữ văn |
+| `toan.html` | Bộ đề phân hóa tự chấm trên Forms/LaTeX + slide hình học | Khối Toán |
+| `khtn.html` | Video mô phỏng thí nghiệm + web app tương tác | Khối Lý, Hóa, Sinh |
+| `khxh.html` | Bản đồ/số liệu kiểm chứng bằng Grounded AI + tình huống pháp luật | Khối Sử, Địa, GDKT&amp;PL |
+| `cau-lenh.html` | Kho câu lệnh lọc theo nhóm — **sinh tự động**, sửa ở trang nguồn rồi build lại | Dùng chung |
+| `phieu-bai-tap.html` | 5 phiếu bài tập + phiếu tự kiểm | Phát tại lớp |
+| `rubrik.html` | Tiêu chí chung, tiêu chí riêng từng nhóm, cách tính điểm, biên bản chấm | Chấm chéo |
+| `can-cu.html` | Văn bản nền, Khung năng lực số TT 18/2026, nguồn gốc mã chỉ báo, việc còn mở | Hồ sơ, thanh tra |
+| `cau-lenh.txt` | Bản văn phẳng của kho câu lệnh để dùng khi mất mạng / in giấy | Offline |
+
+## Quy ước nội dung
+
+- **Câu lệnh mẫu** luôn có chỗ `[dữ liệu thật]` bắt buộc điền, và giữ hai ràng buộc chống bịa:
+  "đánh dấu [cần kiểm chứng] chỗ bạn suy đoán" và "nếu thiếu dữ liệu thì dừng lại hỏi tôi".
+- **Mã chỉ báo** TC1/TC2 và cách đánh số ATM1–ATM8 là *quy ước của tài liệu bồi dưỡng*, không phải mã do
+  Bộ ban hành; mọi chỗ xuất hiện đều kèm nhãn đó. NC1 chưa xác định được nguồn — để trống và ghi rõ đang chờ.
+- **Số liệu trong sản phẩm mẫu** là ví dụ minh họa có nhãn; số liệu thật của trường do học viên điền.
+- **Không emoji, không font/ảnh/CDN ngoài**, in ra giấy sạch nhờ `@media print`.
+
+## Cập nhật nội dung
+
+Sửa trực tiếp tệp `.html` của trang tương ứng, chạy lại `node scripts/kiem-tra.mjs`.
+Riêng `cau-lenh.html` và `cau-lenh.txt` **không sửa tay**: câu lệnh nằm trong trang nguồn, chạy
+`node scripts/build-kho-cau-lenh.mjs` để dựng lại.
+
+## GitHub Pages
+
+Repo này publish nguyên trạng thư mục gốc (không có thư mục `docs/` riêng, không có bước build),
+cài Pages từ nhánh `main` ở thư mục gốc. Trang chạy được cả khi mở từ file cục bộ lẫn từ Pages,
+nhờ toàn bộ liên kết là tương đối.

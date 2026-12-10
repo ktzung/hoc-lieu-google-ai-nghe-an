@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Khối KHXH · Học liệu Google &amp; AI Nghệ An 2026</title>
+<meta name="description" content="Quy trình thực hành, câu lệnh chống ảo giác và rubrik cho khối Sử, Địa, Giáo dục kinh tế và pháp luật.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Nhóm thực hành 4 / 4 · Khối môn</p>
+      <h2 class="page">Khoa học xã hội — Bài giảng có bản đồ, số liệu kiểm chứng và tình huống pháp luật</h2>
+      <p class="lead">Sản phẩm bắt buộc theo Phụ lục: 01 bài giảng PowerPoint tích hợp bản đồ/số liệu đã kiểm chứng (Grounded AI) và tình huống pháp luật. Gồm Sử, Địa, Giáo dục kinh tế và pháp luật; làm trên Hệ sinh thái Google.</p>
+    </div>
+    <div class="brand"><span class="mark">XH</span><div><strong style="font-size:14px">Học liệu Google &amp; AI</strong><p class="lead" style="font-size:13px;margin:0">Nghệ An · Đợt bồi dưỡng chuyên sâu</p></div></div>
+  </div>
+</header>
+<nav class="top"><div class="wrap"><ul>
+  <li><a href="index.html">Tổng quan</a></li>
+  <li><a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a></li>
+  <li><a href="quy-trinh-4c.html">Quy trình 4C</a></li>
+  <li><a href="cbql.html">Cán bộ quản lý</a></li>
+  <li><a href="ngu-van.html">Ngữ văn</a></li>
+  <li><a href="toan.html">Toán</a></li>
+  <li><a href="khtn.html">KHTN</a></li>
+  <li><a href="khxh.html">KHXH</a></li>
+  <li><a href="cau-lenh.html">Kho câu lệnh</a></li>
+  <li><a href="phieu-bai-tap.html">Phiếu bài tập</a></li>
+  <li><a href="rubrik.html">Rubrik</a></li>
+  <li><a href="can-cu.html">Căn cứ</a></li>
+</ul></div></nav>
+
+<main class="wrap">
+<ul class="toc">
+  <li><a href="#muc-tieu">Mục tiêu</a></li><li><a href="#thong-tin">Thông tin</a></li><li><a href="#chuan-bi">Chuẩn bị</a></li><li><a href="#thuc-hanh">6 bước</a></li><li><a href="#cau-lenh">Câu lệnh</a></li><li><a href="#mau">Sản phẩm mẫu</a></li><li><a href="#phantap">Phân hóa</a></li><li><a href="#rubrik">Rubrik</a></li><li><a href="#offline">Mất mạng</a></li>
+</ul>
+
+<section class="band" id="muc-tieu">
+  <h2>1. Mục tiêu và sản phẩm phải nộp</h2>
+  <p>Trọng tâm là Grounded AI: mỗi khẳng định lên slide phải truy về một tệp nguồn có cơ quan phát hành và năm.</p>
+  <div class="grid c2">
+    <div class="card"><span class="kicker">Sản phẩm A</span><h3>Bài giảng có bản đồ, số liệu đã kiểm chứng</h3><p>12–16 trang, nộp .pptx; có ảnh Earth/Maps kèm ngày truy cập và bảng số liệu ghi cơ quan phát hành, năm.</p></div>
+    <div class="card"><span class="kicker">Sản phẩm B</span><h3>Tình huống pháp luật có đáp án, căn cứ</h3><p>Hư cấu, đáp án ba phần, căn cứ ghi tên văn bản, số điều, nội dung cốt lõi, ngày tra.</p></div>
+  </div>
+  <div class="callout"><strong>Chuẩn “làm được”</strong><p>Giáo viên khác mở bài giảng, bấm chú thích nguồn là tự kiểm chứng được; trang chưa chỉ ra tệp nguồn coi như chưa xong.</p></div>
+</section>
+
+<section class="band" id="thong-tin">
+  <h2>2. Thông tin buổi học</h2>
+  <div class="table-scroll"><table>
+    <tr><th>Đối tượng</th><td>Giáo viên Sử, Địa, GDKT&amp;PL; chia phòng theo môn, không gộp ba môn.</td></tr>
+    <tr><th>Thời lượng</th><td>180 phút: 160 phút thực hành, 20 phút nộp, chấm chéo.</td></tr>
+    <tr><th>Công cụ chính</th><td>Drive, NotebookLM, Google Earth, Google Maps, Veo 3, Google AI Studio, Google Slides.</td></tr>
+    <tr><th>Vật liệu thật</th><td>Atlát nhà trường có quyền dùng; bảng số liệu của cơ quan thống kê nhà nước; văn bản đang hiệu lực tải từ nguồn chính thức.</td></tr>
+    <tr><th>Cách nộp</th><td>.pptx kèm liên kết thư mục Drive quyền “Bất kỳ ai có liên kết: Xem”.</td></tr>
+  </table></div>
+</section>
+
+<section class="band" id="chuan-bi">
+  <h2>3. Chuẩn bị trước khi vào lớp</h2>
+  <ul class="check">
+    <li>Bật NotebookLM, Google AI Studio (<a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a>).</li>
+    <li>Tạo <code>BUOI-KHXH</code>: <code>01_Nguon</code>, <code>02_Ban-do</code>, <code>03_Veo</code>, <code>04_Phieu</code>, <code>05_Kiem-chung</code>.</li>
+    <li>Nguồn nạp vào sổ: atlát hoặc bản đồ số hóa PDF có chú giải; bảng số liệu của cơ quan thống kê nhà nước để nguyên tên gốc; văn bản đang hiệu lực tải từ cổng của cơ quan ban hành. Không nạp tệp AI viết.</li>
+    <li>Đặt tên tệp kèm ngày truy cập: <code>LOAI_Nguon-phat-hanh_Nam_hieu-luc_Ngay-tai</code>, ví dụ <code>ATLAT_Nha-truong_2019_20261210.pdf</code>; lặp lại ở chú thích slide.</li>
+    <li>Lập <code>05_Kiem-chung/Nhat-ky-kiem-chung</code>: Khẳng định · Tệp nguồn, vị trí · Cơ quan phát hành · Năm · Ngày tra.</li>
+  </ul>
+</section>
+
+<section class="band" id="thuc-hanh">
+  <h2>4. Thực hành 6 bước</h2>
+  <ol class="steps">
+    <li><b>Kho nguồn Drive, nạp NotebookLM — 25 phút</b>
+      <p><em>Nơi:</em> drive.google.com, notebooklm.google.com.</p>
+      <p><em>Làm:</em> Kéo <code>01_Nguon</code> vào sổ; mỗi nguồn ghi một dòng: trả lời câu gì, giới hạn năm nào.</p>
+      <p><em>Kiểm tra:</em> Có từ ba nguồn, mở được từng tệp.</p>
+    </li>
+    <li><b>Mọi câu trả lời có mốc nguồn — 20 phút</b>
+      <p><em>Nơi:</em> ô trò chuyện, dán <a href="#cl-1">Câu lệnh 1</a>.</p>
+      <p><em>Làm:</em> Hỏi sáu câu phục vụ tiết dạy, bấm mốc nguồn đọc đoạn dẫn; câu thiếu mốc thì hỏi hẹp hơn.</p>
+      <p><em>Kiểm tra:</em> Mỗi câu có mốc nguồn bấm được, chấp nhận một lần sổ báo “Không tìm thấy trong nguồn”.</p>
+    </li>
+    <li><b>Kiểm chứng địa danh, đơn vị hành chính — 25 phút</b>
+      <p><em>Nơi:</em> cổng của cơ quan ban hành văn bản sắp xếp, atlát in.</p>
+      <p><em>Làm:</em> Xác định nguồn phản ánh năm nào, tra văn bản hiệu lực sau đó, ghi “tên cũ đến năm A · tên mới từ năm B”.</p>
+      <p><em>Kiểm tra:</em> Mỗi tên có một dòng nhật ký kèm ngày tra.</p>
+    </li>
+    <li><b>Bản đồ, đường dẫn Earth và Maps — 25 phút</b>
+      <p><em>Nơi:</em> earth.google.com, maps.google.com.</p>
+      <p><em>Làm:</em> Chỉnh góc nhìn, chụp màn hình vào <code>02_Ban-do</code>, lấy liên kết quyền xem; chú thích ghi đối tượng, ngày truy cập, phạm vi.</p>
+      <p><em>Kiểm tra:</em> Còn chú giải, phương hướng; liên kết mở ở chế độ ẩn danh; không dùng bản đồ AI.</p>
+    </li>
+    <li><b>Veo 3 dựng bối cảnh lịch sử — 30 phút</b>
+      <p><em>Nơi:</em> Veo trong Gemini, theo <a href="#cl-2">Câu lệnh 2</a>.</p>
+      <p><em>Làm:</em> Tạo hai phương án, chọn phương án không chữ lạ, không chi tiết hiện đại lạc vào.</p>
+      <p><em>Kiểm tra:</em> Dưới 8 giây, có nhãn AI, không chân dung nhân vật có thật, không biên giới.</p>
+    </li>
+    <li><b>AI Studio sinh phiếu, xuất PowerPoint — 35 phút</b>
+      <p><em>Nơi:</em> AI Studio theo <a href="#cl-3">Câu lệnh 3</a>, Google Slides → Tải xuống → .pptx.</p>
+      <p><em>Làm:</em> Giữ nguyên thuật ngữ pháp lí, thêm dòng tình huống giảng dạy, đặt chân trang nguồn.</p>
+      <p><em>Kiểm tra:</em> Mở .pptx trên Windows không lỗi font; phiếu in vừa một mặt.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="band" id="cau-lenh">
+  <h2>5. Câu lệnh mẫu</h2>
+  <p>Thay phần trong <code>[ ]</code> bằng dữ liệu thật, giữ nguyên ràng buộc chống ảo giác, chống sai lệch lịch sử và pháp lý.</p>
+
+  <div class="prompt">
+    <header><b id="cl-1">Câu lệnh 1 · Truy vấn NotebookLM có mốc nguồn</b><button class="copy" data-target="cl-1-body">Sao chép</button></header>
+    <pre id="cl-1-body">Trợ lí nghiên cứu cho giáo viên [Sử / Địa / GDKT&amp;PL], bài [tên bài], lớp [lớp]; sổ đã nạp [kê tên tệp]. Mỗi trả lời đủ 4 dòng: khẳng định tối đa 25 chữ; mốc nguồn kèm tên tệp, vị trí đoạn; bằng chứng nguyên văn; mức chắc chắn.
+
+CÂU HỎI: [mốc thời gian] · [vị trí, phân bố] · [con số kèm năm] · [đơn vị hành chính, mốc áp dụng] · [quyền, nghĩa vụ] · [chi tiết nguồn KHÔNG nêu].
+
+RÀNG BUỘC: chỉ kết luận từ tài liệu trong sổ; thiếu thì viết "Không tìm thấy trong nguồn", không đoán, không lấy số gần đúng; số liệu kèm cơ quan phát hành và năm; địa danh, thuật ngữ nguyên văn kèm năm nguồn; cuối trả lời liệt kê chỗ phải đối chiếu bản gốc.</pre>
+  </div>
+
+  <div class="prompt">
+    <header><b id="cl-2">Câu lệnh 2 · Mô tả cảnh Veo 3 dựng bối cảnh lịch sử</b><button class="copy" data-target="cl-2-body">Sao chép</button></header>
+    <pre id="cl-2-body">Viết 2 phương án mô tả video 6–8 giây dựng bối cảnh tiết [tên bài], lớp [lớp], giai đoạn [năm]: không gian sống, phương tiện, trang phục. Không bạo lực.
+
+RANH GIỚI: không tái dựng nhân vật lịch sử có thật theo lối phóng tác về tên, khuôn mặt, cử chỉ, phát ngôn; chỉ dùng nhân vật hư cấu. Không vẽ bản đồ, biên giới, cột mốc, chủ quyền — nội dung này chỉ lấy từ atlát in. Không giả ảnh tư liệu gốc, không tên cơ quan báo chí; chữ trong khung hình phải ghi rõ minh họa hư cấu. Trang phục, phương tiện đúng giai đoạn theo [dán mô tả nguồn].
+
+Mỗi phương án là một đoạn liền mạch, đủ 4 lớp: thời gian, địa điểm; nhân vật, trang phục, đạo cụ; chuyển động máy quay; ánh sáng, tốc độ. Kèm 3 điểm soát (chi tiết hiện đại lạc vào, chữ lạ, mặt và tay méo), 1 câu hỏi cho học sinh, nhãn "Hình ảnh do AI tạo, minh họa kịch bản giảng dạy".</pre>
+  </div>
+
+  <div class="prompt">
+    <header><b id="cl-3">Câu lệnh 3 · Phiếu học tập và tình huống pháp luật</b><button class="copy" data-target="cl-3-body">Sao chép</button></header>
+    <pre id="cl-3-body">Tổ chuyên môn soạn phiếu học tập tiết [môn], bài [tên bài], lớp [lớp], [45] phút. DỮ LIỆU dán nguyên văn: [nguồn pháp lí hoặc bảng số liệu đã kiểm chứng] · [yêu cầu cần đạt] · [mô tả thật học sinh].
+
+PHIẾU: 8 câu ba mức nhận biết, thông hiểu, vận dụng, tối đa 40 chữ mỗi câu, kèm đáp án và dòng "Căn cứ: tên tệp nguồn, vị trí đoạn"; một câu đọc bản đồ hoặc bảng số liệu, nêu nhận xét kèm đơn vị, năm.
+
+TÌNH HUỐNG: hư cấu 5–7 dòng, một mâu thuẫn pháp lí, không bạo lực; đáp án ba phần kết luận, lý do, căn cứ. Căn cứ ghi tên văn bản, số điều dẫn chiếu, nội dung cốt lõi, ngày tra; chưa chắc thì ghi "cần tra bản đang hiệu lực", không đoán số điều. Đầu phiếu ghi: "Tình huống xây dựng cho mục đích giảng dạy, không phải tư vấn pháp lý."
+
+RÀNG BUỘC: không bịa tên văn bản, số điều, mốc thời gian, số liệu; thiếu dữ liệu thì ghi "Thiếu nguồn: cần nạp [loại văn bản]" rồi hỏi lại; không dùng phát ngôn suy đoán của nhân vật lịch sử có thật.</pre>
+  </div>
+</section>
+
+<section class="band" id="mau">
+  <h2>6. Sản phẩm mẫu đã điền nội dung</h2>
+  <div class="callout rule"><strong>Ví dụ minh họa · dữ liệu giả định</strong><p>Tên tệp, con số, tình tiết do nhóm giảng viên tự đặt, không chép vào bài thật; số điều cố ý để trống vì là chỗ phải tra.</p></div>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Câu hỏi đặt cho sổ</th><th>Câu trả lời có mốc nguồn</th><th>Cách kiểm chứng</th></tr></thead>
+    <tbody>
+      <tr><td>Tỉ trọng công nghiệp, xây dựng năm 2019?</td><td>38,2 phần trăm, cao nhất ba khu vực. Nguồn: ATLAT_Nha-truong_2019_20261210.pdf, trang biểu đồ.</td><td>Đối chiếu lát cắt với bảng số cạnh biểu đồ; ghi năm của atlát.</td></tr>
+      <tr><td>Đơn vị A thuộc thị xã hay thành phố?</td><td>Không tìm thấy trong nguồn; nạp thêm văn bản sắp xếp sau 2019.</td><td>Tra cổng của cơ quan ban hành, lưu PDF vào <code>01_Nguon</code>, nạp lại.</td></tr>
+      <tr><td>Kỷ luật lao động nữ nuôi con dưới 12 tháng?</td><td>Chưa nạp nguồn pháp lí, sổ báo “Không tìm thấy trong nguồn”.</td><td>Nạp bản đang hiệu lực, hỏi lại, ghi số điều và ngày tra.</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Cảnh Veo đã chọn và 3 điểm soát</h3>
+  <p>Vùng trung du bắc Trung Bộ những năm 1960, sáng sau mưa; nhóm dân quân hư cấu mười tám tuổi, áo nâu bạc, khiêng thùng gỗ trên đường đất lầy; máy quay trôi ngang vai, nắng xiên, gam nâu xanh. Ba điểm soát: dụng cụ, trang phục không hiện đại hóa; không chữ lạ; mặt, tay không méo, không gợi nhân vật có thật.</p>
+  <h3>Tình huống pháp luật có đáp án, căn cứ</h3>
+  <p>Công ty M kí hợp đồng lao động xác định thời hạn với chị V; chị V đang nuôi con dưới 12 tháng tuổi thì bị sa thải vì nghỉ nhiều ngày. Đáp án: quyết định chưa đúng về đối tượng áp dụng, vì pháp luật lao động hạn chế xử lý kỷ luật lao động nữ đang nuôi con nhỏ; hướng xử lý là rút quyết định, giải quyết chế độ, thương lượng, không xong thì khiếu nại hoặc khởi kiện. Căn cứ: mở bản đang hiệu lực, ghi tên văn bản, số điều, ngày tra.</p>
+</section>
+
+<section class="band" id="phantap">
+  <h2>7. Phân hóa theo môn và theo học sinh</h2>
+  <div class="grid c3">
+    <div class="card"><h3>Lịch sử</h3><p>Mốc thời gian, không gian diễn biến, sử liệu. Bản đồ lấy từ atlát in và Earth; Veo 3 chỉ dựng bối cảnh đời sống.</p></div>
+    <div class="card"><h3>Địa lí</h3><p>Số liệu, biểu đồ, bản đồ phân bố. Mỗi con số có cơ quan phát hành và năm của atlát.</p></div>
+    <div class="card"><h3>GDKT và pháp luật</h3><p>Tình huống, lập luận pháp lí. Văn bản nạp vào sổ phải đang hiệu lực; đáp án ghi số điều, ngày tra.</p></div>
+  </div>
+  <div class="callout warn"><strong>Học sinh thiếu thiết bị hoặc mạng</strong><p>Ảnh Earth, video Veo tải về trước, phát tệp cục bộ; phiếu in một mặt từ .pptx; tình huống đọc to cho cả lớp thảo luận; nhóm dùng chung một máy mở NotebookLM, các em khác đối chiếu atlát in.</p></div>
+</section>
+
+<section class="band" id="rubrik">
+  <h2>8. Rubrik chấm tại lớp</h2>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Tiêu chí</th><th>Mức 3 · Đạt</th><th>Mức 2 · Cần sửa</th><th>Mức 1 · Chưa đạt</th></tr></thead>
+    <tbody>
+      <tr><td>Nguồn kiểm chứng</td><td>Trang có dữ kiện đều có chân trang nguồn, mở được tệp, chỉ đúng đoạn.</td><td>Còn trang ghi nguồn chung chung.</td><td>Không sổ nguồn, lấy thẳng từ AI.</td></tr>
+      <tr><td>Địa danh, số liệu chính xác</td><td>Tên đúng mốc của bài; số liệu kèm cơ quan phát hành, năm.</td><td>Thiếu năm hoặc cơ quan phát hành.</td><td>Sai giai đoạn, số liệu tự suy ra.</td></tr>
+      <tr><td>Tình huống pháp luật</td><td>Đủ tên văn bản, số điều, ngày tra, dòng không phải tư vấn pháp lý.</td><td>Thiếu số điều hoặc ngày tra.</td><td>Bịa điều khoản, trả lời theo cảm tình.</td></tr>
+      <tr><td>Slide trình bày được</td><td>Mở trên Windows không lỗi; bản đồ có chú giải, ngày truy cập; video ngắn có nhãn AI.</td><td>Chữ tràn, ảnh thiếu chú thích.</td><td>Tệp không mở được, ảnh AI thế tư liệu.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note-src">Rubrik đầy đủ ở <a href="rubrik.html">trang Rubrik</a>. Trang này không ghi mã chỉ báo năng lực số, không trích số liệu điều tra.</p>
+</section>
+
+<section class="band" id="offline">
+  <h2>9. Phương án khi mất mạng hoặc không có tài khoản</h2>
+  <ul class="check">
+    <li>Tải sẵn nguồn về máy, tên tệp mang ngày tải: atlát PDF, bảng số liệu, văn bản PDF.</li>
+    <li>Thay truy vấn sổ bằng bảng kiểm chứng in ở <a href="phieu-bai-tap.html">phiếu bài tập</a>: tên tệp, trang, năm, ngày tra.</li>
+    <li>Slide dựng offline theo dàn ý viết tay, dùng ảnh PNG ở bước 4; video thay bằng ảnh tư liệu tĩnh.</li>
+    <li>Tình huống pháp luật dùng văn bản in do tổ cấp; học sinh tự tìm số điều, ghi ngày tra.</li>
+  </ul>
+</section>
+
+<div class="pager">
+  <a href="khtn.html"><span>Trước</span><b>Khối KHTN</b></a>
+  <a href="cbql.html" style="text-align:right"><span>Tiếp theo</span><b>Cán bộ quản lý</b></a>
+</div>
+</main>
+
+<footer class="site"><div class="wrap">Học liệu bồi dưỡng chuyên sâu AI · Hệ sinh thái Google · Nghệ An 2026. Nội dung thực hành và ví dụ do nhóm giảng viên biên soạn cho lớp tập huấn; yêu cầu của Sở GD&amp;ĐT ghi tại <a href="can-cu.html">trang Căn cứ</a>.</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
