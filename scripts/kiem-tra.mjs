@@ -94,6 +94,23 @@ for (const [f, canCo] of [["cbql.html", ["Kế hoạch", "tiến độ", "biểu
   const thieu = canCo.filter((t) => !s.toLowerCase().includes(t.toLowerCase()));
   assert.ok(thieu.length === 0, f + ": thiếu nội dung bắt buộc của Phụ lục → " + thieu.join(", "));
 }
+// Repo là PUBLIC — quét thông tin cá nhân và khóa bí mật trước khi đẩy.
+const mauCan={
+  "email":/[\w.+-]+@[\w-]+\.[\w.]{2,}/g,
+  "so dien thoai":/(?:\b0\d{9}\b|\+84\d{9,10}\b)/g,
+  "so dinh danh 12 chu so":/\b\d{12}\b/g,
+  "lien ket Google that":/(?:drive|docs|sites|sheets)\.google\.com\/[^\s"<>]{6,}/gi,
+  "khai bao khoa/bi mat":/(?:api[_-]?key|secret|token|password|mat khau)\s*[:=]\s*\S{8,}/gi
+};
+for (const f of [...pages, "README.md", "cau-lenh.txt", "assets/site.js", "assets/site.css"]) {
+  if (!existsSync(join(root, f))) continue;
+  const s = readFileSync(join(root, f), "utf8");
+  for (const [ten, re] of Object.entries(mauCan)) {
+    const hits = [...s.matchAll(new RegExp(re.source, re.flags))];
+    assert.ok(hits.length === 0, f + ": nghi ngờ " + ten + " → " + hits.slice(0, 2).map((m) => m[0].slice(0, 50)).join(" | ") + " (repo public, phải ẩn hoặc viết thành ví dụ)");
+  }
+}
+
 // Bảng chỉ báo phải nói rõ NC1 chưa xác định được nguồn.
 const cancu = readFileSync(join(root, "can-cu.html"), "utf8");
 assert.ok(/NC1[\s\S]{0,400}(chưa|Không)/.test(cancu), "can-cu.html: chưa ghi rõ trạng thái NC1");
