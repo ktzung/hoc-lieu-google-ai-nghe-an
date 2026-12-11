@@ -32,6 +32,7 @@
     document.querySelectorAll("details").forEach(function(d){if(d.dataset.wasOpen==="0")d.open=false;});
   });
   var here=location.pathname.split("/").pop()||"index.html";
+  if(/^hd-/.test(here))here="huong-dan.html";
   document.querySelectorAll("nav.top a").forEach(function(a){
     if(a.getAttribute("href")===here)a.setAttribute("aria-current","page");
   });
