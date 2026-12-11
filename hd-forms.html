@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google Forms · Hướng dẫn từng bước · Học liệu Google &amp; AI Nghệ An 2026</title>
+<meta name="description" content="Dựng đề kiểm tra tự chấm trên Google Forms theo ma trận 4 mức: bật chế độ Bài kiểm tra, khai đáp án và điểm, trộn câu, phân nhánh ôn tập, dữ liệu chảy về bảng tính.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Hướng dẫn công cụ · <span class="pill">Bắt buộc</span></p>
+      <h2 class="page">Google Forms</h2>
+      <p class="lead">Forms làm hai việc trong khoá: biểu mẫu thu báo cáo và bài kiểm tra tự chấm. Dấu hiệu dựng được đề tự chấm: trong phần cài đặt có chế độ biến biểu mẫu thành bài kiểm tra, khai báo đáp án đúng và điểm cho từng câu, người nộp thấy ngay điểm và đáp án; dữ liệu chảy về bảng tính để lọc theo mức độ. Đây là đường đi của sản phẩm bộ đề phân hóa mà khối Toán phải nộp. Giới hạn lớn nhất: kết quả chỉ thành điểm định kỳ chính thức khi nhà trường có quy trình và đủ điều kiện lưu trữ theo hướng dẫn hiện hành.</p>
+    </div>
+    <div class="brand"><span class="mark">FO</span><div><strong style="font-size:14px">Học liệu Google &amp; AI</strong><p class="lead" style="font-size:13px;margin:0">Nghệ An · Đợt bồi dưỡng chuyên sâu</p></div></div>
+  </div>
+</header>
+<nav class="top"><div class="wrap"><ul>
+  <li><a href="index.html">Tổng quan</a></li>
+  <li><a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a></li>
+  <li><a href="quy-trinh-4c.html">Quy trình 4C</a></li>
+  <li><a href="cbql.html">Cán bộ quản lý</a></li>
+  <li><a href="ngu-van.html">Ngữ văn</a></li>
+  <li><a href="toan.html">Toán</a></li>
+  <li><a href="khtn.html">KHTN</a></li>
+  <li><a href="khxh.html">KHXH</a></li>
+  <li><a href="huong-dan.html">Hướng dẫn công cụ</a></li>
+  <li><a href="cau-lenh.html">Kho câu lệnh</a></li>
+  <li><a href="phieu-bai-tap.html">Phiếu bài tập</a></li>
+  <li><a href="rubrik.html">Rubrik</a></li>
+  <li><a href="can-cu.html">Căn cứ</a></li>
+</ul></div></nav>
+<main class="wrap">
+<ul class="toc">
+  <li><a href="#dung-gi">Dùng vào việc gì</a></li>
+  <li><a href="#dieu-kien">Điều kiện trước khi mở</a></li>
+  <li><a href="#bat-dau">Mở ở đâu, bật gì</a></li>
+  <li><a href="#quy-trinh">Quy trình tới sản phẩm</a></li>
+  <li><a href="#lenh">Câu lệnh dùng với công cụ này</a></li>
+  <li><a href="#kiem-chung">Kiểm chứng trước khi dùng</a></li>
+  <li><a href="#loi">Lỗi thường gặp</a></li>
+  <li><a href="#mat-mang">Khi mất mạng hoặc mất quyền</a></li>
+</ul>
+
+<section class="band" id="dung-gi">
+  <h2>1. Dùng vào việc gì</h2>
+  <p>Giáo viên Toán nhập bộ đề đã duyệt theo ma trận 4 mức nhận biết, thông hiểu, vận dụng, vận dụng cao thành đề tự chấm — sản phẩm bắt buộc ở <a href="toan.html#muc-tieu">mục tiêu trang Toán</a>. Cán bộ quản lý dùng Forms thu báo cáo tiến độ, dữ liệu đổ thẳng về Sheets để lọc theo mức. Không dùng Forms để chấm câu tự luận (vẫn chấm tay), không phải nơi lưu bản gốc của đề (giữ trên Drive), và không đương nhiên thay bài kiểm tra giấy.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Việc trong khoá</th><th>Kết quả lấy được</th><th>Đi tới đâu</th></tr></thead>
+    <tbody>
+      <tr><td>Bộ đề phân hóa tự chấm</td><td>Đề có đáp án và điểm từng câu, học sinh thấy ngay kết quả</td><td>Sản phẩm A của khối Toán</td></tr>
+      <tr><td>Phân nhánh ôn tập theo khoảng điểm</td><td>Section phản hồi dẫn tới phần luyện tương ứng</td><td>Phiếu ôn của lớp</td></tr>
+      <tr><td>Thu báo cáo, trạng thái nộp</td><td>Response chảy về bảng tính, lọc theo mức hoặc theo tổ</td><td>Bảng tiến độ của tổ chuyên môn</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="band" id="dieu-kien">
+  <h2>2. Điều kiện trước khi mở</h2>
+  <ul class="check">
+    <li>Mở form trắng bằng tài khoản của đơn vị sẽ sở hữu đề và tìm chế độ biến biểu mẫu thành bài kiểm tra; khả năng này phụ thuộc tài khoản, tự kiểm tra trên màn hình của mình trước buổi học.</li>
+    <li>Bộ câu đã được duyệt theo <a href="cau-lenh.html#kl-toan-1">ma trận 4 mức</a>: mỗi câu có đáp án, điểm và phép thử lại; nhập đề chưa kiểm chứng vào form là máy chấm sẽ tin đáp án sai.</li>
+    <li>Chốt trước mục đích dùng: luyện tập hay lấy điểm chính thức; hai mức đòi hỏi thủ tục khác nhau, ghi rõ ở đầu biểu mẫu.</li>
+    <li>Chỉ thu thông tin học sinh ở mức nhà trường cho phép; bài luyện trong lớp tập huấn lấy lớp và mã, không lấy tên đầy đủ kèm thông tin liên hệ.</li>
+    <li>Chưa chia sẻ form khi đáp án và thang điểm còn chưa điền xong.</li>
+  </ul>
+  <div class="callout rule"><strong>Hai mức dùng, đừng gộp làm một</strong><p>Mức làm ngay trong khoá: luyện đề, ôn tập, tự chấm lấy phản hồi — dựng xong là gửi cho lớp. Mức điểm kiểm tra định kỳ chính thức: chỉ khi trường có quy trình bằng văn bản và đủ điều kiện về phần mềm, lưu trữ, toàn vẹn dữ liệu theo hướng dẫn hiện hành; điều kiện cụ thể ghi ở mục 6 trang này.</p></div>
+</section>
+<section class="band" id="bat-dau">
+  <h2>3. Mở ở đâu, bật gì</h2>
+  <ol class="steps">
+    <li><b>Mở biểu mẫu mới</b><p>Vào (forms.google.com), đăng nhập tài khoản sẽ sở hữu đề, tạo biểu mẫu trắng.</p></li>
+    <li><b>Bật chế độ bài kiểm tra</b><p>Trong vùng cài đặt, tìm mục có chữ bài kiểm tra hoặc Quiz. Dấu hiệu đã sẵn sàng: mỗi câu xuất hiện thêm chỗ chỉ định đáp án và ô nhập điểm.</p></li>
+    <li><b>Khai đáp án và điểm</b><p>Đánh dấu phương án đúng, nhập điểm từng câu sao cho tổng khớp thang điểm của đề.</p></li>
+    <li><b>Chọn thời điểm hiện kết quả</b><p>Tìm tùy chọn gửi phản hồi và hiển thị đáp án; đọc kỹ từng lựa chọn trước khi quyết định cho lớp mình.</p></li>
+    <li><b>Bật thu thập vào bảng tính</b><p>Nối biểu mẫu với một trang tính, kiểm tra tiêu đề cột trùng tên câu hỏi trước khi nhận bài đầu tiên.</p></li>
+  </ol>
+</section>
+<section class="band" id="quy-trinh">
+  <h2>4. Quy trình tới sản phẩm</h2>
+  <ol class="steps">
+    <li><b>Nhập câu theo từng section</b><p>Mỗi phần của đề một section; câu trắc nghiệm dùng loại nhiều lựa chọn, câu có đáp số duy nhất dùng loại trả lời ngắn.<br><em>Được khi:</em> mở trên điện thoại thấy hết câu và phương án.<br><em>Chưa được khi:</em> dán công thức LaTeX vào chữ — Forms không nhận mã LaTeX, phải xuất thành ảnh rồi chèn ảnh.</p></li>
+    <li><b>Khai khóa đáp án và điểm từng câu theo ma trận</b><p>Đối chiếu dòng điểm trong ma trận đề khi điền.<br><em>Được khi:</em> nộp thử toàn đúng ra đúng thang điểm.<br><em>Chưa được khi:</em> tổng điểm form báo khác tổng trong ma trận.</p></li>
+    <li><b>Thêm mọi khóa chấp nhận cho câu trả lời ngắn</b><p>Cùng một số có thể viết phân số, số thập phân, dấu chấm thay dấu phẩy; thêm đủ các dạng.<br><em>Được khi:</em> ba cách viết cùng một số đều được tính đúng.<br><em>Chưa được khi:</em> chỉ chấp nhận một cách viết, học sinh làm đúng vẫn mất điểm.</p></li>
+    <li><b>Viết phản hồi theo câu và dựng nhánh theo khoảng điểm</b><p>Câu sai chỉ rõ chủ đề cần ôn; section cuối cho nhánh theo mức đạt.<br><em>Được khi:</em> nộp sai vài câu, phản hồi nêu đúng chủ đề tương ứng.<br><em>Chưa được khi:</em> một phản hồi chung chung gắn cho mọi câu.</p></li>
+    <li><b>Chỉnh bốn thiết lập trước khi gửi cho lớp</b><p>Trộn thứ tự câu; giới hạn mỗi địa chỉ email nộp một lần; tắt hiển thị đáp án khi học sinh chưa làm xong; tách section để phân nhánh theo mức độ.<br><em>Được khi:</em> mở trên máy khác thấy các thiết lập ấy còn nguyên.<br><em>Chưa được khi:</em> học sinh xem được đáp án khi những bạn khác chưa nộp.</p></li>
+    <li><b>Kiểm bằng ba lượt nộp trên máy khác</b><p>Toàn đúng, sai rải rác, bỏ trống; sau đó lọc bảng điểm theo mức.<br><em>Được khi:</em> ba điểm khớp mong đợi và bài đã nằm trong bảng tính.<br><em>Chưa được khi:</em> mới nộp thử trên chính máy dựng đề.</p></li>
+  </ol>
+</section>
+<section class="band" id="lenh">
+  <h2>5. Câu lệnh dùng với công cụ này</h2>
+  <p class="note-src"><a href="cau-lenh.html#kl-toan-2">Nhập đề vào Google Forms tự chấm</a> — hỏi thao tác từng việc: bật chế độ kiểm tra, chỉ định khóa đáp án, thêm điểm, viết phản hồi và dựng nhánh. Mở một form thật để đối chiếu tên từng mục trước khi làm theo.</p>
+  <p class="note-src"><a href="cau-lenh.html#kl-toan-1">Ma trận 4 mức và bộ đề có kiểm chứng</a> — dùng trước câu lệnh trên; chỉ những câu đã có đáp án và phép thử lại mới được nhập vào form.</p>
+</section>
+<section class="band" id="kiem-chung">
+  <h2>6. Kiểm chứng trước khi dùng</h2>
+  <p>Forms chỉ cộng điểm đúng như khai báo; đáp án đúng hay sai và kết quả được dùng vào việc gì là do người ra đề và nhà trường quyết, không phải do công cụ.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Đối tượng kiểm tra</th><th>Cách kiểm tra</th><th>Mốc chấp nhận</th></tr></thead>
+    <tbody>
+      <tr><td>Bộ đáp án khai trong form</td><td>Làm lại trên giấy từng câu trước khi đánh dấu</td><td>Còn một câu chưa thử lại thì chưa gửi cho lớp</td></tr>
+      <tr><td>Động cơ tự chấm</td><td>Ba bài mẫu nộp trên máy khác</td><td>Điểm khớp ma trận, phản hồi rơi đúng nhánh</td></tr>
+      <tr><td>Dữ liệu bài nộp</td><td>Đếm dòng bảng tính so với số người nộp; khóa form và tải một bản bảng khi hết hạn</td><td>Mỗi bài có dấu thời gian, không sửa được sau khi đóng</td></tr>
+      <tr><td>Mức dùng kết quả</td><td>Hỏi hiệu trưởng trước khi lấy điểm form vào sổ</td><td>Chưa có quy trình của trường thì chỉ dùng cho luyện tập, ôn tập</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout warn"><strong>Điều kiện để kết quả trên máy tính thành điểm định kỳ chính thức</strong><p>Thông tư 89/2026/TT-BGDĐT ban hành ngày 16/10/2026, hiệu lực từ 01/12/2026, sửa đổi Thông tư 27/2020/TT-BGDĐT và Thông tư 22/2021/TT-BGDĐT. Điều 15 của thông tư bổ sung khoản 6 vào Điều 7 của Thông tư 22/2021/TT-BGDĐT: được kiểm tra, đánh giá định kỳ trên máy tính khi bảo đảm đủ cơ sở vật chất, hạ tầng công nghệ thông tin, phần mềm và vận hành theo hướng dẫn của Bộ Giáo dục và Đào tạo. Kết quả trên môi trường số chỉ tương đương bài kiểm tra giấy khi dữ liệu bảo đảm toàn vẹn, xác thực, bảo mật, lưu trữ và truy xuất. Nhà trường phải thông báo trước cho học sinh và cha mẹ học sinh về hình thức kiểm tra và yêu cầu kỹ thuật, đồng thời có phương án dự phòng: gặp sự cố thì tổ chức kiểm tra lại hoặc chuyển sang đề giấy trong không quá 07 ngày làm việc, với đề kiểm tra tương đương. Với lớp 9 và lớp 12, những môn do Sở Giáo dục và Đào tạo ra đề chung vẫn phải theo đề của Sở. Học bạ số thay học bạ giấy, giáo viên chủ nhiệm ký số sau giáo viên bộ môn, nên điểm vào học bạ phải truy vết được. Đối chiếu thêm ở <a href="can-cu.html#bon-vb">mục 1 trang Căn cứ</a>. Vì vậy đừng khẳng định mọi bài Forms đều đương nhiên thay được bài giấy.</p></div>
+</section>
+<section class="band" id="loi">
+  <h2>7. Lỗi thường gặp</h2>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Hiện tượng</th><th>Nguyên nhân hay gặp</th><th>Xử lý</th></tr></thead>
+    <tbody>
+      <tr><td>Không thấy chế độ bài kiểm tra hoặc không nhập được điểm</td><td>Tên mục đổi theo phiên bản giao diện; tính năng hiện hay ẩn tùy tài khoản</td><td>Mở form trắng khác để đối chiếu; thử đúng tài khoản sẽ chạy đề; báo Ban Tổ chức nếu tài khoản đơn vị không có</td></tr>
+      <tr><td>Học sinh thấy đáp án khi chưa làm xong</td><td>Phản hồi để chế độ gửi ngay sau khi nộp</td><td>Tắt hiển thị đáp án tới hết thời gian làm bài, đóng form sau khi thu</td></tr>
+      <tr><td>Trả lời đúng vẫn bị trừ điểm</td><td>Câu trả lời ngắn chỉ nhận một cách viết, phân biệt hoa thường và khoảng trắng</td><td>Thêm đủ các khóa cho cùng đáp số, bỏ ràng buộc kiểu chữ</td></tr>
+      <tr><td>Bảng tính không nhận bài</td><td>Bật thu thập sau khi đã có người nộp</td><td>Kiểm tra liên kết bảng tính trước khi mở form; bài đã nộp ngoài bảng thì ghi nhận thủ công</td></tr>
+      <tr><td>Công thức và hình vẽ hiển thị vỡ trên điện thoại</td><td>Định dạng không tương thích trên màn nhỏ</td><td>Xuất ảnh từng công thức, mở thử trên máy 360 px trước khi gửi</td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section class="band" id="mat-mang">
+  <h2>8. Khi mất mạng hoặc mất quyền</h2>
+  <p>Mất mạng thì Forms không nhận bài và dữ liệu không chảy về bảng tính. Phương án là bản giấy làm song song từ đầu: xuất đề PDF cùng câu và cùng thang điểm, in sẵn, chấm tay theo bảng đáp án, nhập kết quả khi có mạng. Với kiểm tra chính thức đây cũng là đúng tinh thần phương án dự phòng ở mục 6.</p>
+  <ul class="check">
+    <li>Xuất PDF của đề và bảng đáp án chấm tay trước khi gửi liên kết cho lớp.</li>
+    <li>Giữ bộ câu hỏi, đáp án, điểm trong một bảng tính trên máy hoặc USB để nhập lại form khi có mạng.</li>
+    <li>Học viên thiếu tài khoản hoặc thiết bị: nộp bản giấy, không mượn tài khoản người khác; chấm cùng một thang điểm.</li>
+  </ul>
+</section>
+<div class="pager">
+  <a href="huong-dan.html"><span>Cụm hướng dẫn</span><b>18 công cụ</b></a>
+  <a href="hd-calendar.html" style="text-align:right"><span>Đọc tiếp</span><b>Calendar</b></a>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p>Học liệu bồi dưỡng chuyên sâu AI, Hệ sinh thái Google và Năng lực số cho cán bộ quản lý, giáo viên THCS Nghệ An — đợt tháng 12/2026.</p></div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

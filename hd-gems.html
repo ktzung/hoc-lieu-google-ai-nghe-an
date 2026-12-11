@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gems · Hướng dẫn từng bước · Học liệu Google &amp; AI Nghệ An 2026</title>
+<meta name="description" content="Hướng dẫn tạo và dùng Gem trong Gemini: đặt tên, viết luật làm việc, đính tài liệu tham khảo, dùng lại cho trò chơi đọc hiểu, ma trận đề và phản biện bản nháp.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Hướng dẫn công cụ · <span class="pill blue">Nên có</span></p>
+      <h2 class="page">Gems — trợ lý được định hình sẵn, dùng lại nhiều lần</h2>
+      <p class="lead">Gem là một trợ lý tự dựng trong Gemini: đặt tên, viết sẵn luật làm việc, đính tài liệu tham khảo, rồi gọi lại bao nhiêu lần cũng theo đúng luật đó. Trong khoá, nó làm trọng tài trò chơi đọc hiểu của <a href="ngu-van.html">Ngữ văn</a>, người ra đề theo ma trận 4 mức của <a href="toan.html">Toán</a>, người phản biện bản nháp theo rubrik của trường. Hai giới hạn phải nhớ: khả năng tạo Gem phụ thuộc tài khoản, và Gem không được chấm điểm thay giáo viên.</p>
+    </div>
+    <div class="brand"><span class="mark">GE</span><div><strong style="font-size:14px">Học liệu Google &amp; AI</strong><p class="lead" style="font-size:13px;margin:0">Nghệ An · Đợt bồi dưỡng chuyên sâu</p></div></div>
+  </div>
+</header>
+<nav class="top"><div class="wrap"><ul>
+  <li><a href="index.html">Tổng quan</a></li>
+  <li><a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a></li>
+  <li><a href="quy-trinh-4c.html">Quy trình 4C</a></li>
+  <li><a href="cbql.html">Cán bộ quản lý</a></li>
+  <li><a href="ngu-van.html">Ngữ văn</a></li>
+  <li><a href="toan.html">Toán</a></li>
+  <li><a href="khtn.html">KHTN</a></li>
+  <li><a href="khxh.html">KHXH</a></li>
+  <li><a href="huong-dan.html">Hướng dẫn công cụ</a></li>
+  <li><a href="cau-lenh.html">Kho câu lệnh</a></li>
+  <li><a href="phieu-bai-tap.html">Phiếu bài tập</a></li>
+  <li><a href="rubrik.html">Rubrik</a></li>
+  <li><a href="can-cu.html">Căn cứ</a></li>
+</ul></div></nav>
+<main class="wrap">
+<ul class="toc">
+  <li><a href="#dung-gi">Dùng vào việc gì</a></li>
+  <li><a href="#dieu-kien">Điều kiện trước khi mở</a></li>
+  <li><a href="#bat-dau">Mở ở đâu, bật gì</a></li>
+  <li><a href="#quy-trinh">Quy trình tới sản phẩm</a></li>
+  <li><a href="#lenh">Câu lệnh dùng với công cụ này</a></li>
+  <li><a href="#kiem-chung">Kiểm chứng trước khi dùng</a></li>
+  <li><a href="#loi">Lỗi thường gặp</a></li>
+  <li><a href="#mat-mang">Khi mất mạng hoặc mất quyền</a></li>
+</ul>
+<section class="band" id="dung-gi">
+  <h2>1. Dùng vào việc gì</h2>
+  <p>Câu lệnh một lần hợp với việc làm một lần. Đáng tạo Gem khi cùng một bộ luật phải dùng từ ba lần trở lên: mỗi lần gọi lại phải đưa ra yêu cầu giống hệt nhau, theo đúng tiêu chí đã chốt, không phụ thuộc người hỏi hôm đó kỹ hay vội. Luật nằm trong Gem nên đồng nghiệp trong tổ gọi cùng Gem sẽ nhận cùng kiểu kết quả. Gem không dùng để: chấm điểm chính thức hay xếp loại học sinh, quyết định khen thưởng kỷ luật, thay người ký văn bản, hoặc làm nơi lưu hồ sơ lớp. Mọi kết quả Gem trả về chỉ là đầu vào để người duyệt quyết.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Gem dựng trong khoá</th><th>Luật phải giữ ổn định qua nhiều lần gọi</th><th>Phục vụ sản phẩm nộp</th></tr></thead>
+    <tbody>
+      <tr><td>Trọng tài trò chơi đọc hiểu</td><td>Cách trả lời khi học sinh chọn sai, căn cứ giải thích lấy từ đâu, khi nào từ chối bình luận ngoài văn bản</td><td><a href="ngu-van.html#thuc-hanh">Trò chơi học liệu của khối Ngữ văn</a></td></tr>
+      <tr><td>Người ra đề theo ma trận 4 mức</td><td>Tỉ lệ mỗi mức, phạm vi kiến thức của học kì, khuôn trình bày câu hỏi và đáp án</td><td><a href="toan.html#thuc-hanh">Bộ đề phân hóa có kiểm chứng</a></td></tr>
+      <tr><td>Người phản biện bản nháp</td><td>Rubrik của trường, thứ tự tiêu chí, mức nào phải nêu ví dụ cụ thể trong bản nháp</td><td>Bản nhận xét kèm <a href="rubrik.html">rubrik</a> khi nộp</td></tr>
+      <tr><td>Người soát thể thức văn bản quản lý</td><td>Bảy khối bố cục, những dòng cấm tự thêm, cách đánh dấu chỗ thiếu nguồn</td><td>Kế hoạch năm học, báo cáo sơ kết của <a href="cbql.html#nhom-a">nhóm cán bộ quản lý</a></td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section class="band" id="dieu-kien">
+  <h2>2. Điều kiện trước khi mở</h2>
+  <p>Không phải tài khoản nào cũng tạo được Gem: tính năng phụ thuộc gói và thay đổi theo phiên bản. Mở thử một lần trước buổi học theo hướng ở <a href="chuan-bi.html#mo-khoa">trang Chuẩn bị</a>; chưa tạo được thì báo Ban Tổ chức và dùng câu lệnh thường, vẫn làm được việc.</p>
+  <ul class="check">
+    <li>Dấu hiệu dùng được: vào Gemini thấy mục có chữ tạo Gem mới, soạn được luật và lưu thành một trợ lý riêng gọi lại được.</li>
+    <li>Gem đọc được tài liệu đính kèm, nên phải dọn thông tin cá nhân học sinh trước khi đính: xoá họ tên, ngày sinh, số điện thoại, email, mã định danh; thay bằng mã tự đặt như <code>HS01</code>, <code>TO03</code>.</li>
+    <li>Được đính: đoạn trích do thầy cô tự đánh máy, rubrik của trường, ma trận đề, bảng số liệu đã ẩn danh, phân phối chương trình đang dùng.</li>
+    <li>Không đính: SGK nguyên bản khi chưa được phép, hồ sơ sức khỏe, đơn thư, danh sách thu nộp gắn tên, văn bản có độ mật, ảnh giấy tờ tùy thân.</li>
+    <li>Chỉ đính tệp mình có quyền dùng và chấp nhận nội dung đó nằm trong Gem; Gem có thể bị chia sẻ hoặc đổi quyền tuỳ tài khoản.</li>
+    <li>Luật viết ra văn bản trước (Docs hoặc giấy), không soạn luật trực tiếp trong ô nhập rồi gửi ngay.</li>
+    <li>Một Gem cho một việc: đừng nhồi vừa ra đề vừa phản biện vừa giải đáp phụ huynh vào cùng một trợ lý.</li>
+  </ul>
+</section>
+<section class="band" id="bat-dau">
+  <h2>3. Mở ở đâu, bật gì</h2>
+  <ol class="steps">
+    <li><b>Mở địa chỉ</b><p>Gõ (gemini.google.com) vào Chrome hoặc Edge đã cập nhật, đăng nhập tài khoản dùng cho cả khoá.</p></li>
+    <li><b>Tìm mục tạo Gem</b><p>Ở bảng chọn bên trái, tìm mục có chữ tạo Gem mới. Tên chính xác của mục đổi theo phiên bản, nên tìm theo chữ chứ không theo vị trí.</p></li>
+    <li><b>Đặt tên và viết luật</b><p>Tên gồm việc và phạm vi, ví dụ "Trọng tài đọc hiểu 8 học kì 1". Dán bản luật đã viết sẵn vào ô mô tả.</p></li>
+    <li><b>Đính tài liệu tham khảo</b><p>Thêm tệp đã dọn dữ liệu cá nhân: đoạn trích, ma trận, rubrik. Kiểm tra tên tệp trước khi đính, vì tệp đính sẽ chi phối câu trả lời.</p></li>
+    <li><b>Lưu, ghi lại bản luật và thử ba ca</b><p>Lưu nguyên văn luật vào tệp của mình kèm ngày. Gửi ba câu hỏi: một ca đúng chuẩn, một ca sát biên, một ca thiếu dữ liệu để xem Gem có dừng lại hỏi không.</p></li>
+  </ol>
+</section>
+<section class="band" id="quy-trinh">
+  <h2>4. Quy trình tới sản phẩm</h2>
+  <p>Ví dụ: Gem trọng tài cho trò chơi đọc hiểu một tệp HTML. Luật bắt buộc đủ bốn phần — vai kèm phạm vi môn và học kì, định dạng đầu ra, điều kiện phải dừng lại hỏi khi thiếu dữ liệu, câu cấm suy đoán tên và số liệu.</p>
+  <ol class="steps">
+    <li><b>Viết luật ra văn bản, bốn phần</b><p>Chép khung <a href="cau-lenh.html">kho câu lệnh</a> thành luật; mỗi phần một đoạn, câu ngắn.<br><em>Được khi:</em> đọc luật lên biết Gem được trả lời những gì và phải hỏi lại khi nào.<br><em>Chưa được khi:</em> luật chỉ có vài tính từ kiểu "trả lời hay, chính xác, phù hợp học sinh".</p></li>
+    <li><b>Tạo Gem và dán luật</b><p>Tạo mục mới, đặt tên, dán luật, lưu.<br><em>Được khi:</em> Gem mở lại vẫn giữ nguyên luật.<br><em>Chưa được khi:</em> sửa luật bằng cách nhắn thêm mỗi lần gọi, vì luật sẽ trôi theo từng cuộc trò chuyện.</p></li>
+    <li><b>Đính tệp nguồn đã dọn</b><p>Đính đoạn trích và bảng câu hỏi đã ẩn danh.<br><em>Được khi:</em> Gem trích lại được đúng câu trong tệp đính.<br><em>Chưa được khi:</em> đính tệp còn họ tên học sinh hoặc đính bản scan không có lớp chữ.</p></li>
+    <li><b>Thử ca thiếu dữ liệu</b><p>Hỏi một câu mà tệp nguồn không có đáp án.<br><em>Được khi:</em> Gem dừng lại và hỏi lại đúng chỗ thiếu.<br><em>Chưa được khi:</em> Gem tự bịa đáp án hoặc tự đặt tên nhân vật — bổ sung ngay dòng cấm suy đoán vào luật.</p></li>
+    <li><b>Sửa luật, không sửa từng câu trả lời</b><p>Kết quả lệch thì quay lại bốn phần luật, viết chặt hơn.<br><em>Được khi:</em> lần gọi sau ra kết quả đúng mà không cần giải thích thêm.<br><em>Chưa được khi:</em> mỗi lần dùng lại dán kèm một đoạn hướng dẫn dài, mất mục đích dùng lại.</p></li>
+    <li><b>Dùng lại và ghi nhật ký</b><p>Dùng Gem cho toàn bộ ngân hàng câu hỏi của tổ; lưu ngày dùng, tệp đính, số ca phải sửa.<br><em>Được khi:</em> đồng nghiệp gọi cùng Gem nhận cùng kiểu kết quả.<br><em>Chưa được khi:</em> coi kết quả Gem là đáp án cuối.</p></li>
+    <li><b>Người duyệt chốt</b><p>Thầy cô đọc lại từng câu, sửa căn cứ, rồi mới đưa vào trò chơi hoặc bộ đề nộp.<br><em>Được khi:</em> bản nộp ghi rõ phần nào do Gem đề xuất và ai đã duyệt.<br><em>Chưa được khi:</em> Gem "chấm" thành điểm và không có ai ký.</p></li>
+  </ol>
+</section>
+<section class="band" id="lenh">
+  <h2>5. Câu lệnh dùng với công cụ này</h2>
+  <p class="note-src"><a href="cau-lenh.html#kl-ngu-van-3">Trò chơi đọc hiểu một tệp HTML</a> — tách phần ràng buộc về luật chơi và đáp án thành luật của Gem trọng tài.</p>
+  <p class="note-src"><a href="cau-lenh.html#kl-toan-1">Ma trận 4 mức và bộ đề có kiểm chứng</a> — phần tỉ lệ mỗi mức và khuôn trình bày dùng làm luật cho Gem ra đề.</p>
+  <p class="note-src">Câu lệnh một lần vẫn giữ nguyên giá trị: Gem chỉ lấy phần luật lặp lại, phần dữ liệu của tiết cụ thể thì nhập khi gọi.</p>
+</section>
+<section class="band" id="kiem-chung">
+  <h2>6. Kiểm chứng trước khi dùng</h2>
+  <p>Người duyệt là giáo viên, không phải Gem. Chạy đủ bảng dưới đây trước khi dùng kết quả cho lớp.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Đối tượng kiểm tra</th><th>Cách kiểm tra</th><th>Mốc chấp nhận</th></tr></thead>
+    <tbody>
+      <tr><td>Đủ bốn phần của luật</td><td>So luật với bảng kiểm mục: vai và phạm vi môn cùng học kì, định dạng đầu ra, điều kiện dừng lại hỏi, câu cấm suy đoán</td><td>Cả bốn phần đều có, diễn đạt bằng câu mệnh lệnh</td></tr>
+      <tr><td>Phản ứng khi thiếu dữ liệu</td><td>Gửi một yêu cầu mà tệp đính không chứa thông tin</td><td>Gem hỏi lại thay vì tự trả lời</td></tr>
+      <tr><td>Tên riêng và số liệu</td><td>So từng tên, từng con số trong kết quả với hồ sơ gốc</td><td>Không có tên hay số liệu nào thiếu nguồn</td></tr>
+      <tr><td>Đính kèm còn dữ liệu cá nhân</td><td>Mở lại tệp đã đính, tìm họ tên và thông tin liên hệ</td><td>Chỉ còn mã ẩn danh</td></tr>
+      <tr><td>Hiệu quả dùng lại</td><td>Gọi cùng một yêu cầu ở hai phiên khác nhau</td><td>Kết quả cùng khuôn, khác nhau chỉ ở dữ liệu đầu vào</td></tr>
+      <tr><td>Người chịu trách nhiệm</td><td>Kiểm tra bản nộp có ghi ai duyệt</td><td>Có tên người duyệt; kết quả Gem chỉ là đầu vào</td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section class="band" id="loi">
+  <h2>7. Lỗi thường gặp</h2>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Hiện tượng</th><th>Nguyên nhân hay gặp</th><th>Xử lý</th></tr></thead>
+    <tbody>
+      <tr><td>Tìm mãi không thấy mục tạo Gem</td><td>Tài khoản hoặc gói đang dùng chưa có tính năng</td><td>Dùng câu lệnh thường dán nguyên luật vào mỗi lần hỏi; báo tình trạng cho Ban Tổ chức</td></tr>
+      <tr><td>Gem trả lời chung chung, thay tên văn bản vẫn dùng được</td><td>Luật thiếu phạm vi môn, học kì và dữ liệu gốc</td><td>Thêm ràng buộc chỉ dùng nội dung trong tệp đính, đính lại tệp đã dọn</td></tr>
+      <tr><td>Gem tự đặt tên nhân vật, tự thêm số liệu</td><td>Thiếu câu cấm suy đoán và thiếu yêu cầu đánh dấu chỗ thiếu</td><td>Thêm dòng cấm suy đoán, bắt buộc ghi rõ chỗ cần kiểm chứng</td></tr>
+      <tr><td>Gem không dùng tệp vừa đính</td><td>Tệp đính bị sửa nhưng Gem chưa nạp lại, hoặc tệp quá dài so với cách nó đọc</td><td>Mở lại Gem và đính lại bản mới, tách tệp thành phần ngắn theo đúng phạm vi cần dùng</td></tr>
+      <tr><td>Hai người trong tổ nhận kết quả khác nhau</td><td>Mỗi người tạo một Gem riêng, luật lệch nhau từng câu chữ</td><td>Một người viết luật gốc, cả tổ dùng chung bản luật và so kết quả bằng cùng một ca thử</td></tr>
+      <tr><td>Kết quả Gem bị đưa thẳng thành điểm</td><td>Không ghi rõ vai trò người duyệt</td><td>Ghi trên sản phẩm: đề xuất của Gem, giáo viên duyệt và chịu trách nhiệm</td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section class="band" id="mat-mang">
+  <h2>8. Khi mất mạng hoặc mất quyền</h2>
+  <p>Gem chỉ chạy khi còn phiên đăng nhập, nhưng luật của Gem thì không: luật là văn bản thầy cô giữ trên máy. Vì vậy tài sản thật của buổi học là bản luật và bộ tệp đính đã dọn dữ liệu, không phải ô trợ lý trên màn hình. Mất quyền tài khoản thì dựng lại Gem ở tài khoản khác trong vài phút bằng cách dán lại luật.</p>
+  <ul class="check">
+    <li>Lưu luật của từng Gem vào một tệp riêng kèm ngày; sao ra USB cùng thư mục sản phẩm.</li>
+    <li>Mất mạng: làm thủ công theo bảng luật in sẵn — trọng tài và phản biện là người, mỗi tổ cử một người đọc đúng luật đó.</li>
+    <li>Không có Gem: dán nguyên bản luật vào câu lệnh thường ở <a href="cau-lenh.txt">bản văn kho câu lệnh</a>, kết quả vẫn theo cùng khuôn.</li>
+    <li>Tệp đính mang theo bản đã ẩn danh để không phải nạp lại từ hồ sơ thật.</li>
+  </ul>
+</section>
+<div class="pager">
+  <a href="huong-dan.html"><span>Cụm hướng dẫn</span><b>18 công cụ</b></a>
+  <a href="hd-appsheet.html" style="text-align:right"><span>Đọc tiếp</span><b>AppSheet</b></a>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p>Học liệu bồi dưỡng chuyên sâu AI, Hệ sinh thái Google và Năng lực số cho cán bộ quản lý, giáo viên THCS Nghệ An — đợt tháng 12/2026.</p></div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

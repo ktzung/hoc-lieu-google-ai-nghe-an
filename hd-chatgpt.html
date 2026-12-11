@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChatGPT · Hướng dẫn từng bước · Học liệu Google &amp; AI Nghệ An 2026</title>
+<meta name="description" content="Hướng dẫn thao tác ChatGPT cho giáo viên Toán và cán bộ quản lý: phản biện bản nháp theo vai trò, sinh mã LaTeX cho đề và hình học động, phân tích bảng số liệu đã ẩn danh, kèm quy tắc an toàn dữ liệu.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Hướng dẫn công cụ · <span class="pill grey">Bổ trợ</span></p>
+      <h2 class="page">ChatGPT</h2>
+      <p class="lead">ChatGPT thuộc nhóm công cụ ngoài hệ sinh thái Google mà Thông báo của Sở cho phép dùng kèm, không bắt buộc; mọi việc trong khoá đều có cách làm tương đương với công cụ Google. Ba việc dùng trong khoá: phản biện một bản nháp theo vai trò được chỉ định, sinh mã LaTeX cho đề toán và mô tả hình học động, phân tích bảng số liệu đã ẩn danh để tìm điểm bất thường. Giới hạn lớn nhất: số liệu và câu chữ của máy phải có người đối chiếu với nguồn gốc trước khi dùng.</p>
+    </div>
+    <div class="brand"><span class="mark">CT</span><div><strong style="font-size:14px">Học liệu Google &amp; AI</strong><p class="lead" style="font-size:13px;margin:0">Nghệ An · Đợt bồi dưỡng chuyên sâu</p></div></div>
+  </div>
+</header>
+<nav class="top"><div class="wrap"><ul>
+  <li><a href="index.html">Tổng quan</a></li>
+  <li><a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a></li>
+  <li><a href="quy-trinh-4c.html">Quy trình 4C</a></li>
+  <li><a href="cbql.html">Cán bộ quản lý</a></li>
+  <li><a href="ngu-van.html">Ngữ văn</a></li>
+  <li><a href="toan.html">Toán</a></li>
+  <li><a href="khtn.html">KHTN</a></li>
+  <li><a href="khxh.html">KHXH</a></li>
+  <li><a href="huong-dan.html">Hướng dẫn công cụ</a></li>
+  <li><a href="cau-lenh.html">Kho câu lệnh</a></li>
+  <li><a href="phieu-bai-tap.html">Phiếu bài tập</a></li>
+  <li><a href="rubrik.html">Rubrik</a></li>
+  <li><a href="can-cu.html">Căn cứ</a></li>
+</ul></div></nav>
+<main class="wrap">
+<ul class="toc">
+  <li><a href="#dung-gi">Dùng vào việc gì</a></li>
+  <li><a href="#dieu-kien">Điều kiện trước khi mở</a></li>
+  <li><a href="#bat-dau">Mở ở đâu, bật gì</a></li>
+  <li><a href="#quy-trinh">Quy trình tới sản phẩm</a></li>
+  <li><a href="#lenh">Câu lệnh dùng với công cụ này</a></li>
+  <li><a href="#kiem-chung">Kiểm chứng trước khi dùng</a></li>
+  <li><a href="#loi">Lỗi thường gặp</a></li>
+  <li><a href="#mat-mang">Khi mất mạng hoặc mất quyền</a></li>
+</ul>
+<section class="band" id="dung-gi">
+  <h2>1. Dùng vào việc gì</h2>
+  <p>Nguyên tắc định hướng cho cả hai công cụ ngoài Google: khi việc liên quan tới dữ liệu của trường thì ưu tiên công cụ nằm trong không gian quản lý của đơn vị; chỉ dùng công cụ ngoài cho phần không chứa dữ liệu cá nhân, ví dụ phản biện một bản nháp đã ẩn danh, sinh mã, hoặc phân tích một bảng số liệu đã bỏ hết tên. Trong khoá, ChatGPT đảm nhiệm đúng ba việc sau.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Việc trong khoá</th><th>Thao tác chính</th><th>Phục vụ sản phẩm nộp</th></tr></thead>
+    <tbody>
+      <tr><td>Phản biện bản nháp theo vai trò</td><td>Dán bản nháp đã ẩn danh, chỉ định vai trò: tổ trưởng chuyên môn phản biện, hoặc người kiểm tra tính lôgic của đề; yêu cầu nêu điểm yếu kèm vị trí cụ thể.</td><td>Vòng duyệt trước khi chốt bộ đề ở <a href="toan.html">Toán</a>; bản kiểm văn bản quản lý ở <a href="cbql.html">Cán bộ quản lý</a>.</td></tr>
+      <tr><td>Sinh mã LaTeX cho đề và hình học động</td><td>Dán đề, khai gói được phép dùng, xin một tệp hoàn chỉnh biên dịch được, kèm bảng tọa độ cho hình vẽ TikZ.</td><td>Bản LaTeX dịch ra PDF của bộ đề; trang hình học động mở kèm slide ở <a href="toan.html">Toán</a>.</td></tr>
+      <tr><td>Phân tích bảng số liệu đã ẩn danh</td><td>Dán bảng đã bỏ tên, xin các điểm bất thường và yêu cầu nêu công thức đã dùng để người đọc tính lại được.</td><td>Nhận xét dẫn vào khung slide điều hành từ bảng KPI ở <a href="cbql.html">Cán bộ quản lý</a>.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout warn"><strong>ChatGPT không dùng để làm gì</strong><p>Không nạp danh sách lớp, ảnh, điểm, bài làm có tên học sinh. Không để máy soạn văn bản rồi ký ngay: văn bản do AI soạn chỉ là bản nháp, người ký chịu trách nhiệm. Không lấy số liệu từ máy làm căn cứ xếp loại hay kỷ luật.</p></div>
+</section>
+<section class="band" id="dieu-kien">
+  <h2>2. Điều kiện trước khi mở</h2>
+  <ul class="check">
+    <li>Không bắt buộc có tài khoản này để hoàn thành khoá; hãy thử trên tài khoản của chính mình trước, đừng suy ra từ màn hình đồng nghiệp, vì tính năng và giao diện khác nhau theo tài khoản.</li>
+    <li>Đọc điều khoản quyền riêng tư của nền tảng bằng tài khoản định dùng; nếu có tùy chọn cho phép dùng nội dung nạp vào để cải thiện sản phẩm mà đang bật thì tắt trước khi nạp bất kỳ tài liệu nào.</li>
+    <li>Được phép nạp: đề thi, bản nháp văn bản đã ẩn danh, bảng số liệu đã bỏ hết tên, đoạn văn tự soạn.</li>
+    <li>Không nạp: danh sách học sinh, ảnh, bảng điểm, bài làm có tên học sinh, hồ sơ kỷ luật, văn bản mật của trường.</li>
+    <li>Làm sạch trước khi dán: đổi tên thành mã như <code>HS01</code>, xóa header và footer của tệp nguồn, tìm lại họ tên trong văn bản dán lần cuối.</li>
+    <li>Trang này không nêu giá gói hay hạn mức cụ thể; những thông tin đó thay đổi, hãy tự kiểm tra ngay trên tài khoản mình khi cần.</li>
+    <li>Mở sẵn một tệp văn bản để ghi hồ sơ giải trình: câu lệnh đã dùng và bản xuất cuối cùng, theo <a href="chuan-bi.html#antoan">quy tắc an toàn dữ liệu</a>.</li>
+  </ul>
+</section>
+<section class="band" id="bat-dau">
+  <h2>3. Mở ở đâu, bật gì</h2>
+  <ol class="steps">
+    <li><b>Mở trang bằng tài khoản đã chọn</b><p>Gõ địa chỉ (chatgpt.com) vào trình duyệt Chrome hoặc Edge đã cập nhật, đăng nhập bằng tài khoản tự đăng ký; chưa dùng email trường cho công cụ ngoài nếu nhà trường chưa cho phép.</p></li>
+    <li><b>Đọc điều khoản, tắt tùy chọn dùng nội dung để cải thiện sản phẩm</b><p>Tìm mục có chữ liên quan tới quyền riêng tư hoặc dữ liệu trong bảng chọn tài khoản. Nếu tùy chọn cho phép dùng nội dung nạp vào để cải thiện sản phẩm đang bật thì tắt đi. Tên mục đổi theo phiên bản nên tìm theo chữ, đừng tìm theo vị trí.</p></li>
+    <li><b>Chạy thử một lượt phản biện ngắn</b><p>Dán một đoạn đề đã ẩn danh, chỉ định vai trò tổ trưởng chuyên môn, thêm ràng buộc: nêu rõ chỗ nào suy đoán. Kiểm tra ngay: bản trả lời có tách được phần có căn cứ khỏi phần suy đoán không.</p></li>
+    <li><b>Tạo tệp ghi hồ sơ giải trình</b><p>Một tệp Google Docs tên kiểu <code>ChatGPT-hoso-ten-ngay</code>: ghi lại nguyên văn từng câu lệnh đã gửi và dán bản sao kết quả cuối cùng ngay sau mỗi lượt.</p></li>
+    <li><b>Chuẩn bị trình biên dịch LaTeX</b><p>Cài sẵn TeX Live trên máy hoặc tìm một trình soạn LaTeX trực tuyến vào được từ nơi làm việc; không có trình biên dịch thì mã sinh ra chỉ là bản nháp chưa dùng được.</p></li>
+  </ol>
+</section>
+<section class="band" id="quy-trinh">
+  <h2>4. Quy trình tới sản phẩm</h2>
+  <p>Đường đi dưới đây tạo ra bộ đề có bản LaTeX biên dịch được kèm phiếu phản biện đã đối chiếu, tức phần hồ sơ in của sản phẩm Toán. Làm liền mạch khoảng 30 phút cho một đề.</p>
+  <ol class="steps">
+    <li><b>Gửi đề kèm ràng buộc đầu ra</b><p>Dán nguyên văn đề đã ẩn danh, chỉ định vai trò người kiểm tra tính lôgic của đề, nêu rõ sản phẩm phải trả về: danh sách điểm nghi vấn theo từng câu, mỗi điểm ghi kèm dòng dẫn chứng trong đề.<br><em>Được khi:</em> ràng buộc đầu ra có dạng và số mục cụ thể.<br><em>Chưa được khi:</em> chỉ hỏi "xem đề này được chưa".</p></li>
+    <li><b>Bắt liệt kê giả định trước khi viết</b><p>Yêu cầu máy liệt kê mọi giả định nó hiểu về đề trước khi phản biện, rồi tự đối chiếu từng giả định với đề gốc; xóa những giả định không có trong đề.</p></li>
+    <li><b>Nhận bản phản biện và gạn lọc</b><p>Chỉ giữ nhận xét có dẫn chứng đọc lại được trong đề gốc; phần còn lại xóa.<br><em>Được khi:</em> mỗi nhận xét chỉ đúng vị trí một câu.<br><em>Chưa được khi:</em> nhận xét chung chung thay đề nào cũng nói được.</p></li>
+    <li><b>Xin mã LaTeX cho đề</b><p>Dán đề đã chốt kèm khai báo chỉ dùng các gói phổ biến và trả về một tệp hoàn chỉnh biên dịch một lần.<br><em>Được khi:</em> đề vào nguyên văn, không tóm tắt.<br><em>Chưa được khi:</em> dán đề khác rồi xin sửa nhanh trên mã cũ.</p></li>
+    <li><b>Chép vào trình biên dịch và biên dịch thật</b><p>Chép mã vào TeX Live hoặc trình trực tuyến rồi biên dịch. Gặp lỗi thì dán nguyên văn dòng báo lỗi đầu tiên và yêu cầu sửa đúng chỗ đó, không viết lại cả tệp.</p></li>
+    <li><b>Xin mô tả hình học động kèm bảng tọa độ</b><p>Yêu cầu mô tả các đối tượng dựng hình và bảng tọa độ để đối chiếu; đo lại tỉ lệ trên bản in thử trước khi dùng trên lớp.</p></li>
+    <li><b>Phân tích bảng số liệu đã ẩn danh</b><p>Dán bảng đã bỏ tên, xin các điểm bất thường kèm công thức đã dùng; tính lại ít nhất một dòng bằng Google Sheets để xác nhận.</p></li>
+    <li><b>Chốt hồ sơ giải trình</b><p>Dán câu lệnh đã dùng và bản xuất cuối vào tệp ghi chép; người duyệt ký chịu trách nhiệm về nội dung nộp.</p></li>
+  </ol>
+</section>
+<section class="band" id="lenh">
+  <h2>5. Câu lệnh dùng với công cụ này</h2>
+  <p>Bản câu lệnh chỉ nằm ở kho để một nguồn duy nhất. Mở liên kết, bấm Sao chép trên trang đó rồi dán vào ô hỏi, điền các ô vuông bằng dữ liệu của lớp mình.</p>
+  <p class="note-src"><a href="cau-lenh.html#kl-toan-3">Mã LaTeX cho đề và trang hình học động</a> · dùng ở bước 4 và 6 của quy trình trên.</p>
+  <p class="note-src"><a href="cau-lenh.html#kl-cbql-3">Khung slide điều hành dựng từ bảng KPI</a> · dùng khi bảng số liệu đã ẩn danh ở bước 7 cần chuyển thành khung slide.</p>
+</section>
+<section class="band" id="kiem-chung">
+  <h2>6. Kiểm chứng trước khi dùng</h2>
+  <p>Người duyệt quyết, công cụ không quyết. Không có bản nào được đưa vào hồ sơ khi chưa làm các việc dưới đây.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Đối tượng kiểm tra</th><th>Cách kiểm tra</th><th>Mốc chấp nhận</th></tr></thead>
+    <tbody>
+      <tr><td>Mọi con số trong bản phân tích</td><td>Mở bảng gốc đã ẩn danh, dò lại từng số; với tỉ lệ phần trăm thì tính lại bằng Sheets.</td><td>Số nào cũng truy về nguồn; số không truy được thì xóa.</td></tr>
+      <tr><td>Công thức máy nêu</td><td>Nhập công thức vào một dòng dữ liệu thật của bảng.</td><td>Kết quả tính lại khớp với kết quả máy báo.</td></tr>
+      <tr><td>Mã LaTeX</td><td>Biên dịch trên trình của mình, mở bản PDF in thử ra A4.</td><td>Biên dịch sạch lỗi, hình đúng tỉ lệ, không thiếu gói.</td></tr>
+      <tr><td>Nhận xét phản biện</td><td>Đối chiếu từng nhận xét với đề gốc.</td><td>Chỉ giữ nhận xét có dẫn chứng trong đề.</td></tr>
+      <tr><td>Thông tin cá nhân còn sót</td><td>Tìm thủ công họ tên, ngày sinh trong văn bản dán ra.</td><td>Chỉ còn mã ẩn danh.</td></tr>
+      <tr><td>Văn bản sẽ ký</td><td>Người ký đọc toàn văn, sửa thể thức trước khi phát hành.</td><td>Người ký xác nhận đã đọc hết và chịu trách nhiệm.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section class="band" id="loi">
+  <h2>7. Lỗi thường gặp</h2>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Hiện tượng</th><th>Nguyên nhân hay gặp</th><th>Xử lý</th></tr></thead>
+    <tbody>
+      <tr><td>Số liệu nghe hợp lý nhưng bịa</td><td>Máy điền chỗ trống bằng dự đoán khi đầu vào thiếu dữ kiện.</td><td>Yêu cầu nêu nguồn từng con số; xóa mọi số không truy lại được từ bảng dán vào.</td></tr>
+      <tr><td>Mã LaTeX không biên dịch</td><td>Thiếu gói, sai dấu giữa công thức nội dòng và hiển thị, lẫn cú pháp trình soạn khác.</td><td>Dán nguyên văn dòng lỗi đầu tiên, yêu cầu sửa đúng chỗ đó rồi biên dịch lại từng vòng cho đến sạch lỗi.</td></tr>
+      <tr><td>Câu trả lời dài bị cắt giữa chừng</td><td>Một lượt trả lời có giới hạn độ dài.</td><td>Gửi tiếp yêu cầu viết tiếp đúng mục đang dừng; không bắt viết lại từ đầu vì bản mới sẽ đổi ý.</td></tr>
+      <tr><td>Nhầm đề gốc với đề biến thể</td><td>Nhiều đề nằm lẫn trong cùng một cuộc trò chuyện.</td><td>Mỗi đề một cuộc trò chuyện riêng, mở đầu mỗi câu lệnh ghi tên đề và ngày.</td></tr>
+      <tr><td>Giọng chắc chắn dù thiếu căn cứ</td><td>Câu lệnh thiếu ràng buộc phân biệt cái có thật và cái suy đoán.</td><td>Luôn giữ dòng yêu cầu nêu rõ chỗ nào suy đoán; không bỏ khi sửa câu lệnh.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section class="band" id="mat-mang">
+  <h2>8. Khi mất mạng hoặc mất quyền</h2>
+  <p>Không có ChatGPT thì khoá vẫn chạy đủ: cả ba việc đều có cách làm với công cụ Google trong không gian quản lý của đơn vị, chỉ thêm vài thao tác. Mất mạng chỉ làm gián đoạn lượt hỏi, không làm mất sản phẩm nếu bạn xuất và ghi chép đều.</p>
+  <ul class="check">
+    <li>Phần phản biện: tự chạy phiếu kiểm của <a href="rubrik.html">rubrik</a> trên giấy, tổ trưởng nhận xét chéo thay lượt máy.</li>
+    <li>Phần mã LaTeX: biên dịch tiếp trên TeX Live cài sẵn trên máy, không cần mạng; mô tả hình và bảng tọa độ đã lưu trong tệp Toán.</li>
+    <li>Câu lệnh đã dùng nằm trong tệp hồ sơ giải trình; có mạng thì dán lại nguyên văn, kết quả không phụ thuộc cuộc trò chuyện cũ.</li>
+    <li>Khoản mục: dùng <a href="cau-lenh.txt">bản văn kho câu lệnh</a> trên USB theo <a href="chuan-bi.html#su-co">hướng xử lý sự cố</a>.</li>
+  </ul>
+</section>
+<div class="pager">
+  <a href="huong-dan.html"><span>Cụm hướng dẫn</span><b>18 công cụ</b></a>
+  <a href="hd-claude.html" style="text-align:right"><span>Đọc tiếp</span><b>Claude</b></a>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p>Học liệu bồi dưỡng chuyên sâu AI, Hệ sinh thái Google và Năng lực số cho cán bộ quản lý, giáo viên THCS Nghệ An — đợt tháng 12/2026.</p></div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

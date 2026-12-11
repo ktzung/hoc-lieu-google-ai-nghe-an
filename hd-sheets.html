@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sheets · Hướng dẫn từng bước · Học liệu Google &amp; AI Nghệ An 2026</title>
+<meta name="description" content="Hướng dẫn dựng bảng số liệu nguồn trên Google Sheets cho giáo viên và tổ trưởng: một cột một loại thông tin, mã định danh từng dòng, danh sách thả xuống chặn nhập sai, vùng lọc và bảng tổng hợp, nối biểu mẫu và tiện ích, cách đối chiếu với sổ gốc.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Hướng dẫn công cụ · <span class="pill">Bắt buộc</span></p>
+      <h2 class="page">Sheets</h2>
+      <p class="lead">Sheets nắm phần số liệu nguồn: ma trận đề và bộ câu hỏi của khối <a href="toan.html">Toán</a>, bảng chỉ báo và bảng tiến độ của nhóm <a href="cbql.html">Cán bộ quản lý</a>, dữ liệu chảy về từ biểu mẫu. Bốn quy tắc sống còn: một cột một loại thông tin, một dòng một bản ghi, có dòng tiêu đề, không gộp ô trong vùng dữ liệu. Giới hạn lớn nhất: bảng chỉ đáng tin bằng dữ liệu nhập vào, và mọi con số do công cụ tổng hợp phải có người duyệt.</p>
+    </div>
+    <div class="brand"><span class="mark">SH</span><div><strong style="font-size:14px">Học liệu Google &amp; AI</strong><p class="lead" style="font-size:13px;margin:0">Nghệ An · Đợt bồi dưỡng chuyên sâu</p></div></div>
+  </div>
+</header>
+<nav class="top"><div class="wrap"><ul>
+  <li><a href="index.html">Tổng quan</a></li>
+  <li><a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a></li>
+  <li><a href="quy-trinh-4c.html">Quy trình 4C</a></li>
+  <li><a href="cbql.html">Cán bộ quản lý</a></li>
+  <li><a href="ngu-van.html">Ngữ văn</a></li>
+  <li><a href="toan.html">Toán</a></li>
+  <li><a href="khtn.html">KHTN</a></li>
+  <li><a href="khxh.html">KHXH</a></li>
+  <li><a href="huong-dan.html">Hướng dẫn công cụ</a></li>
+  <li><a href="cau-lenh.html">Kho câu lệnh</a></li>
+  <li><a href="phieu-bai-tap.html">Phiếu bài tập</a></li>
+  <li><a href="rubrik.html">Rubrik</a></li>
+  <li><a href="can-cu.html">Căn cứ</a></li>
+</ul></div></nav>
+<main class="wrap">
+<ul class="toc">
+  <li><a href="#dung-gi">Dùng vào việc gì</a></li>
+  <li><a href="#dieu-kien">Điều kiện trước khi mở</a></li>
+  <li><a href="#bat-dau">Mở ở đâu, bật gì</a></li>
+  <li><a href="#quy-trinh">Quy trình tới sản phẩm</a></li>
+  <li><a href="#lenh">Câu lệnh dùng với công cụ này</a></li>
+  <li><a href="#kiem-chung">Kiểm chứng trước khi dùng</a></li>
+  <li><a href="#loi">Lỗi thường gặp</a></li>
+  <li><a href="#mat-mang">Khi mất mạng hoặc mất quyền</a></li>
+</ul>
+
+<section class="band" id="dung-gi">
+  <h2>1. Dùng vào việc gì</h2>
+  <p>Trong khoá, Sheets là nơi dựng ba bảng thật: ma trận đề theo bốn mức nhận biết, thông hiểu, vận dụng, vận dụng cao kèm mỗi câu một mã, và bản đặc tả theo hướng dẫn tại Thông tư 22/2021/TT-BGDĐT (<a href="toan.html#mau">mẫu đã điền ở trang Toán</a>); bảng chỉ báo cùng bảng tiến độ nhiệm vụ (<a href="cbql.html#nhom-b">nhóm b</a>); bảng điểm lớp đã ẩn danh làm nguồn cho biểu mẫu và tiện ích. Bốn quy tắc cấu trúc quyết định mọi thứ còn lại: một cột chỉ chứa một loại thông tin, một dòng là một bản ghi, dòng đầu là tiêu đề, không gộp ô trong vùng dữ liệu, và mỗi dòng có một mã định danh riêng. Sheets <strong>không</strong> dùng để soạn văn bản dài (việc của <a href="hd-docs.html">Docs</a>), không chứa dữ liệu cá nhân của học sinh, không thay người duyệt quyết định giá trị đích hay kết luận thi đua.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Việc</th><th>Cách làm trong khoá</th><th>Đầu ra kiểm tra được</th></tr></thead>
+    <tbody>
+      <tr><td>Bảng nguồn đúng cấu trúc</td><td>Tiêu đề một dòng, tên cột không dấu không khoảng trắng, mỗi bản ghi một dòng, thêm cột mã làm khóa.</td><td>Bấm lọc và cộng được ngay, không phải sửa lại cấu trúc.</td></tr>
+      <tr><td>Chặn nhập sai</td><td>Cột trạng thái và cột mức độ dùng danh sách thả xuống; cột ngày để kiểu ngày; cột điểm ràng buộc kiểu số.</td><td>Nhập thử giá trị ngoài danh sách thì bảng từ chối hoặc báo đỏ.</td></tr>
+      <tr><td>Xem theo lớp, theo mức, theo tổ</td><td>Tạo vùng lọc cho bảng chính; dựng bảng tổng hợp đếm số câu mỗi mức, số việc mỗi tổ.</td><td>Bảng tổng khớp từng dòng khi lọc thủ công.</td></tr>
+      <tr><td>Làm nguồn cho công cụ khác</td><td>Chọn bảng làm nguồn dữ liệu cho biểu mẫu, cho tiện ích quản lý tiến độ, và sinh mã định danh tự động cho từng dòng.</td><td>Biểu mẫu thu về đúng cột; tiện ích đọc được bảng mà không phải dán tay.</td></tr>
+      <tr><td>Việc không làm</td><td>Ghi cả họ tên và ngày sinh vào cột; dựng mười bảng con mỗi người một tệp rời.</td><td>Không nhận đầu ra; bảng có dữ liệu cá nhân phải gỡ trước khi chia sẻ.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section class="band" id="dieu-kien">
+  <h2>2. Điều kiện trước khi mở</h2>
+  <ul class="check">
+    <li>Đăng nhập bằng đúng email sẽ dùng suốt khoá (<a href="chuan-bi.html">trang Chuẩn bị</a>). Quyền tạo bảng, quyền dùng tiện ích mở rộng và một số loại biểu đồ phụ thuộc gói của tài khoản; thầy cô kiểm tra ngay trên tài khoản của chính mình, trang này không cam kết tính năng theo gói.</li>
+    <li>Được phép đưa vào bảng: số liệu tổng hợp đã ẩn danh, bảng phân phối chương trình của tổ, kết quả lớp đã mã hóa, danh sách công việc và mốc thời gian.</li>
+    <li>Không đưa vào bảng: họ tên học sinh, ngày sinh, số điện thoại, email, mã định danh, ảnh, hồ sơ sức khỏe, kết luận kỷ luật, đơn thư, danh sách thu nộp hoặc miễn giảm gắn tên.</li>
+    <li>Làm sạch trước khi nhập: thay thông tin cá nhân bằng mã tự đặt như <code>HS01</code>, <code>GV01</code>, <code>TO03</code>; giữ bảng ánh xạ mã ở tệp riêng đặt trong thư mục hạn chế quyền xem.</li>
+    <li>Dữ liệu mang theo nên rút gọn: tối đa khoảng 40 dòng cho bài tập nhóm quản lý, mỗi con số ghi rõ kỳ báo cáo và tên tệp nguồn (theo <a href="cbql.html#chuan-bi">mục chuẩn bị trang Cán bộ quản lý</a>).</li>
+    <li>Viết sẵn trên giấy danh sách cột định dùng trước khi mở máy; dựng cột rồi nhập dữ liệu nhanh hơn nhiều so với sửa bảng đã đầy.</li>
+  </ul>
+</section>
+<section class="band" id="bat-dau">
+  <h2>3. Mở ở đâu, bật gì</h2>
+  <ol class="steps">
+    <li><b>Mở công cụ và đặt tên trang</b><p>Vào địa chỉ (sheets.google.com) bằng tài khoản đã chuẩn bị, tạo tệp trống, đặt tên từng trang theo việc: <code>MaTran</code>, <code>De</code>, <code>KPI</code>, <code>TienDo</code>, <code>CaiDat</code>.</p></li>
+    <li><b>Gõ dòng tiêu đề trước tiên</b><p>Dòng một là tiêu đề, mỗi cột một tên viết không dấu, không khoảng trắng, ví dụ <code>MaCau</code>, <code>Lop</code>, <code>Muc</code>, <code>Diem</code>, <code>Han</code>, <code>TrangThai</code>. Một dòng tiêu đề duy nhất để tiện ích đọc được.</p></li>
+    <li><b>Tạo vùng lọc</b><p>Chọn ô trong khối dữ liệu, mở bảng chọn Dữ liệu, tìm mục có chữ tạo vùng lọc. Sau khi bật, mỗi cột có mũi tên lọc và bạn xem được theo lớp, theo mức độ, theo tổ.</p></li>
+    <li><b>Đặt kiểu dữ liệu cho cột</b><p>Chọn cột, mở bảng chọn Định dạng, đặt kiểu ngày cho cột hạn và kiểu số cho cột điểm. Nhập chữ vào cột đã đặt kiểu sẽ bị báo lỗi ngay.</p></li>
+    <li><b>Thêm danh sách thả xuống</b><p>Mở mục xác thực dữ liệu trong bảng chọn Dữ liệu, chọn loại danh sách giá trị, gõ các giá trị được phép như <code>Dang lam</code>, <code>Hoan thanh</code>, <code>Qua han</code>. Người nhập chỉ chọn được giá trị có trong danh sách.</p></li>
+    <li><b>Bật làm việc ngoại tuyến</b><p>Mở bảng chọn Tệp và bật chế độ ngoại tuyến để tệp còn sửa được khi phòng học mất mạng.</p></li>
+  </ol>
+</section>
+<section class="band" id="quy-trinh">
+  <h2>4. Quy trình tới sản phẩm: ma trận đề và bảng tiến độ</h2>
+  <ol class="steps">
+    <li><b>Chốt câu hỏi cần bảng trả lời</b><p>Viết một câu: đề này phân bố câu và điểm theo bốn mức ra sao, hoặc tổ nào còn việc chưa nộp hạn nào. Câu hỏi quyết định danh sách cột.</p><p><b>Được khi</b> câu hỏi đọc ra đúng tên các cột cần có. <b>Chưa được khi</b> chưa biết sẽ lọc theo gì.</p></li>
+    <li><b>Dựng khung cột và mã định danh</b><p>Ví dụ bảng ma trận: <code>MaCau</code>, <code>ChuDe</code>, <code>Muc</code>, <code>Diem</code>, <code>DapAn</code>, <code>KiemChung</code>, <code>NguonYCDD</code>. Mỗi dòng thêm một mã riêng kiểu <code>C1</code>, <code>TD-014</code> làm khóa.</p><p><b>Được khi</b> chưa có hai mã trùng nhau. <b>Chưa được khi</b> còn dùng họ tên hoặc số thứ tự làm khóa.</p></li>
+    <li><b>Nhập dữ liệu theo dòng</b><p>Mỗi bản ghi đúng một dòng, không gộp ô, không để dòng trống xen giữa khối dữ liệu, không ghi chú tự do ở các cột bên phải vùng dữ liệu.</p><p><b>Được khi</b> vùng lọc nhận đúng phạm vi từ dòng đầu tới dòng cuối. <b>Chưa được khi</b> lọc chỉ ra một phần bản ghi.</p></li>
+    <li><b>Siết nhập liệu</b><p>Áp danh sách thả xuống cho cột mức độ và cột trạng thái, ràng buộc kiểu số cho cột điểm, kiểu ngày cho cột hạn.</p><p><b>Được khi</b> thử nhập giá trị lạ thì bảng chặn. <b>Chưa được khi</b> cột trạng thái vẫn gõ tự do.</p></li>
+    <li><b>Dựng bảng tổng hợp</b><p>Tạo bảng tổng hợp đếm số câu và tổng điểm theo từng mức, theo từng chủ đề hoặc theo tổ; đặt cạnh bảng chính hoặc trên trang riêng.</p><p><b>Được khi</b> bảng tổng khớp với kết quả lọc thủ công. <b>Chưa được khi</b> nó vẫn tính cả dòng đã xóa.</p></li>
+    <li><b>Nối sang công cụ khác</b><p>Dùng bảng làm nguồn cho biểu mẫu thu báo cáo, làm nguồn cho tiện ích quản lý tiến độ, và để sinh mã tự động cho mỗi dòng mới. Hai bước sau có trang riêng trong <a href="huong-dan.html">cụm hướng dẫn</a>.</p><p><b>Được khi</b> tiện ích đọc đúng tên cột. <b>Chưa được khi</b> tiêu đề cột còn dấu hoặc khoảng trắng.</p></li>
+    <li><b>Ghi nhãn ví dụ minh họa và chốt bản nộp</b><p>Ô đầu tiên của mỗi bảng demo ghi rõ đây là dữ liệu minh họa; thêm cột nguồn và kỳ cho mọi con số trước khi chia sẻ.</p><p><b>Được khi</b> người khác mở lên biết ngay dòng nào là ví dụ. <b>Chưa được khi</b> số liệu giả định bị đọc thành số của đơn vị.</p></li>
+  </ol>
+  <div class="callout rule"><strong>Dữ liệu mẫu bắt buộc ghi rõ là ví dụ minh họa</strong><p>Mọi dòng demo, mọi con số minh họa trong bảng đều phải có nhãn "ví dụ minh họa" và ghi giả định ở chú thích, như cách <a href="cbql.html#mau">trang Cán bộ quản lý</a> và <a href="toan.html#mau">trang Toán</a> đang làm. Không suy diễn thêm số liệu, không nội suy xu hướng, không làm tròn theo hướng có lợi.</p></div>
+</section>
+<section class="band" id="lenh">
+  <h2>5. Câu lệnh dùng với công cụ này</h2>
+  <p>Dùng <a href="cau-lenh.html#kl-toan-1">Ma trận 4 mức và bộ đề có kiểm chứng</a> để sinh nội dung các dòng, rồi nhập kết quả vào bảng <code>MaTran</code> và <code>De</code>; giữ nguyên cột kiểm chứng vì đó là chỗ đối chiếu.</p>
+  <p>Dùng <a href="cau-lenh.html#kl-cbql-3">Khung slide điều hành dựng từ bảng KPI</a> sau khi bảng <code>KPI</code> đã xong: dán nguyên văn các cột đã có tên, không dán kèm họ tên cá nhân.</p>
+  <p class="note-src">Nguồn: <a href="cau-lenh.html">kho câu lệnh</a>, hai mục <code>kl-toan-1</code> và <code>kl-cbql-3</code>; dán nguyên văn rồi thay phần trong ngoặc vuông.</p>
+</section>
+<section class="band" id="kiem-chung">
+  <h2>6. Kiểm chứng trước khi dùng</h2>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Đối tượng</th><th>Cách kiểm tra</th><th>Mốc chấp nhận</th></tr></thead>
+    <tbody>
+      <tr><td>Tổng dòng so với sổ gốc</td><td>Đếm dòng dữ liệu trong bảng, đối chiếu sổ gốc: số câu trong đề, số công việc trong sổ theo dõi.</td><td>Khớp tuyệt đối; lệch bao nhiêu thì tìm lại từng dòng trước khi dùng.</td></tr>
+      <tr><td>Khả năng chặn nhập sai</td><td>Thử nhập một dòng rác: trạng thái sai chính tả, chữ vào cột ngày, số vào cột điểm dạng văn bản.</td><td>Bảng từ chối hoặc báo đỏ ngay tại ô, không âm thầm nhận.</td></tr>
+      <tr><td>Dòng ẩn và phạm vi vùng lọc</td><td>Tắt hết vùng lọc, bỏ ẩn mọi dòng, đếm lại; ghi chú rõ trên bảng khi đang thu hẹp phạm vi xem.</td><td>Người mở sau thấy đủ dòng hoặc thấy lời ghi chú đang lọc.</td></tr>
+      <tr><td>Công thức sao chép</td><td>Kiểm ô cuối mỗi cột tổng: phạm vi tham chiếu có dừng đúng dòng cuối, có lệch cột không.</td><td>Tổng khớp cộng tay trên mẫu 5 dòng đầu và 5 dòng cuối.</td></tr>
+      <tr><td>Nguồn và kỳ của từng số</td><td>Đọc cột nguồn: tên tệp, cột gốc, kỳ báo cáo.</td><td>Mỗi số truy được về cột nguồn; số không truy được thì xóa.</td></tr>
+      <tr><td>Quyền quyết định</td><td>Người duyệt mở bảng, ký xác nhận giá trị đích và kết luận.</td><td>Người duyệt quyết, không phải bảng; số trên bảng là đầu vào để xem xét.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section class="band" id="loi">
+  <h2>7. Lỗi thường gặp</h2>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Hiện tượng</th><th>Nguyên nhân hay gặp</th><th>Xử lý</th></tr></thead>
+    <tbody>
+      <tr><td>Cột điểm cộng ra 0 hoặc ra lỗi</td><td>Lẫn số và chữ: gõ "khoảng 8", "4,3 điểm", hoặc số bị lưu dạng văn bản.</td><td>Chỉ nhập thuần số vào cột điểm, đơn vị đo đẩy sang cột riêng hoặc ghi ở tiêu đề; đặt lại kiểu số cho cột.</td></tr>
+      <tr><td>Lọc ra thiếu bản ghi, người khác báo mất dữ liệu</td><td>Còn dòng ẩn, vùng lọc đang thu hẹp, trang bị ẩn, hoặc có ô gộp và dòng trống cắt khối dữ liệu.</td><td>Bỏ ẩn, xóa vùng lọc rồi tạo lại trên khối liền mạch, bỏ gộp ô trong vùng dữ liệu, ghi chú rõ ở đầu bảng khi đang thu hẹp phạm vi xem.</td></tr>
+      <tr><td>Kết quả nhảy lung tung khi sao chép công thức</td><td>Tham chiếu tương đối bị lệch cột, lệch dòng khi kéo.</td><td>Cố định ô tham chiếu bằng dấu dollar khi cần, dán giá trị thay vì dán công thức cho bảng kết quả.</td></tr>
+      <tr><td>Thêm dòng mới làm trùng mã</td><td>Không có cột mã định danh, hoặc mã sinh thủ công bị lặp.</td><td>Đặt cột mã ở đầu, kiểm tra trùng bằng hàm đếm, không dùng số thứ tự dòng làm khóa.</td></tr>
+      <tr><td>Tiện ích hoặc biểu mẫu đọc sai cột</td><td>Tiêu đề cột có dấu, có khoảng trắng, hoặc có hai dòng tiêu đề.</td><td>Đổi tiêu đề sang chữ không dấu ngắn gọn, giữ đúng một dòng tiêu đề rồi nối lại nguồn.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section class="band" id="mat-mang">
+  <h2>8. Khi mất mạng hoặc mất quyền</h2>
+  <p>Bật chế độ ngoại tuyến trước buổi học thì còn sửa được bảng khi mạng phòng học sập, nhưng liên kết tới biểu mẫu và tiện ích sẽ dừng. Vì vậy hãy xuất sẵn một tệp lưu trên máy theo định dạng bảng tính của Office, kèm bản PDF của bảng tổng hợp để trình khi cần. Khi mất quyền tài khoản, người được ủy quyền làm việc trên tệp xuất; không chia sẻ mật khẩu cho bất kỳ ai để nhờ mở hộ (<a href="chuan-bi.html#antoan">mục an toàn dữ liệu</a>).</p>
+  <ul class="check">
+    <li>Ma trận đề và bảng tiến độ: dựng trước khung cột trên giấy theo <a href="phieu-bai-tap.html">phiếu bài tập</a>, nhập lại khi có mạng.</li>
+    <li>Xuất tệp bảng tính về máy, mở bằng Excel hoặc LibreOffice để sửa offline, giữ nguyên cấu trúc cột để nhập lại không lệch.</li>
+    <li>Biểu mẫu chưa nối được: thu phiếu giấy, nhập tay một lần khi có mạng, đối chiếu số phiếu với số dòng.</li>
+    <li>Không có tài khoản: dùng bảng gốc của giảng viên, mỗi học viên sao chép một bản riêng rồi nộp liên kết bản sao.</li>
+  </ul>
+</section>
+
+<div class="pager">
+  <a href="huong-dan.html"><span>Cụm hướng dẫn</span><b>18 công cụ</b></a>
+  <a href="hd-slides.html" style="text-align:right"><span>Đọc tiếp</span><b>Slides</b></a>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p>Học liệu bồi dưỡng chuyên sâu AI, Hệ sinh thái Google và Năng lực số cho cán bộ quản lý, giáo viên THCS Nghệ An — đợt tháng 12/2026.</p></div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

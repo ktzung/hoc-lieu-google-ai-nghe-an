@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apps Script · Hướng dẫn từng bước · Học liệu Google &amp; AI Nghệ An 2026</title>
+<meta name="description" content="Hướng dẫn chạy đoạn mã Apps Script ngay trong tệp Sheets, Docs, Slides của trường: cấp quyền lần đầu, chạy thử trên bản sao, lưu phiên bản mã, đặt lịch chạy và xử lý lỗi thường gặp.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Hướng dẫn công cụ · <span class="pill blue">Nên có</span></p>
+      <h2 class="page">Apps Script</h2>
+      <p class="lead">Apps Script là đoạn mã nhỏ chạy ngay bên trong tệp Docs, Sheets, Slides đang mở, tự làm những việc lặp. Trong khoá này nó có hai việc: chạy đoạn mã chuyển dàn ý 4C đã duyệt thành bộ slide, và tiện ích nhắc tiến độ từ bảng theo dõi của tổ. Giới hạn lớn nhất phải nhớ từ đầu: một đoạn mã gắn với tệp đó và chạy bằng đúng tài khoản của người mở, nên mọi thao tác thử đều làm trên bản sao.</p>
+    </div>
+    <div class="brand"><span class="mark">AS</span><div><strong style="font-size:14px">Học liệu Google &amp; AI</strong><p class="lead" style="font-size:13px;margin:0">Nghệ An · Đợt bồi dưỡng chuyên sâu</p></div></div>
+  </div>
+</header>
+<nav class="top"><div class="wrap"><ul>
+  <li><a href="index.html">Tổng quan</a></li>
+  <li><a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a></li>
+  <li><a href="quy-trinh-4c.html">Quy trình 4C</a></li>
+  <li><a href="cbql.html">Cán bộ quản lý</a></li>
+  <li><a href="ngu-van.html">Ngữ văn</a></li>
+  <li><a href="toan.html">Toán</a></li>
+  <li><a href="khtn.html">KHTN</a></li>
+  <li><a href="khxh.html">KHXH</a></li>
+  <li><a href="huong-dan.html">Hướng dẫn công cụ</a></li>
+  <li><a href="cau-lenh.html">Kho câu lệnh</a></li>
+  <li><a href="phieu-bai-tap.html">Phiếu bài tập</a></li>
+  <li><a href="rubrik.html">Rubrik</a></li>
+  <li><a href="can-cu.html">Căn cứ</a></li>
+</ul></div></nav>
+<main class="wrap">
+<ul class="toc">
+  <li><a href="#dung-gi">Dùng vào việc gì</a></li>
+  <li><a href="#dieu-kien">Điều kiện trước khi mở</a></li>
+  <li><a href="#bat-dau">Mở ở đâu, bật gì</a></li>
+  <li><a href="#quy-trinh">Quy trình tới sản phẩm</a></li>
+  <li><a href="#lenh">Câu lệnh dùng với công cụ này</a></li>
+  <li><a href="#kiem-chung">Kiểm chứng trước khi dùng</a></li>
+  <li><a href="#loi">Lỗi thường gặp</a></li>
+  <li><a href="#mat-mang">Khi mất mạng hoặc mất quyền</a></li>
+</ul>
+<section class="band" id="dung-gi">
+  <h2>1. Dùng vào việc gì</h2>
+  <p>Đoạn mã nhận phần việc lặp đi lặp lại cùng một khuôn: chép dàn ý đã duyệt thành từng trang slide, đọc bảng tiến độ rồi chỉ ra dòng chậm hạn. Phần nội dung vẫn do người làm ở các chặng trước; mã chỉ dọn đường. Trang này hướng dẫn chạy chính đoạn mã ở <a href="quy-trinh-4c.html#chang-4">chặng 4 quy trình 4C</a>, nên thao tác và lời cảnh báo khớp với nhãn ghi dưới khối mã đó.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Việc trong khoá</th><th>Đoạn mã làm gì</th><th>Phục vụ sản phẩm nộp</th></tr></thead>
+    <tbody>
+      <tr><td>Chuyển dàn ý 4C đã duyệt thành slide</td><td>Đọc đối tượng dàn ý dán trong mã, tạo một tệp trình bày mới: trang đầu có tên bài, mỗi hoạt động một trang kèm ghi chú giảng viên.</td><td>Bộ slide của mọi nhóm môn — <a href="ngu-van.html">Ngữ văn</a>, <a href="toan.html">Toán</a>, <a href="khtn.html">KHTN</a>, <a href="khxh.html">KHXH</a>.</td></tr>
+      <tr><td>Nhắc tiến độ từ bảng dữ liệu</td><td>Đọc bảng theo dõi trong Sheets, gom các dòng quá hạn thành một bản tin gửi cho tổ.</td><td>Hồ sơ <a href="cbql.html">Cán bộ quản lý</a>: bảng tiến độ có người nhận nhắc.</td></tr>
+      <tr><td>Gom số liệu lặp hằng tuần</td><td>Sau khi hai việc trên chạy vững, cùng khuôn thao tác có thể mở rộng.</td><td>Việc cải tiến thêm, không bắt buộc trong khoá.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout warn"><strong>Apps Script không dùng để làm gì</strong><p>Không chạy trên tệp có dữ liệu thật khi chưa đọc hết mã. Không dùng để sửa điểm, xếp loại hay soạn văn bản kỷ luật. Không phải nơi lưu hồ sơ: tệp xuất ra nằm trong không gian lưu trữ của tài khoản đã chạy, phải chuyển về thư mục nhóm.</p></div>
+  <div class="callout rule"><strong>Sự thật về đoạn mã mẫu</strong><p>Mã trong bộ học liệu do nhóm giảng viên viết. Nhãn độ tin cậy dưới khối mã ghi rõ nó chưa chạy trên tài khoản của thầy cô. Vì vậy bước đầu tiên luôn là chạy thử trên một tệp bản sao không có dữ liệu thật.</p></div>
+</section>
+<section class="band" id="dieu-kien">
+  <h2>2. Điều kiện trước khi mở</h2>
+  <ul class="check">
+    <li>Dùng đúng một tài khoản đã đăng ký cho khoá, đã ghi vào <a href="phieu-bai-tap.html">phiếu bài tập</a>. Mã chạy bằng tài khoản đang mở tệp; chạy bằng tài khoản cá nhân thì kết quả rơi về không gian cá nhân.</li>
+    <li>Quyền với tệp phải là chủ sở hữu hoặc cộng tác mức chỉnh sửa; mức xem không mở được trình soạn thảo tiện ích.</li>
+    <li>Được nạp vào mã: dàn ý đã qua chặng người duyệt, bảng tiến độ đã ẩn danh theo mã như <code>HS01</code>, <code>TO03</code>.</li>
+    <li>Không nạp: danh sách lớp có họ tên, học bạ, hồ sơ sức khỏe, đơn thư, ảnh rõ mặt học sinh. Quy tắc đầy đủ ở <a href="chuan-bi.html#antoan">mục an toàn dữ liệu</a>.</li>
+    <li>Trước khi chạy: tạo BẢN SAO của tệp, đặt tên đuôi là <code>BAN-THU</code>. Không thử mã trên tệp đang dùng.</li>
+    <li>Đã đọc qua từng dòng mã hoặc nhờ người đọc được mã soát hộ, đặc biệt các dòng có tên hàm lạ.</li>
+  </ul>
+</section>
+<section class="band" id="bat-dau">
+  <h2>3. Mở ở đâu, bật gì</h2>
+  <ol class="steps">
+    <li><b>Mở tệp bản sao</b><p>Vào Drive của môn học, tìm tệp Sheets hoặc Docs chứa dàn ý, mở bản sao vừa tạo.</p></li>
+    <li><b>Mở trình soạn thảo mã từ chính tệp</b><p>Trong menu của tệp đang mở, tìm mục có chữ "Apps Script" (thường nằm trong nhóm menu tiện ích mở rộng). Vào từ tệp là cách chắc nhất vì một đoạn mã gắn với tệp đó; địa chỉ (script.google.com) chỉ để xem lại các dự án đã tạo.</p></li>
+    <li><b>Kiểm tra đang ở tài khoản nào</b><p>Đọc email hiện ở góc trình soạn thảo. Mã sẽ chạy và tệp kết quả sẽ nằm trong không gian của đúng tài khoản này.</p></li>
+    <li><b>Chép mã vào</b><p>Chép toàn bộ đoạn mã trong kho câu lệnh, dán đè lên nội dung có sẵn. Giữ nguyên tên hàm gốc; nếu tự thêm biến thì đặt tên không dấu vì dấu tiếng Việt trong tên biến là chỗ hay vấp.</p></li>
+    <li><b>Chạy lần đầu và đọc kỹ quyền được xin</b><p>Chọn hàm chính rồi bấm nút chạy; hệ thống mở một tab xin cấp quyền. Chọn đúng tài khoản, đọc danh sách quyền được xin. Nếu không giải thích được vì sao đoạn mã cần một quyền nào đó, DỪNG và hỏi người có chuyên môn của phòng hoặc Sở, không bấm cho phép.</p></li>
+    <li><b>Đọc kết quả chạy</b><p>Mở cửa sổ nhật ký chạy sau mỗi lần bấm. Dòng cuối thường in liên kết tệp kết quả; bấm vào đó để mở tệp mới mà không phải đi tìm trong Drive.</p></li>
+  </ol>
+</section>
+<section class="band" id="quy-trinh">
+  <h2>4. Quy trình tới sản phẩm</h2>
+  <p>Đường đi dưới đây tạo ra bộ slide từ dàn ý đã duyệt, khớp với đoạn mã ở chặng 4 quy trình 4C.</p>
+  <ol class="steps">
+    <li><b>Lấy dàn ý đã qua người duyệt</b><p>Chuyển bản dàn ý đã sửa tay theo <a href="quy-trinh-4c.html#chang-3">chặng 3</a> sang dạng nội dung điền vào đối tượng dàn ý trong mã.<br><em>Được khi:</em> bản đó có chữ sửa của thầy cô.<br><em>Chưa được khi:</em> còn là văn xuôi AI xuất ra chưa soát.</p></li>
+    <li><b>Điền nội dung của mình vào mã</b><p>Thay tên bài, tên lớp và bốn hàng hoạt động; giữ đúng số dòng, số trường như khuôn mẫu.<br><em>Được khi:</em> mỗi hàng đủ các trường tên, phút, việc giáo viên, việc học sinh, sản phẩm, dấu hiệu kiểm tra.<br><em>Chưa được khi:</em> làm rơi mất dấu phẩy hay dấu ngoặc, cả khối mã báo lỗi.</p></li>
+    <li><b>Chạy trên tệp bản sao không dữ liệu thật</b><p>Bấm chạy hàm chính, cấp quyền nếu được hỏi.<br><em>Được khi:</em> nhật ký in ra liên kết tệp slide mới.<br><em>Chưa được khi:</em> chạy thẳng trên tệp tổ đang dùng chung.</p></li>
+    <li><b>Mở tệp slide ra đếm và đọc</b><p>Số trang phải bằng một trang đầu cộng một trang mỗi hoạt động; phần thân mỗi trang không quá ngắn hoặc tràn.<br><em>Được khi:</em> tổng phút in ở ghi chú trang đầu khớp phân phối chương trình của bài.<br><em>Chưa được khi:</em> một hàng hoạt động biến mất vì điền thiếu trường.</p></li>
+    <li><b>Lưu phiên bản mã có ngày</b><p>Trong trình soạn thảo, tìm mục lưu phiên bản có ghi chú và đặt tên kiểu <code>2026-12-01 ban dau</code>.<br><em>Được khi:</em> quay lại được bản chạy tốt trước đó bằng đúng tên phiên bản.<br><em>Chưa được khi:</em> sửa tiếp khi chưa lưu bản đang chạy được.</p></li>
+    <li><b>Chỉ đặt lịch chạy khi đã hiểu nó ghi đè cái gì</b><p>Theo nguyên tắc: đoạn mã chưa chạy tay thành công một lần nào thì đừng đặt lịch chạy tự động. Khi đặt lịch theo thời gian, trả lời được bằng một câu: mỗi lần chạy nó tạo gì, ghi vào đâu.<br><em>Được khi:</em> mã chỉ tạo tệp mới, mỗi lần chạy thêm một tệp riêng.<br><em>Chưa được khi:</em> lịch chạy ghi đè lên tệp có người đang soạn.</p></li>
+    <li><b>Chuyển kết quả về nhóm</b><p>Đưa tệp slide và tệp mã về thư mục nộp của tổ, đặt quyền xem cho tổ trưởng.<br><em>Được khi:</em> đồng nghiệp mở được mà không cần tài khoản của bạn.<br><em>Chưa được khi:</em> sản phẩm nằm riêng trong Drive cá nhân.</p></li>
+  </ol>
+</section>
+<section class="band" id="lenh">
+  <h2>5. Câu lệnh dùng với công cụ này</h2>
+  <p class="note-src"><a href="cau-lenh.html#kl-chung-2">Apps Script chuyển dàn ý đã duyệt thành Google Slides</a> · cùng khối mã ở chặng 4 quy trình 4C; chép nguyên khối rồi điền nội dung bài của bạn.</p>
+  <p class="note-src"><a href="cau-lenh.html#kl-cbql-2">Tiện ích Apps Script nhắc tiến độ</a> · câu lệnh mô tả để công cụ AI viết mã cho bảng theo dõi của tổ; đoạn mã nhận được vẫn phải chạy theo đúng trình tự an toàn ở trang này.</p>
+</section>
+<section class="band" id="kiem-chung">
+  <h2>6. Kiểm chứng trước khi dùng</h2>
+  <p>Người duyệt quyết, không phải đoạn mã. Trước khi coi kết quả chạy là sản phẩm, làm bốn việc sau.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Đối tượng kiểm tra</th><th>Cách kiểm tra</th><th>Mốc chấp nhận</th></tr></thead>
+    <tbody>
+      <tr><td>Danh sách quyền xin ở lần chạy đầu</td><td>Đối chiếu từng quyền với việc mã làm; hỏi người có chuyên môn của phòng hoặc Sở chỗ không giải thích được.</td><td>Chỉ bấm cho phép khi mọi quyền đều giải thích được bằng một câu.</td></tr>
+      <tr><td>Tệp kết quả của lần chạy đầu</td><td>Mở hết từng trang, đếm số trang, đọc ghi chú giảng viên.</td><td>Đủ trang, đủ nội dung, không hộp chữ rỗng hoặc tràn.</td></tr>
+      <tr><td>Ảnh hưởng lên tệp gốc</td><td>So tệp thật trước và sau khi chạy mã thử.</td><td>Tệp thật không bị sửa, bị xóa hay đổi quyền chia sẻ.</td></tr>
+      <tr><td>Lịch chạy tự động (nếu đã đặt)</td><td>Sau kỳ chạy đầu, mở nhật ký thực thi và đếm tệp sinh ra.</td><td>Không nhân bản trùng, không ghi đè bản đang dùng.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section class="band" id="loi">
+  <h2>7. Lỗi thường gặp</h2>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Hiện tượng</th><th>Nguyên nhân hay gặp</th><th>Xử lý ngay</th></tr></thead>
+    <tbody>
+      <tr><td>Trước đây chạy được, đổi mật khẩu tài khoản xong báo lỗi quyền</td><td>Quyền đã cấp cho đoạn mã bị thu hồi khi đổi mật khẩu.</td><td>Chạy lại, chờ tab xin quyền và cấp lại bằng đúng tài khoản; nếu vẫn lỗi thì thu hồi quyền cũ trong trang quản lý bảo mật của tài khoản rồi cấp lại.</td></tr>
+      <tr><td>Bấm chạy báo lỗi đỏ nhưng không chỉ dòng nào hỏng</td><td>Thông báo chung chung, chỗ hỏng nằm sâu.</td><td>Mở cửa sổ nhật ký chạy, đọc dòng cuối để biết tên hàm đang chạy thì chết; chép nguyên văn dòng đó hỏi báo cáo viên thay vì đoán.</td></tr>
+      <tr><td>Mã chép từ mạng về, đọc thấy hàm gửi dữ liệu ra một địa chỉ lạ</td><td>Đoạn mã có lệnh gọi ra bên ngoài trang Google.</td><td>Không bấm chạy. Dừng và hỏi người có chuyên môn của phòng hoặc Sở trước; mã chưa đọc hết thì chưa được chạy.</td></tr>
+      <tr><td>Trình soạn thảo báo lỗi cú pháp ngay khi dán mã vào</td><td>Chọn sai tài khoản nên thiếu quyền, hoặc tên biến tự thêm mang dấu tiếng Việt.</td><td>Kiểm tra email góc màn hình; đổi tên tự thêm sang không dấu, dán lại nguyên khối mã gốc.</td></tr>
+      <tr><td>Chạy xong nhưng không thấy tệp slide đâu</td><td>Tệp tạo ra nằm trong Drive của tài khoản vừa chạy, không phải thư mục môn.</td><td>Đọc liên kết ở dòng cuối nhật ký chạy mở trực tiếp; sau đó di chuyển tệp về thư mục nhóm.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section class="band" id="mat-mang">
+  <h2>8. Khi mất mạng hoặc mất quyền</h2>
+  <p>Trình soạn thảo và lệnh chạy đều cần mạng; phần việc thì không. Mất mạng giữa chừng thì quay sang làm tay theo đúng khuôn dàn ý, khi có mạng chạy lại nguyên khối mã đã lưu. Mất quyền thì không lấy tài khoản cá nhân để chở hộ dữ liệu của trường.</p>
+  <ul class="check">
+    <li>Giữ khối mã trong một tệp văn bản trên USB và trong Drive nộp, cập nhật mỗi lần đổi phiên bản.</li>
+    <li>Mất mạng: chép dàn ý đã duyệt vào tệp Slides của tổ theo tay, mỗi hoạt động một trang, vẫn đủ ghi chú.</li>
+    <li>Mất quyền chạy: ghi lại hiện tượng theo <a href="chuan-bi.html#su-co">mục xử lý sự cố</a>, nộp bản làm tay đúng hạn, nhập mã lại sau.</li>
+    <li>Không có tiện ích nhắc tiến độ: lọc bảng Sheets theo cột hạn, chép danh sách chậm vào thư nháp gửi tay.</li>
+  </ul>
+</section>
+<div class="pager">
+  <a href="huong-dan.html"><span>Cụm hướng dẫn</span><b>18 công cụ</b></a>
+  <a href="hd-canva.html" style="text-align:right"><span>Đọc tiếp</span><b>Canva</b></a>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p>Học liệu bồi dưỡng chuyên sâu AI, Hệ sinh thái Google và Năng lực số cho cán bộ quản lý, giáo viên THCS Nghệ An — đợt tháng 12/2026.</p></div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

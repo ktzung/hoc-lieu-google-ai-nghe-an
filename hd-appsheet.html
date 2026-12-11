@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AppSheet · Hướng dẫn từng bước · Học liệu Google &amp; AI Nghệ An 2026</title>
+<meta name="description" content="Biến bảng theo dõi tiến độ trong Google Sheets thành ứng dụng chạy trên điện thoại: màn hình xem, thêm, sửa, danh sách lọc theo tổ và phân quyền trước khi gửi cho đơn vị.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Hướng dẫn công cụ · <span class="pill">Bắt buộc</span></p>
+      <h2 class="page">AppSheet</h2>
+      <p class="lead">Dựng ứng dụng chạy trên điện thoại từ một bảng tính có sẵn: mỗi bản ghi là một dòng, không phải viết mã vẫn có màn hình xem, thêm, sửa và danh sách lọc theo điều kiện. Trong khoá, đây là đường đi của sản phẩm mini-app tiến độ mà cán bộ quản lý nộp tại lớp, và là cách giáo viên thu trạng thái nộp sản phẩm. Giới hạn lớn nhất: ứng dụng đọc và ghi thẳng vào bảng nguồn, nên người được mời cũng chạm được vào dữ liệu gốc.</p>
+    </div>
+    <div class="brand"><span class="mark">AP</span><div><strong style="font-size:14px">Học liệu Google &amp; AI</strong><p class="lead" style="font-size:13px;margin:0">Nghệ An · Đợt bồi dưỡng chuyên sâu</p></div></div>
+  </div>
+</header>
+<nav class="top"><div class="wrap"><ul>
+  <li><a href="index.html">Tổng quan</a></li>
+  <li><a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a></li>
+  <li><a href="quy-trinh-4c.html">Quy trình 4C</a></li>
+  <li><a href="cbql.html">Cán bộ quản lý</a></li>
+  <li><a href="ngu-van.html">Ngữ văn</a></li>
+  <li><a href="toan.html">Toán</a></li>
+  <li><a href="khtn.html">KHTN</a></li>
+  <li><a href="khxh.html">KHXH</a></li>
+  <li><a href="huong-dan.html">Hướng dẫn công cụ</a></li>
+  <li><a href="cau-lenh.html">Kho câu lệnh</a></li>
+  <li><a href="phieu-bai-tap.html">Phiếu bài tập</a></li>
+  <li><a href="rubrik.html">Rubrik</a></li>
+  <li><a href="can-cu.html">Căn cứ</a></li>
+</ul></div></nav>
+<main class="wrap">
+<ul class="toc">
+  <li><a href="#dung-gi">Dùng vào việc gì</a></li>
+  <li><a href="#dieu-kien">Điều kiện trước khi mở</a></li>
+  <li><a href="#bat-dau">Mở ở đâu, bật gì</a></li>
+  <li><a href="#quy-trinh">Quy trình tới sản phẩm</a></li>
+  <li><a href="#lenh">Câu lệnh dùng với công cụ này</a></li>
+  <li><a href="#kiem-chung">Kiểm chứng trước khi dùng</a></li>
+  <li><a href="#loi">Lỗi thường gặp</a></li>
+  <li><a href="#mat-mang">Khi mất mạng hoặc mất quyền</a></li>
+</ul>
+
+<section class="band" id="dung-gi">
+  <h2>1. Dùng vào việc gì</h2>
+  <p>Hiệu trưởng và tổ trưởng biến bảng theo dõi tiến độ thành tiện ích để tổ viên tự cập nhật trạng thái từ điện thoại — đó là sản phẩm B ở <a href="cbql.html#nhom-b">nhóm b trang Cán bộ quản lý</a>. Giáo viên dùng cách tương tự để thu trạng thái nộp sản phẩm của các nhóm trong lớp tập huấn, đối chiếu với bảng nộp của <a href="toan.html">khối Toán</a>. Công cụ không dùng để ra đề hay chấm đề (việc của Forms), không phải nơi lưu trữ (bảng Sheets mới là nơi chứa dữ liệu), không phải trang web cho phụ huynh, và không phải chỗ chứa thông tin cá nhân học sinh.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Việc trong khoá</th><th>Kết quả lấy được</th><th>Đi tới đâu</th></tr></thead>
+    <tbody>
+      <tr><td>Tổ viên cập nhật tiến độ từ điện thoại</td><td>Màn hình thêm và sửa trên mỗi dòng của bảng</td><td>Sản phẩm B của nhóm cán bộ quản lý</td></tr>
+      <tr><td>Xem việc sắp tới hạn của từng tổ</td><td>Danh sách lọc theo tổ và theo cột hạn</td><td>Bản trình bày tại họp hội đồng</td></tr>
+      <tr><td>Thu trạng thái nộp sản phẩm của các nhóm</td><td>Biểu mẫu nhập mang mã nhóm, mã việc</td><td>Bảng đối chiếu nộp của lớp tập huấn</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="band" id="dieu-kien">
+  <h2>2. Điều kiện trước khi mở</h2>
+  <ul class="check">
+    <li>Bảng nguồn chốt trước: dòng một là tiêu đề cột, một dòng là một công việc, không ô gộp, không một cột chứa hai nghĩa.</li>
+    <li>Có cột định danh riêng cho từng dòng, ví dụ <code>MaCV</code> kiểu TD-014: không trùng, không để trống. Đây là điều kiện bắt buộc, ứng dụng lấy cột đó làm khóa bản ghi.</li>
+    <li>Cột ngày giao và hạn phải để đúng kiểu ngày trong Sheets; cột trạng thái và cột tổ dùng danh sách giá trị cố định.</li>
+    <li>Đã bỏ thông tin cá nhân học sinh: họ tên, ngày sinh, số điện thoại, email, mã định danh; thay bằng mã tự đặt như <code>HS01</code>, <code>TO03</code>.</li>
+    <li>Tài khoản Google của đơn vị được phép dùng công cụ. Khả năng mở và tạo ứng dụng phụ thuộc từng tài khoản, mỗi người tự thử một lần trước buổi học; chưa mở được thì hỏi bộ phận công nghệ của trường hoặc làm theo cặp.</li>
+  </ul>
+  <div class="callout warn"><strong>Nói thẳng ba rủi ro trước khi làm</strong><p>Ứng dụng chỉ là lớp vỏ đọc và ghi đúng vào bảng nguồn: người được mời vào ứng dụng có thể sửa dữ liệu gốc, nên phải kiểm tra phân quyền từng nhóm trước khi gửi cho tổ. Toàn bộ dữ liệu nằm trên không gian lưu trữ của đơn vị, việc lưu trữ và xoá theo quy định của trường. Sửa ẩu trên ứng dụng là sửa trên bảng thật.</p></div>
+</section>
+
+<section class="band" id="bat-dau">
+  <h2>3. Mở ở đâu, bật gì</h2>
+  <ol class="steps">
+    <li><b>Mở bảng nguồn</b><p>Làm xong bảng theo dõi trên Google Sheets (sheets.google.com) trước. Ứng dụng không thay việc soạn bảng; nó chỉ dựng màn hình trên bảng đã có.</p></li>
+    <li><b>Vào công cụ</b><p>Mở (appsheet.com) bằng trình duyệt đã đăng nhập đúng tài khoản sở hữu bảng; cũng có thể tìm mục có chữ AppSheet trong trình đơn tiện ích mở rộng của Sheets.</p></li>
+    <li><b>Chọn bảng làm nguồn</b><p>Chỉ định tệp và tên trang tính cần dựng ứng dụng. Dấu hiệu đã sẵn sàng: danh sách dòng và tên cột hiện ra khớp bảng.</p></li>
+    <li><b>Khóa cột định danh</b><p>Chỉ định cột mã làm khóa bản ghi; chấp nhận hay từ chối từng cột mà công cụ đề xuất kiểu dữ liệu, không bấm xuôi theo mặc định.</p></li>
+    <li><b>Giữ ba màn hình đầu tiên</b><p>Danh sách, thêm mới, chi tiết. Tỉa bớt mọi màn hình và biểu đồ chưa dùng tới; thêm sau khi ba màn hình chạy đúng.</p></li>
+    <li><b>Kiểm tra quyền trên tài khoản của mình</b><p>Tính năng nào hiện, tính năng nào bị giới hạn thì xem ngay trên màn hình tài khoản đơn vị; không đăng ký gói trả phí khi chưa được trường phê duyệt.</p></li>
+  </ol>
+</section>
+
+<section class="band" id="quy-trinh">
+  <h2>4. Quy trình tới sản phẩm</h2>
+  <ol class="steps">
+    <li><b>Rút gọn bảng tới một dòng một việc</b><p>Cột dùng được cho buổi học: MaCV, To, TenCongViec, NgayGiao, Han, TrangThai, MinhChung; khoảng 30 đến 40 dòng.<br><em>Được khi:</em> mỗi cột mang một kiểu dữ liệu.<br><em>Chưa được khi:</em> cột việc ghi kèm cả tên người làm.</p></li>
+    <li><b>Nối ứng dụng vào đúng trang tính đó</b><p>Chọn bảng, không để công cụ tạo thêm bảng dữ liệu mới song song.<br><em>Được khi:</em> số bản ghi trên ứng dụng khớp số dòng của bảng.<br><em>Chưa được khi:</em> công cụ tự đổi tiêu đề cột hoặc thêm cột mà chưa chấp nhận.</p></li>
+    <li><b>Đặt danh sách lọc theo tổ và hạn</b><p>Bộ lọc chỉ hiện bản ghi của tổ người dùng, sắp theo cột hạn tăng dần.<br><em>Được khi:</em> xem trên điện thoại ra đúng việc của tổ mình.<br><em>Chưa được khi:</em> điều kiện lọc chỉ hẹn người dùng tự nhớ lọc bằng tay.</p></li>
+    <li><b>Phân quyền từng nhóm người trước khi gửi</b><p>Ai được thêm mới, ai chỉ được đổi trạng thái, ai chỉ xem. Gửi theo email tổ chức của từng người.<br><em>Được khi:</em> mở bằng tài khoản khác thấy tổ khác ẩn đi hoặc không sửa được.<br><em>Chưa được khi:</em> dùng liên kết cho bất kỳ ai có link quyền sửa.</p></li>
+    <li><b>Chạy thử một ngày trên bản sao</b><p>Nhân đôi trang tính rồi nối ứng dụng vào bản sao, cho hai đến ba tổ viên nhập thật.<br><em>Được khi:</em> hết một ngày mà dữ liệu gốc không bị xoá hay sửa ngoài ý.<br><em>Chưa được khi:</em> gửi ngay ứng dụng đang nối vào bảng chính thức.</p></li>
+    <li><b>Lưu bản sao bảng nguồn trước khi mở rộng</b><p>Tải một bản bảng về, ghi ngày và tên người lưu vào thư mục nộp.<br><em>Được khi:</em> có bản để khôi phục nếu ứng dụng ghi đè.<br><em>Chưa được khi:</em> chỉ có một bảng nguồn duy nhất đang sống.</p></li>
+    <li><b>Thống nhất nhịp cập nhật rồi mới gửi cho tổ</b><p>Giờ cập nhật, nghĩa từng trạng thái, ai nhắc tổ chậm hạn.<br><em>Được khi:</em> mỗi trạng thái có một nghĩa ghi rõ trong bảng.<br><em>Chưa được khi:</em> trạng thái gõ tự do kiểu đang làm dở.</p></li>
+  </ol>
+</section>
+<section class="band" id="lenh">
+  <h2>5. Câu lệnh dùng với công cụ này</h2>
+  <p class="note-src"><a href="cau-lenh.html#kl-cbql-2">Tiện ích Apps Script nhắc tiến độ</a> — cùng bài toán với bảng nguồn ở trên: tiện ích quét hạn và soạn thư nhắc, ứng dụng này lo màn hình cập nhật trên điện thoại. Chọn một đường làm tới sản phẩm, đừng dựng cả hai cùng lúc.</p>
+  <p class="note-src"><a href="cau-lenh.html#kl-toan-2">Nhập đề vào Google Forms tự chấm</a> — khi muốn xem trạng thái nộp bài của học viên trên điện thoại: làm theo câu lệnh đó để dữ liệu Forms đổ về bảng tính trước, rồi nối bảng đó làm nguồn như quy trình mục 4.</p>
+</section>
+<section class="band" id="kiem-chung">
+  <h2>6. Kiểm chứng trước khi dùng</h2>
+  <p>Người duyệt quyết là tổ trưởng hoặc hiệu trưởng, không phải màn hình ứng dụng. Từng mục dưới đây làm thủ công được trong vài phút.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Đối tượng kiểm tra</th><th>Cách kiểm tra</th><th>Mốc chấp nhận</th></tr></thead>
+    <tbody>
+      <tr><td>Quyền sửa dữ liệu gốc</td><td>Mở bằng tài khoản người khác, thử sửa bản ghi ngoài tổ mình</td><td>Bản ghi ngoài tổ không hiện ra, hoặc chỉ đọc</td></tr>
+      <tr><td>Cột định danh</td><td>Dùng bộ lọc tìm hai dòng cùng giá trị mã</td><td>Không có mã trùng, không có mã trống</td></tr>
+      <tr><td>Cột ngày</td><td>Đối chiếu danh sách sắp tới hạn của ứng dụng với đếm tay</td><td>Hai danh sách khớp; lệch thì sửa kiểu dữ liệu ngay trong Sheets</td></tr>
+      <tr><td>Dòng mới tạo</td><td>Thêm một bản ghi trên điện thoại, mở bảng nguồn</td><td>Bảng có đúng một dòng mới, mã khớp nội dung nhập</td></tr>
+      <tr><td>Quyết định đưa vào báo cáo</td><td>Tổ trưởng rà danh sách người được mời và xem lại toàn bộ kết quả kiểm tra trên</td><td>Còn một mục chưa đạt thì chưa lấy số từ ứng dụng vào báo cáo kỳ</td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section class="band" id="loi">
+  <h2>7. Lỗi thường gặp</h2>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Hiện tượng</th><th>Nguyên nhân hay gặp</th><th>Xử lý</th></tr></thead>
+    <tbody>
+      <tr><td>Vào được nhưng không tạo nổi ứng dụng</td><td>Khả năng mở công cụ phụ thuộc tài khoản của đơn vị</td><td>Thử tài khoản khác để tách lỗi cá nhân hay lỗi đơn vị; không được thì quay về phương án bảng tính và Apps Script, báo Ban Tổ chức</td></tr>
+      <tr><td>Ứng dụng tự thêm hoặc đổi tên cột</td><td>Chấp nhận xuôi các đề xuất khi nối bảng</td><td>Hoàn tác trong lịch sử phiên bản của Sheets rồi nối lại, kiểm từng cột</td></tr>
+      <tr><td>Một công việc thành hai bản ghi</td><td>Cột khóa trùng hoặc để công cụ tự sinh khóa</td><td>Sửa khóa trong bảng nguồn cho tới khi mỗi việc có một mã duy nhất</td></tr>
+      <tr><td>Bộ lọc trạng thái thiếu dòng, hoặc lọc theo hạn ra kết quả vô nghĩa</td><td>Trạng thái gõ tự do, cột ngày nhập dạng chữ</td><td>Đặt danh sách giá trị cố định và đổi lại kiểu dữ liệu ngày ngay trong Sheets, không chữa trên ứng dụng</td></tr>
+      <tr><td>Điện thoại hiển thị dữ liệu cũ</td><td>Máy chưa đồng bộ vì mất mạng, hoặc đăng nhập tài khoản khác tài khoản được mời</td><td>Bấm cập nhật khi có mạng; kiểm tra email đang dùng trên điện thoại</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="band" id="mat-mang">
+  <h2>8. Khi mất mạng hoặc mất quyền</h2>
+  <p>Mất mạng thì ứng dụng không đọc được dữ liệu mới và không ghi ngược về bảng được; bản hiển thị sẵn trên máy chưa chắc còn đúng. Phương án của cả khoá là phiếu giấy rồi nhập lại: người cập nhật ghi vào phiếu in sẵn đúng tên cột, người giữ bảng nhập một lượt khi có mạng. Phần thiết kế bảng, nghĩa trạng thái và phân quyền vẫn làm được offline trên giấy.</p>
+  <ul class="check">
+    <li>In sẵn phiếu giấy có các cột trùng tên cột bảng nguồn khi bước vào buổi học.</li>
+    <li>Bật chế độ ngoại tuyến của Sheets trên máy tính từ trước; xuất và lưu một bản sao bảng nguồn trong USB.</li>
+    <li>Mất quyền truy cập tài khoản: dữ liệu vẫn nằm ở bản sao trên máy, làm lại lớp vỏ ứng dụng sau.</li>
+    <li>Thiếu tài khoản hoặc bị giới hạn quyền: làm theo cặp, một người thao tác, một người đối chiếu phiếu.</li>
+  </ul>
+</section>
+
+<div class="pager">
+  <a href="huong-dan.html"><span>Cụm hướng dẫn</span><b>18 công cụ</b></a>
+  <a href="hd-forms.html" style="text-align:right"><span>Đọc tiếp</span><b>Forms</b></a>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p>Học liệu bồi dưỡng chuyên sâu AI, Hệ sinh thái Google và Năng lực số cho cán bộ quản lý, giáo viên THCS Nghệ An — đợt tháng 12/2026.</p></div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude · Hướng dẫn từng bước · Học liệu Google &amp; AI Nghệ An 2026</title>
+<meta name="description" content="Hướng dẫn thao tác Claude cho tổ trưởng chuyên môn và giáo viên KHXH: tách yêu cầu từ văn bản dài, rà soát tính nhất quán của phương án trả lời tình huống pháp luật, soạn phương án nhiều tình huống để tổ duyệt.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Hướng dẫn công cụ · <span class="pill grey">Bổ trợ</span></p>
+      <h2 class="page">Claude</h2>
+      <p class="lead">Claude thuộc nhóm công cụ ngoài hệ sinh thái Google mà Thông báo của Sở cho phép dùng kèm, không bắt buộc; mọi việc trong khoá đều có cách làm tương đương với công cụ Google. Ba việc dùng trong khoá: xử lý văn bản dài để tách yêu cầu và lập danh sách việc, rà soát tính nhất quán của một phương án trả lời tình huống pháp luật, soạn phương án trả lời nhiều tình huống để tổ trưởng duyệt. Giới hạn lớn nhất: văn bản càng dài càng dễ sót chi tiết ở cuối, nên mọi trích dẫn phải đối chiếu lại bản gốc.</p>
+    </div>
+    <div class="brand"><span class="mark">CL</span><div><strong style="font-size:14px">Học liệu Google &amp; AI</strong><p class="lead" style="font-size:13px;margin:0">Nghệ An · Đợt bồi dưỡng chuyên sâu</p></div></div>
+  </div>
+</header>
+<nav class="top"><div class="wrap"><ul>
+  <li><a href="index.html">Tổng quan</a></li>
+  <li><a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a></li>
+  <li><a href="quy-trinh-4c.html">Quy trình 4C</a></li>
+  <li><a href="cbql.html">Cán bộ quản lý</a></li>
+  <li><a href="ngu-van.html">Ngữ văn</a></li>
+  <li><a href="toan.html">Toán</a></li>
+  <li><a href="khtn.html">KHTN</a></li>
+  <li><a href="khxh.html">KHXH</a></li>
+  <li><a href="huong-dan.html">Hướng dẫn công cụ</a></li>
+  <li><a href="cau-lenh.html">Kho câu lệnh</a></li>
+  <li><a href="phieu-bai-tap.html">Phiếu bài tập</a></li>
+  <li><a href="rubrik.html">Rubrik</a></li>
+  <li><a href="can-cu.html">Căn cứ</a></li>
+</ul></div></nav>
+<main class="wrap">
+<ul class="toc">
+  <li><a href="#dung-gi">Dùng vào việc gì</a></li>
+  <li><a href="#dieu-kien">Điều kiện trước khi mở</a></li>
+  <li><a href="#bat-dau">Mở ở đâu, bật gì</a></li>
+  <li><a href="#quy-trinh">Quy trình tới sản phẩm</a></li>
+  <li><a href="#lenh">Câu lệnh dùng với công cụ này</a></li>
+  <li><a href="#kiem-chung">Kiểm chứng trước khi dùng</a></li>
+  <li><a href="#loi">Lỗi thường gặp</a></li>
+  <li><a href="#mat-mang">Khi mất mạng hoặc mất quyền</a></li>
+</ul>
+<section class="band" id="dung-gi">
+  <h2>1. Dùng vào việc gì</h2>
+  <p>Nguyên tắc định hướng cho cả hai công cụ ngoài Google: khi việc liên quan tới dữ liệu của trường thì ưu tiên công cụ nằm trong không gian quản lý của đơn vị; chỉ dùng công cụ ngoài cho phần không chứa dữ liệu cá nhân, ví dụ phản biện một bản nháp đã ẩn danh, sinh mã, hoặc phân tích một bảng số liệu đã bỏ hết tên. Trong khoá, Claude mạnh ở phần văn bản dài và đảm nhiệm đúng ba việc sau.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Việc trong khoá</th><th>Thao tác chính</th><th>Phục vụ sản phẩm nộp</th></tr></thead>
+    <tbody>
+      <tr><td>Tách yêu cầu từ văn bản dài</td><td>Dán báo cáo hoặc bộ quy chế đã ẩn danh, xin danh sách việc kèm người làm và mốc thời gian của từng việc, mỗi việc ghi rõ vị trí trong văn bản.</td><td>Danh mục việc dẫn vào khung kế hoạch năm học ở <a href="cbql.html">Cán bộ quản lý</a>.</td></tr>
+      <tr><td>Rà tính nhất quán của phương án trả lời tình huống pháp luật</td><td>Dán tình huống, bản nháp trả lời và tệp căn cứ kèm theo; hỏi chỗ nào bản nháp trích điều khoản không có trong tệp, chỗ nào mâu thuẫn giữa các đoạn.</td><td>Bản phương án đã rà soát của tổ <a href="khxh.html">KHXH</a>, phần Giáo dục kinh tế và pháp luật.</td></tr>
+      <tr><td>Soạn phương án trả lời nhiều tình huống</td><td>Yêu cầu mỗi tình huống một phương án tách rời, có mục riêng ghi những điểm chưa tìm thấy căn cứ để tổ trưởng quyết.</td><td>Bộ phương án nộp kèm bài giảng ở <a href="khxh.html">KHXH</a>, qua tay tổ trưởng duyệt.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout warn"><strong>Claude không dùng để làm gì</strong><p>Không nạp danh sách, ảnh, điểm, bài làm có tên học sinh. Không để máy tự đặt tên văn bản và số điều: chỉ trích những gì có trong tệp dán vào. Văn bản do AI soạn chỉ là bản nháp, người ký chịu trách nhiệm; kết quả không phải là tư vấn pháp lí cho học sinh hay cha mẹ học sinh.</p></div>
+</section>
+<section class="band" id="dieu-kien">
+  <h2>2. Điều kiện trước khi mở</h2>
+  <ul class="check">
+    <li>Không bắt buộc có tài khoản này để hoàn thành khoá; thử trên tài khoản của chính mình trước, đừng suy ra từ màn hình đồng nghiệp, vì tính năng và giao diện khác nhau theo tài khoản.</li>
+    <li>Đọc điều khoản quyền riêng tư của nền tảng bằng tài khoản định dùng; nếu có tùy chọn cho phép dùng nội dung nạp vào để cải thiện sản phẩm mà đang bật thì tắt trước khi nạp bất kỳ tài liệu nào.</li>
+    <li>Được phép nạp: báo cáo, quy chế, tình huống pháp luật, phiếu học tập đã ẩn danh; đoạn văn tự soạn.</li>
+    <li>Không nạp: danh sách học sinh, ảnh, bảng điểm, bài làm có tên học sinh, đơn thư, văn bản mật của trường.</li>
+    <li>Làm sạch trước khi dán với văn bản dài: xóa trang bìa ghi tên trường và người ký, bỏ header và footer từng trang, đổi tên ở ô người thực hiện thành mã như <code>TO03</code>, dò lại lần cuối bằng cách tìm họ và tên đệm.</li>
+    <li>Trang này không nêu giá gói hay hạn mức cụ thể; những thông tin đó thay đổi, hãy tự kiểm tra ngay trên tài khoản mình khi cần.</li>
+    <li>Mở sẵn một tệp văn bản để ghi hồ sơ giải trình: câu lệnh đã dùng và bản xuất cuối cùng, theo <a href="chuan-bi.html#antoan">quy tắc an toàn dữ liệu</a>.</li>
+  </ul>
+</section>
+<section class="band" id="bat-dau">
+  <h2>3. Mở ở đâu, bật gì</h2>
+  <ol class="steps">
+    <li><b>Mở trang bằng tài khoản đã chọn</b><p>Gõ địa chỉ (claude.ai) vào trình duyệt Chrome hoặc Edge đã cập nhật, đăng nhập bằng tài khoản tự đăng ký; chưa dùng email trường cho công cụ ngoài nếu nhà trường chưa cho phép.</p></li>
+    <li><b>Đọc điều khoản, tắt tùy chọn dùng nội dung để cải thiện sản phẩm</b><p>Tìm mục có chữ liên quan tới quyền riêng tư hoặc dữ liệu trong bảng chọn tài khoản; thấy tùy chọn cho phép dùng nội dung nạp vào đang bật thì tắt đi. Tên mục đổi theo phiên bản nên tìm theo chữ, đừng tìm theo vị trí.</p></li>
+    <li><b>Thử một lượt với văn bản dài</b><p>Dán một báo cáo đã ẩn danh vài trang, yêu cầu lập danh sách việc kèm vị trí mỗi yêu cầu trong văn bản. Kiểm tra ngay: bản trả lời có nhắc được yêu cầu nằm ở trang cuối không.</p></li>
+    <li><b>Tập lối xuất gọn</b><p>Yêu cầu đặt kết quả cuối cùng trong khung sao chép riêng để phân biệt với phần giải thích; tập thói quen bấm khung đó rồi dán thẳng sang tệp của trường, không chép lẫn phần dàn ý.</p></li>
+    <li><b>Tạo tệp ghi hồ sơ giải trình</b><p>Một tệp Google Docs tên kiểu <code>Claude-hoso-ten-ngay</code>: ghi nguyên văn từng câu lệnh đã gửi và dán bản sao kết quả cuối sau mỗi lượt.</p></li>
+  </ol>
+</section>
+<section class="band" id="quy-trinh">
+  <h2>4. Quy trình tới sản phẩm</h2>
+  <p>Đường đi dưới đây tạo ra bộ phương án trả lời tình huống pháp luật đã được tổ trưởng duyệt, tức phần nộp của tổ <a href="khxh.html">KHXH</a>. Làm liền mạch khoảng 30 phút cho ba tình huống.</p>
+  <ol class="steps">
+    <li><b>Dán tình huống kèm tệp căn cứ đã ẩn danh</b><p>Nêu rõ phần nào là tình huống, phần nào là văn bản căn cứ trích nguyên văn.<br><em>Được khi:</em> căn cứ dán nguyên văn, có số điều nhìn thấy được.<br><em>Chưa được khi:</em> chỉ kể tên văn bản mà không dán nội dung.</p></li>
+    <li><b>Ép ràng buộc trích dẫn</b><p>Yêu cầu chỉ trích đúng tên văn bản và số điều có trong phần căn cứ đã dán; thiếu căn cứ thì ghi rõ chưa tìm thấy, để trống cho người quyết; cấm suy đoán.<br><em>Được khi:</em> câu lệnh có cả lệnh cấm và chỗ trống bắt buộc.<br><em>Chưa được khi:</em> để máy tự "bổ sung cho đầy đủ".</p></li>
+    <li><b>Soạn từng tình huống, một lượt mỗi tình huống</b><p>Mỗi lượt một tình huống riêng, mở đầu ghi mã tình huống và ngày để khỏi lẫn.<br><em>Được khi:</em> phương án nào đứng riêng phương án đó.<br><em>Chưa được khi:</em> nhét ba tình huống vào một lượt rồi xin bản gộp.</p></li>
+    <li><b>Nhận kết quả qua khung sao chép</b><p>Yêu cầu trả về bản soạn thảo trong khung sao chép riêng, dàn ý và ghi chú để ngoài khung; chép đúng phần trong khung sang tệp của trường.<br><em>Được khi:</em> bản chép sang không lẫn dòng trao đổi.<br><em>Chưa được khi:</em> quét cả màn hình dán vào.</p></li>
+    <li><b>Đối chiếu từng điều khoản với bản gốc</b><p>Mở tệp căn cứ gốc, dò lại từng số điều được trích; điều không thấy trong gốc thì cắt.<br><em>Được khi:</em> mọi trích dẫn truy về đúng dòng trong tệp gốc.<br><em>Chưa được khi:</em> tin vì số điều trông hợp lệ.</p></li>
+    <li><b>Soát mạch việc còn sót ở cuối văn bản</b><p>Gửi lượt riêng cho phần cuối: liệt kê yêu cầu nằm ở một phần ba cuối văn bản và đối chiếu với danh sách ban đầu.<br><em>Được khi:</em> hai danh sách khớp nhau.<br><em>Chưa được khi:</em> coi bản tóm tắt một lượt là đủ.</p></li>
+    <li><b>Trình tổ trưởng duyệt và chốt hồ sơ</b><p>Tổ trưởng đọc toàn văn, sửa, ký tên vào bản duyệt; lưu lại câu lệnh đã dùng và bản xuất cuối cùng làm hồ sơ giải trình.</p></li>
+  </ol>
+</section>
+<section class="band" id="lenh">
+  <h2>5. Câu lệnh dùng với công cụ này</h2>
+  <p>Bản câu lệnh chỉ nằm ở kho để một nguồn duy nhất. Mở liên kết, bấm Sao chép trên trang đó rồi dán vào ô hỏi, điền các ô vuông bằng dữ liệu của tổ mình.</p>
+  <p class="note-src"><a href="cau-lenh.html#kl-khxh-3">Phiếu học tập và tình huống pháp luật</a> · dùng làm khung đầu vào cho các bước 1 đến 3 của quy trình trên.</p>
+  <p class="note-src"><a href="cau-lenh.html#kl-cbql-1">Khung kế hoạch năm học, báo cáo sơ kết</a> · dùng khi danh sách việc tách được từ văn bản dài cần đưa vào thành khung kế hoạch.</p>
+</section>
+<section class="band" id="kiem-chung">
+  <h2>6. Kiểm chứng trước khi dùng</h2>
+  <p>Người duyệt quyết, công cụ không quyết; không ai ký khi chưa đối chiếu bản gốc. Làm các việc sau trước khi đưa kết quả vào hồ sơ.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Đối tượng kiểm tra</th><th>Cách kiểm tra</th><th>Mốc chấp nhận</th></tr></thead>
+    <tbody>
+      <tr><td>Tên văn bản và số điều được trích</td><td>Mở tệp căn cứ gốc, dò từng trích dẫn tới đúng dòng có chữ.</td><td>Không còn trích dẫn nào ngoài tệp gốc; chỗ thiếu căn cứ đã để trống.</td></tr>
+      <tr><td>Các mốc thời gian trong bản rút gọn</td><td>Lập danh sách mốc thời gian của bản gốc, đối chiếu từng mốc.</td><td>Mọi mốc giữ nguyên, không có mốc suy đoán.</td></tr>
+      <tr><td>Yêu cầu ở cuối văn bản</td><td>Cuộn tới phần cuối tệp gốc, đếm yêu cầu; so với danh sách máy trả.</td><td>Danh sách đủ cả phần cuối, mỗi việc ghi đúng vị trí.</td></tr>
+      <tr><td>Thông tin cá nhân còn sót</td><td>Tìm thủ công họ tên, ngày sinh, đơn vị gắn tên người trong bản chép ra.</td><td>Chỉ còn mã ẩn danh.</td></tr>
+      <tr><td>Văn bản sẽ trình ký</td><td>Tổ trưởng đọc toàn văn, sửa thể thức, ghi ngày duyệt.</td><td>Người ký xác nhận đã đọc hết và chịu trách nhiệm.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section class="band" id="loi">
+  <h2>7. Lỗi thường gặp</h2>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Hiện tượng</th><th>Nguyên nhân hay gặp</th><th>Xử lý</th></tr></thead>
+    <tbody>
+      <tr><td>Bỏ sót yêu cầu nằm ở cuối văn bản</td><td>Bản tóm tắt ưu ái phần đầu; một lượt hỏi ăn toàn bộ văn bản.</td><td>Gửi lượt riêng quét một phần ba cuối, đối chiếu hai danh sách trước khi dùng.</td></tr>
+      <tr><td>Diễn đạt chắc chắn dù thiếu căn cứ</td><td>Câu lệnh thiếu ràng buộc chỉ dùng dữ liệu dán vào.</td><td>Thêm lệnh cấm suy đoán tên văn bản và số điều, bắt để trống mục chưa có căn cứ.</td></tr>
+      <tr><td>Tóm tắt làm mất các mốc thời gian</td><td>Máy viết lại văn phong, gộp các mốc thành "trong giai đoạn".</td><td>Yêu cầu giữ danh sách mốc thời gian nguyên văn ở cuối bản trả lời, đối chiếu với bản gốc.</td></tr>
+      <tr><td>Kết quả lẫn với lời dẫn, khó chép ra</td><td>Không yêu cầu tách khung kết quả.</td><td>Luôn xin bản soạn thảo trong khung sao chép riêng, chép đúng phần trong khung sang tệp của trường.</td></tr>
+      <tr><td>Trộn lẫn hai bản thảo của cùng một văn bản</td><td>Nhiều tệp trong một cuộc trò chuyện.</td><td>Mỗi văn bản một cuộc trò chuyện riêng, mở đầu câu lệnh ghi mã văn bản và ngày.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section class="band" id="mat-mang">
+  <h2>8. Khi mất mạng hoặc mất quyền</h2>
+  <p>Không có Claude thì khoá vẫn chạy đủ: cả ba việc đều có cách làm với công cụ Google trong không gian quản lý của đơn vị, chỉ thêm vài thao tác. Việc bóc văn bản dài đặc biệt nên xuất sớm, vì mất phiên là mất bản chưa xuất.</p>
+  <ul class="check">
+    <li>Danh sách việc và phương án tình huống đang làm dở: chép tiếp tay trên giấy theo mẫu ở <a href="phieu-bai-tap.html">phiếu bài tập</a>, nhập lại sau.</li>
+    <li>Câu lệnh đã dùng nằm trong tệp hồ sơ giải trình; có mạng thì dán lại nguyên văn, kết quả không phụ thuộc cuộc trò chuyện cũ.</li>
+    <li>Phần rà soát tính nhất quán do đồng nghiệp chéo tay theo bảng kiểm ở <a href="rubrik.html">rubrik</a>, tổ trưởng ký duyệt vẫn là bước bắt buộc.</li>
+    <li>Đọc Kho câu lệnh offline: mở <a href="cau-lenh.txt">bản văn kho câu lệnh</a> trên USB theo <a href="chuan-bi.html#su-co">hướng xử lý sự cố</a>.</li>
+  </ul>
+</section>
+<div class="pager">
+  <a href="huong-dan.html"><span>Cụm hướng dẫn</span><b>18 công cụ</b></a>
+  <a href="cau-lenh.html" style="text-align:right"><span>Tiếp theo</span><b>Kho câu lệnh</b></a>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p>Học liệu bồi dưỡng chuyên sâu AI, Hệ sinh thái Google và Năng lực số cho cán bộ quản lý, giáo viên THCS Nghệ An — đợt tháng 12/2026.</p></div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

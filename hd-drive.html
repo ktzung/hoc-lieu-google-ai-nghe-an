@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google Drive · Hướng dẫn từng bước · Học liệu Google &amp; AI Nghệ An 2026</title>
+<meta name="description" content="Hướng dẫn thao tác Google Drive: dựng cấu trúc thư mục theo khối, môn, đợt; quy tắc đặt tên; ba mức quyền và mức giới hạn; chia sẻ liên kết an toàn; giữ bản gốc đã duyệt để đối chiếu.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Hướng dẫn công cụ · <span class="pill">Bắt buộc</span></p>
+      <h2 class="page">Google Drive</h2>
+      <p class="lead">Drive là kho nguồn của cả khoá và là điều kiện tiên quyết: tài liệu phải nằm trong Drive thì các công cụ đọc nguồn như NotebookLM và tiện ích tự động mới chạy được, như <a href="chuan-bi.html">trang Chuẩn bị</a> đã nêu. Rủi ro lớn nhất: một liên kết chia sẻ sai phạm vi có thể đưa toàn bộ hồ sơ ra ngoài đơn vị.</p>
+    </div>
+    <div class="brand"><span class="mark">DR</span><div><strong style="font-size:14px">Học liệu Google &amp; AI</strong><p class="lead" style="font-size:13px;margin:0">Nghệ An · Đợt bồi dưỡng chuyên sâu</p></div></div>
+  </div>
+</header>
+<nav class="top"><div class="wrap"><ul>
+  <li><a href="index.html">Tổng quan</a></li>
+  <li><a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a></li>
+  <li><a href="quy-trinh-4c.html">Quy trình 4C</a></li>
+  <li><a href="cbql.html">Cán bộ quản lý</a></li>
+  <li><a href="ngu-van.html">Ngữ văn</a></li>
+  <li><a href="toan.html">Toán</a></li>
+  <li><a href="khtn.html">KHTN</a></li>
+  <li><a href="khxh.html">KHXH</a></li>
+  <li><a href="huong-dan.html">Hướng dẫn công cụ</a></li>
+  <li><a href="cau-lenh.html">Kho câu lệnh</a></li>
+  <li><a href="phieu-bai-tap.html">Phiếu bài tập</a></li>
+  <li><a href="rubrik.html">Rubrik</a></li>
+  <li><a href="can-cu.html">Căn cứ</a></li>
+</ul></div></nav>
+<main class="wrap">
+<ul class="toc">
+  <li><a href="#dung-gi">Dùng vào việc gì</a></li>
+  <li><a href="#dieu-kien">Điều kiện trước khi mở</a></li>
+  <li><a href="#bat-dau">Mở ở đâu, bật gì</a></li>
+  <li><a href="#quy-trinh">Quy trình tới sản phẩm</a></li>
+  <li><a href="#lenh">Câu lệnh dùng với công cụ này</a></li>
+  <li><a href="#kiem-chung">Kiểm chứng trước khi dùng</a></li>
+  <li><a href="#loi">Lỗi thường gặp</a></li>
+  <li><a href="#mat-mang">Khi mất mạng hoặc mất quyền</a></li>
+</ul>
+
+<section class="band" id="dung-gi">
+  <h2>1. Dùng vào việc gì</h2>
+  <p>Trong khoá này Drive nhận ba việc: chứa toàn bộ tệp nguồn để công cụ khác đọc được, phân quyền trước khi chia sẻ, và giữ bản đã duyệt để đối chiếu. Nó phục vụ sản phẩm nộp của mọi nhóm, từ bộ ngữ liệu của <a href="khtn.html">KHTN</a> và <a href="khxh.html">KHXH</a> đến hồ sơ <a href="cbql.html">Cán bộ quản lý</a>. Drive <strong>không</strong> phải chỗ soạn thảo và không làm cho nội dung đúng hơn; việc quyết định ý tưởng vẫn thuộc <a href="quy-trinh-4c.html#chang-3">chặng người duyệt</a> làm trong tệp văn bản.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Việc</th><th>Thao tác chính</th><th>Đầu ra kiểm tra được</th></tr></thead>
+    <tbody>
+      <tr><td>Kho tệp nguồn cho cả khoá</td><td>Tạo cấu trúc thư mục theo khối, môn, đợt; nạp ngữ liệu, dàn ý, slide, tệp xuất vào đúng chỗ.</td><td>Mở được tệp bất kỳ trong ba lượt nhấp; công cụ đọc nguồn thấy tệp trong danh sách.</td></tr>
+      <tr><td>Đặt tên để mười tháng sau còn tìm ra</td><td>Theo công thức môn_khối_bài_mục-đích_tháng-năm, không dùng chữ "final".</td><td>Gõ môn và khối vào ô tìm kiếm, ra đúng tệp cần mà không phải hỏi ai.</td></tr>
+      <tr><td>Phân quyền khi chia sẻ</td><td>Chọn chỉ xem, để lại bình luận, hoặc chỉnh sửa; người ngoài đơn vị dùng mức giới hạn.</td><td>Người nhận làm đúng việc được giao, không hơn.</td></tr>
+      <tr><td>Giữ bản gốc đã duyệt</td><td>Sao chép bản đã duyệt, đặt ở chế độ mọi người chỉ xem, làm việc trên bản khác.</td><td>Khi có tranh cãi, mở bản khóa ra đối chiếu.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="band" id="dieu-kien">
+  <h2>2. Điều kiện trước khi mở</h2>
+  <ul class="check">
+    <li>Dùng tài khoản thuộc không gian của đơn vị. Tệp tạo bằng tài khoản cá nhân nằm ngoài không gian lưu trữ của trường; khi tài khoản mất thì đồng nghiệp không lấy lại được. Chọn tài khoản theo <a href="chuan-bi.html#mo-khoa">mục mở khóa</a> và ghi email đã dùng vào phiếu bài tập.</li>
+    <li>Drive bật được trên tài khoản đó. Dấu hiệu đã sẵn sàng: tạo được một thư mục mới và tải được một tệp lên.</li>
+    <li>Được nạp: tệp của lớp mình đã làm sạch, giáo án bản mềm, đề thi, phiếu học tập, bảng số liệu đã thay tên học sinh bằng mã như <code>HS01</code>.</li>
+    <li>Không nạp và không chia sẻ: văn bản có độ mật, kết luận kỷ luật, đơn thư, hồ sơ sức khỏe, danh sách thu nộp hoặc miễn giảm gắn tên, mật khẩu quản trị.</li>
+    <li>Dung lượng lưu trữ phụ thuộc loại tài khoản và gói đang dùng; một số chế độ chia sẻ nâng cao chỉ có ở gói lớn. Khi bị chặn, kiểm tra ngay trên tài khoản của chính bạn rồi báo tổ trưởng; trang này không cam kết mức cụ thể.</li>
+  </ul>
+</section>
+
+<section class="band" id="bat-dau">
+  <h2>3. Mở ở đâu, bật gì</h2>
+  <ol class="steps">
+    <li><b>Vào đúng tài khoản</b><p>Mở địa chỉ (drive.google.com) và nhìn biểu tượng tài khoản để đọc địa chỉ hiện ra; nếu thấy hai tài khoản cùng bật, đăng xuất hết rồi vào lại một tài khoản duy nhất.</p></li>
+    <li><b>Tạo khung thư mục của đợt</b><p>Tạo một thư mục gốc cho đợt bồi dưỡng, bên trong là thư mục theo khối và môn, mỗi môn có thư mục theo đợt, lấy theo cấu trúc <a href="quy-trinh-4c.html#chang-1">chặng 1</a>: ngữ liệu, dàn ý, slide, tệp xuất.</p></li>
+    <li><b>Bật cột trạng thái chia sẻ</b><p>Chọn kiểu xem có chữ "chi tiết" hoặc "cột"; bật ngày sửa đổi và cột trạng thái chia sẻ. Không có cột này thì không nhìn thấy tệp nào đang chia rộng.</p></li>
+    <li><b>Mở bảng chọn chia sẻ của một tệp</b><p>Với một tệp, bấm nút có chữ "chia sẻ" ở góc trên; bảng bên phải cho thêm người, chọn vai trò và lấy liên kết.</p></li>
+    <li><b>Làm thử một liên kết chỉ xem</b><p>Tạo liên kết ở mức thấp nhất, dán vào trình duyệt chưa đăng nhập để xem thực tế người nhận thấy gì.</p></li>
+  </ol>
+</section>
+
+<section class="band" id="quy-trinh">
+  <h2>4. Quy trình tới sản phẩm: kho tệp tìm được sau mười tháng và chia sẻ an toàn</h2>
+  <ol class="steps">
+    <li><b>Tạo khung thư mục và đặt tên theo công thức</b><p>Công thức <code>mon_khoi_bai_muc-dich_thang-nam</code>, ví dụ <code>toan_8_de-kt_gv_12-2026</code>; mỗi thư mục chứa dưới mười lăm tệp, mỗi sản phẩm một tệp rõ tên, không có chữ "final" hay "bản mới nhất", tệp hết hạn chuyển vào thư mục lưu chứ không xóa bản đã nộp.</p><p class="note-src"><b>Được khi</b> một tháng sau chính bạn vẫn đoán được nội dung chỉ từ tên và mở đúng tệp trong ba lượt nhấp. <b>Chưa được khi</b> phải mở tệp ra mới biết nó là gì, hoặc phải dùng ô tìm kiếm vì không nhớ nó nằm đâu.</p></li>
+    <li><b>Đưa tệp nguồn vào Drive</b><p>Tải hoặc di chuyển ngữ liệu, tệp ghi âm, bảng số liệu vào thư mục tương ứng; đợi tệp xuất hiện trong danh sách với trạng thái đã xử lý.</p><p class="note-src"><b>Được khi</b> công cụ đọc nguồn chọn được tệp từ danh sách Drive. <b>Chưa được khi</b> bạn vẫn phải nạp tệp từ máy ở mỗi lần dùng.</p></li>
+    <li><b>Chọn một trong ba mức quyền rồi chia sẻ cho tổ trưởng</b><p>Nếu chỉ cần đối chiếu thì để chỉ xem; nếu tổ trưởng sửa hộ thì để lại bình luận hoặc chỉnh sửa; người ngoài đơn vị thì thêm đúng email ở mức giới hạn thay vì mở liên kết chung.</p><p class="note-src"><b>Được khi</b> bạn giải thích được vì sao người đó cần đúng mức đó. <b>Chưa được khi</b> chọn chỉnh sửa cho tiện.</p></li>
+    <li><b>Gửi một liên kết thay vì tệp đính kèm</b><p>Dán liên kết kèm phạm vi và thời hạn cần thiết vào thư hoặc bảng thu sản phẩm; bản cập nhật vẫn nằm trên cùng một tệp.</p><p class="note-src"><b>Được khi</b> mọi người mở cùng một tệp. <b>Chưa được khi</b> người nhận có hai ba bản khác nhau trong hộp thư.</p></li>
+    <li><b>Khóa bản gốc đã duyệt</b><p>Sao chép bản đã duyệt, đặt tên có hậu tố <code>ban-khoa</code>, chuyển mọi người sang chỉ xem; bản làm việc là tệp khác.</p><p class="note-src"><b>Được khi</b> bản khóa mở ra trùng với bản đã trình. <b>Chưa được khi</b> chính bạn vẫn sửa được nó.</p></li>
+    <li><b>Rà danh sách chia sẻ rộng mỗi tuần</b><p>Mở danh sách tệp đang chia sẻ, đọc từng dòng, cắt liên kết không còn dùng, ghi lại tên tệp, người nhận, ngày.</p><p class="note-src"><b>Được khi</b> mọi dòng còn lại đều có mục đích rõ. <b>Chưa được khi</b> bạn không giải thích được vì sao một liên kết vẫn mở.</p></li>
+  </ol>
+</section>
+
+<section class="band" id="lenh">
+  <h2>5. Câu lệnh dùng với công cụ này</h2>
+  <p class="note-src">Dùng <a href="cau-lenh.html#kl-khxh-1">Truy vấn NotebookLM có mốc nguồn</a> khi bộ ngữ liệu đã nằm trong Drive và được nạp vào sổ; câu trả lời chỉ tin được tới mức tệp nguồn có thật và mở lại được.</p>
+  <p>Dùng <a href="cau-lenh.html#kl-cbql-4">Bản nháp biên bản họp từ tệp ghi âm</a> khi tệp ghi âm cuộc họp đã được đưa lên Drive theo đúng thư mục buổi họp; đây là lý do cần quyết định chỗ đặt tệp ngay từ đầu năm.</p>
+</section>
+
+<section class="band" id="kiem-chung">
+  <h2>6. Kiểm chứng trước khi dùng</h2>
+  <p>Drive không tự biết tệp nào bạn định giữ kín. Người sở hữu tệp kiểm tra, không phải công cụ.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Đối tượng kiểm tra</th><th>Cách kiểm tra</th><th>Mốc chấp nhận</th></tr></thead>
+    <tbody>
+      <tr><td>Quyền mà người nhận thực nhận</td><td>Gửi liên kết cho đồng nghiệp, nhờ họ mở và đọc lại những gì họ làm được.</td><td>Đúng ý bạn muốn; lệch thì thu hồi liên kết và chia sẻ lại.</td></tr>
+      <tr><td>Tìm lại tệp sau mười tháng</td><td>Nhờ một người chỉ biết môn và khối, tự tìm trong kho.</td><td>Tìm ra tệp mà không phải hỏi bạn.</td></tr>
+      <tr><td>Công cụ đọc nguồn chạy được</td><td>Mở bảng chọn thêm nguồn của sổ hoặc của tiện ích.</td><td>Tệp có trong danh sách và ở trạng thái đã xử lý.</td></tr>
+      <tr><td>Danh sách đang chia sẻ rộng</td><td>Mở danh sách tệp đang chia sẻ và đọc hết các dòng.</td><td>Mỗi dòng có mục đích và người nhận cụ thể; rà hằng tuần.</td></tr>
+      <tr><td>Bản khóa</td><td>Đối chiếu bản khóa với bản đã nộp.</td><td>Nội dung bản khóa không đổi kể từ ngày duyệt.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="band" id="loi">
+  <h2>7. Lỗi thường gặp</h2>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Hiện tượng</th><th>Nguyên nhân hay gặp</th><th>Xử lý</th></tr></thead>
+    <tbody>
+      <tr><td>Người nhận báo không mở được liên kết</td><td>Liên kết đang ở mức phải xin quyền, hoặc tệp thuộc tài khoản khác tài khoản bạn đang dùng.</td><td>Chia sẻ lại từ đúng tài khoản sở hữu tệp, đặt phạm vi rồi gửi lại; không gửi kèm một bản chép riêng.</td></tr>
+      <tr><td>Tệp không xuất hiện ở không gian của trường</td><td>Tệp tạo bằng tài khoản cá nhân.</td><td>Tạo lại bằng tài khoản đơn vị hoặc di chuyển theo hướng dẫn của trường; ghi rõ email đã dùng để lần sau không lặp.</td></tr>
+      <tr><td>Sổ tra cứu hoặc tiện ích không thấy tệp nguồn</td><td>Tệp chỉ nằm trên máy, chưa lên Drive.</td><td>Đưa tệp vào Drive trước, chờ trạng thái xử lý xong rồi mới chạy câu lệnh.</td></tr>
+      <tr><td>Báo hết dung lượng</td><td>Tệp video và nhiều bản trùng nhau chiếm chỗ.</td><td>Kiểm tra mức dùng trên chính tài khoản, bỏ bản trùng, xuất tệp nặng sang PDF; báo người phụ trách công nghệ của trường.</td></tr>
+      <tr><td>Cùng một bài có ba bản, không biết bản nào thật</td><td>Gửi tệp đính kèm qua thư nhiều lần.</td><td>Quay lại một liên kết duy nhất và khóa bản gốc đã duyệt.</td></tr>
+      <tr><td>Người lạ hiện trong danh sách bình luận</td><td>Đặt liên kết quá rộng hoặc chọn nhầm người trùng tên.</td><td>Thu hồi quyền ngay trong bảng chia sẻ, kiểm tra lại từng dòng trước khi gửi lần sau.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="band" id="mat-mang">
+  <h2>8. Khi mất mạng hoặc mất quyền</h2>
+  <p>Mất mạng thì không mở được Drive, nhưng bản tải về vẫn dùng được: tệp lưu trên USB hoặc bản đã tải về là phương án tiếp tục tiết học và tiếp tục nộp. Trước buổi tập huấn, xuất các tệp đang dùng của đợt ra máy và chép USB theo danh mục thiết bị ở <a href="chuan-bi.html#thiet-bi">trang Chuẩn bị</a>; đây cũng là lý do kho nguồn phải dựng sớm thay vì đợi tới giờ nộp.</p>
+  <ul class="check">
+    <li>Làm việc trên bản cục bộ, có mạng thì đưa lên Drive và ghi lại ngày giờ của bản sửa.</li>
+    <li>Không có mạng: công cụ đọc nguồn không chạy; đối chiếu bằng tệp gốc đã tải về theo phương án offline của <a href="cbql.html#offline">trang Cán bộ quản lý</a>.</li>
+    <li>Mất quyền truy cập tài khoản: người được ủy quyền của đơn vị mở bản xuất để tiếp tục; không đưa mật khẩu cho ai nhờ hộ (<a href="chuan-bi.html#antoan">quy tắc an toàn</a>). In hoặc xuất danh sách đang chia sẻ ra tệp để rà lại khi có mạng trở lại.</li>
+  </ul>
+</section>
+
+<div class="pager">
+  <a href="huong-dan.html"><span>Cụm hướng dẫn</span><b>18 công cụ</b></a>
+  <a href="hd-apps-script.html" style="text-align:right"><span>Đọc tiếp</span><b>Apps Script</b></a>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p>Học liệu bồi dưỡng chuyên sâu AI, Hệ sinh thái Google và Năng lực số cho cán bộ quản lý, giáo viên THCS Nghệ An — đợt tháng 12/2026.</p></div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
