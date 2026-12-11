@@ -137,6 +137,28 @@ for (const f of hdPages) {
   assert.ok(/href="huong-dan\.html"/.test(s), f + ": thiếu pager về trang tổng huong-dan.html");
 }
 
+// Cum phieu cam tay chi viec: du 18 phieu, bay muc co dinh, buoc danh so, lien ket ve ban giai thich.
+const ctPages = pages.filter((f) => f.startsWith("ct-"));
+assert.ok(ctPages.length >= 18, "phiếu cầm tay mới có " + ctPages.length + " trang, phải đủ 18 công cụ");
+for (const f of ctPages) {
+  const s = readFileSync(join(root, f), "utf8");
+  assert.ok(hub.includes('href="' + f + '"'), "huong-dan.html không liên kết tới " + f);
+  for (const id of ["kich-ban", "chuan-bi", "lam", "mau", "doi-chieu", "nop", "mo"]) {
+    assert.ok(new RegExp('id="' + id + '"').test(s), f + ": thiếu mục #" + id + " theo khuôn phiếu");
+  }
+  const buoc = [...s.matchAll(/<li id="(b\d+)">/g)].map((m) => m[1]);
+  assert.ok(buoc.length >= 8 && buoc.length <= 14, f + ": có " + buoc.length + " bước, khuôn yêu cầu 8–14");
+  assert.deepEqual(buoc, buoc.map((_, i) => "b" + (i + 1)), f + ": bước phải đánh số liên tục từ b1");
+  const dongBang = (s.split('id="kich-ban"')[1] || "").split("</table>")[0];
+  const dongKichBan = dongBang.split("</tr>").filter((r) => /<td[\s>]/.test(r)).length;
+  assert.equal(dongKichBan, buoc.length, f + ": bảng kịch bản có " + dongKichBan + " dòng nhưng phiếu có " + buoc.length + " bước");
+  const khoi = (s.match(/<div class="prompt">/g) || []).length;
+  assert.ok(khoi >= 2 && khoi <= 4, f + ": có " + khoi + " khối dán, khuôn cho phép 2–4");
+  assert.ok(/href="hd-[a-z0-9-]+\.html"/.test(s), f + ": thiếu liên kết về bản giải thích hd-<công cụ>.html");
+  assert.ok(/ví dụ minh họa/.test(s), f + ": sản phẩm mẫu chưa dán nhãn ví dụ minh họa");
+  assert.ok(!/làm tương tự|làm như bước trên|tương tự bước trên/i.test(s), f + ': phiếu không được viết tắt kiểu "làm tương tự"');
+}
+
 console.log("PASS: " + pages.length + " trang · " + totalLinks + " liên nội bộ đều còn sống · 0 liên kết ngoài · 0 CJK · 0 emoji");
 console.log("PASS: site.css/site.js không gọi tài nguyên ngoài");
 if (bao.length) console.log("LƯU Ý:\n  " + bao.join("\n  "));
