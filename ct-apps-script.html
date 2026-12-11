@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apps Script · Phiếu cầm tay chỉ việc · Học liệu Google &amp; AI Nghệ An 2026</title>
+<meta name="description" content="Phiếu thao tác từng bước với Apps Script cho giáo viên THCS Nghệ An: mười một bước nhân bản tệp, dán đoạn mô tả vào tệp đích, chạy đoạn mã tạo bộ slide từ dàn ý 4C đã duyệt trên bản sao và kiểm chứng kết quả.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Phiếu cầm tay chỉ việc · <span class="pill blue">Nên có</span></p>
+      <h2 class="page">Apps Script · Đoạn mã chạy trên bản sao, tạo slide từ dàn ý đã duyệt</h2>
+      <p class="lead">Làm liền mạch phiếu này, hết bước 11 bạn có một bộ slide do mã tạo từ chính dàn ý 4C đã duyệt, kèm nhật ký chạy và bản ghi chú mô tả việc mã làm. Toàn bộ thao tác chỉ diễn ra trên bản sao mang hậu tố <code>BAN-THU</code>; tệp gốc của tổ không bị đụng tới. Mỗi bước ghi rõ dán gì, bấm gì, phải thấy gì, không thấy thì làm gì.</p>
+    </div>
+    <div class="brand"><span class="mark">AS</span><div><strong style="font-size:14px">Học liệu Google &amp; AI</strong><p class="lead" style="font-size:13px;margin:0">Nghệ An · Đợt bồi dưỡng chuyên sâu</p></div></div>
+  </div>
+</header>
+<nav class="top"><div class="wrap"><ul>
+  <li><a href="index.html">Tổng quan</a></li>
+  <li><a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a></li>
+  <li><a href="quy-trinh-4c.html">Quy trình 4C</a></li>
+  <li><a href="cbql.html">Cán bộ quản lý</a></li>
+  <li><a href="ngu-van.html">Ngữ văn</a></li>
+  <li><a href="toan.html">Toán</a></li>
+  <li><a href="khtn.html">KHTN</a></li>
+  <li><a href="khxh.html">KHXH</a></li>
+  <li><a href="huong-dan.html">Hướng dẫn công cụ</a></li>
+  <li><a href="cau-lenh.html">Kho câu lệnh</a></li>
+  <li><a href="phieu-bai-tap.html">Phiếu bài tập</a></li>
+  <li><a href="rubrik.html">Rubrik</a></li>
+  <li><a href="can-cu.html">Căn cứ</a></li>
+</ul></div></nav>
+<main class="wrap"><ul class="toc">
+  <li><a href="#kich-ban">Kịch bản tổng</a></li>
+  <li><a href="#chuan-bi">Chuẩn bị 5 phút đầu</a></li>
+  <li><a href="#lam">Làm theo từng bước</a></li>
+  <li><a href="#mau">Sản phẩm mẫu đã điền</a></li>
+  <li><a href="#doi-chieu">Đối chiếu tiêu chí chấm</a></li>
+  <li><a href="#nop">Nộp thế nào</a></li>
+  <li><a href="#mo">Việc còn mở</a></li>
+</ul>
+<section class="band" id="kich-ban">
+  <h2>1. Kịch bản tổng</h2>
+  <p>Mười một bước, khoảng 40 phút, một người làm được. Ba việc đầu chuẩn bị tệp và giấy phép chạy, bốn việc giữa mở mã và chạy lần đầu, bốn việc cuối kiểm chứng kết quả, khóa phiên bản và gói sản phẩm.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Bước</th><th>Việc phải làm</th><th>Mốc thời gian</th><th>Xong khi</th></tr></thead><tbody>
+      <tr><td>1</td><td>Chọn tệp chứa dàn ý 4C đã qua người duyệt, kiểm tra sheet <code>DAN-Y</code></td><td>4 phút</td><td>Đúng bốn hàng hoạt động, mỗi hàng đủ sáu cột</td></tr>
+      <tr><td>2</td><td>Nhân bản tệp, đặt hậu tố <code>BAN-THU</code>, chỉ mở bản sao</td><td>3 phút</td><td>Tiêu đề trang có chữ bản sao, tên tệp kết thúc bằng BAN-THU</td></tr>
+      <tr><td>3</td><td>Dán đoạn mô tả việc của mã vào tệp đích</td><td>3 phút</td><td>Tệp đích có tab <code>GHI-CHU</code>, không còn ô vuông chưa điền</td></tr>
+      <tr><td>4</td><td>Mở trình soạn thảo mã từ chính tệp bản sao</td><td>3 phút</td><td>Trình soạn thảo gắn với đúng tên tệp bản sao, hiện một email</td></tr>
+      <tr><td>5</td><td>Dán đoạn mã, điền tên bài và tên lớp vào bảng nguồn</td><td>4 phút</td><td>Khối mã dán nguyên vẹn, tên hàm hiện ra ở ô chọn hàm</td></tr>
+      <tr><td>6</td><td>Chạy lần đầu và đọc kỹ từng quyền được xin</td><td>5 phút</td><td>Mọi quyền đều giải thích được bằng một câu, hoặc đã dừng lại hỏi</td></tr>
+      <tr><td>7</td><td>Đọc nhật ký chạy, mở tệp slide từ dòng cuối nhật ký</td><td>3 phút</td><td>Ảnh nhật ký lưu được vào thư mục kiểm chứng</td></tr>
+      <tr><td>8</td><td>Đếm số trang slide và đọc ghi chú từng trang</td><td>5 phút</td><td>Năm trang, tổng phút in ở trang đầu khớp phân phối chương trình</td></tr>
+      <tr><td>9</td><td>Đối chiếu tệp gốc xem có bị sửa, xóa, đổi quyền không</td><td>3 phút</td><td>Tệp gốc nguyên như trước khi chạy, bảng ghi quyền không thêm ai</td></tr>
+      <tr><td>10</td><td>Lưu phiên bản mã có chú thích ngày</td><td>3 phút</td><td>Có phiên bản tên kiểu <code>2026-12-11 ban dau</code></td></tr>
+      <tr><td>11</td><td>Đưa bộ slide và tệp mã về thư mục nộp, cấp quyền xem cho tổ trưởng</td><td>4 phút</td><td>Đồng nghiệp mở được tệp mà không cần tài khoản của bạn</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout rule"><strong>Hai khối dán, dùng đúng thứ tự</strong><p>Khối thứ nhất ở bước 3 là đoạn mô tả dán vào tệp đích trước khi chạy. Khối thứ hai ở bước 5 là đoạn mã dán vào trình soạn thảo, đọc thẳng bảng <code>DAN-Y</code> của bản sao. Khuôn mã chuẩn của kho nằm ở <a href="cau-lenh.html#kl-chung-2">Apps Script chuyển dàn ý 4C thành Google Slides</a>; chọn một khuôn mà chạy, không dán cả hai khối vào cùng một dự án.</p></div>
+</section>
+<section class="band" id="chuan-bi">
+  <h2>2. Chuẩn bị 5 phút đầu</h2>
+  <ul class="check">
+    <li>Một tệp bảng tính chứa dàn ý đã duyệt, có sheet tên <code>DAN-Y</code>: bốn hàng hoạt động, sáu cột theo <a href="quy-trinh-4c.html#chang-3">chặng người duyệt</a>. Số liệu đã ẩn danh theo mã <code>HS01</code>, <code>TO03</code>.</li>
+    <li>Quyền với tệp đó là chủ sở hữu hoặc cộng tác mức chỉnh sửa; mức xem không mở được trình soạn thảo tiện ích.</li>
+    <li>Đúng một tài khoản của đơn vị, đã ghi vào <a href="phieu-bai-tap.html">phiếu bài tập</a>; mã chạy bằng tài khoản đang mở tệp, xem <a href="chuan-bi.html#mo-khoa">mục mở khóa</a>.</li>
+    <li>Đã đọc qua từng dòng mã hoặc nhờ người đọc được mã soát hộ, nhất là dòng có tên hàm lạ; danh sách thứ cấm nạp ở <a href="chuan-bi.html#antoan">mục an toàn dữ liệu</a>.</li>
+    <li>Có mạng ổn định và sẵn phương án chép tay nếu mất mạng giữa chừng theo <a href="hd-apps-script.html#mat-mang">mục mất mạng của bản giải thích Apps Script</a>.</li>
+  </ul>
+</section>
+<section class="band" id="lam">
+  <h2>3. Làm theo từng bước</h2>
+  <ol class="steps">
+    <li id="b1"><b>Bước 1 · Chọn tệp chứa dàn ý đã duyệt</b>
+      <p>Mở kho của đợt tập huấn, tìm tệp bảng tính chứa dàn ý đã sửa tay. Kiểm tra sheet <code>DAN-Y</code>: ô A1 tên bài, ô A2 tên lớp, từ hàng ba là bốn hàng hoạt động với sáu cột tên hoạt động, số phút, việc giáo viên, việc học sinh, sản phẩm, dấu hiệu kiểm tra.</p>
+      <p class="note-src"><b>Phải thấy:</b> đủ bốn hàng, không hàng nào trắng, tổng cột sáu.</p><p class="note-src"><b>Không thấy thì:</b> dàn ý đang nằm ở tệp văn bản thì chép từng ô sang bảng, mỗi hoạt động một hàng; đừng để nguyên văn xuôi vì mã đếm hàng mà không đọc đoạn văn.</p></li>
+    <li id="b2"><b>Bước 2 · Nhân bản tệp và chỉ làm việc trên bản sao</b>
+      <p>Với tệp dàn ý, chọn lệnh tạo bản sao. Đặt tên bản sao thêm hậu tố <code>BAN-THU</code>. Mở bản sao và đóng tệp gốc lại. Mọi bước sau chỉ diễn ra trong cửa sổ bản sao.</p>
+      <p class="note-src"><b>Phải thấy:</b> tiêu đề trình duyệt báo đang mở bản sao; tên tệp kết thúc bằng <code>BAN-THU</code>.</p><p class="note-src"><b>Không thấy thì:</b> nếu lỡ dán mã hoặc chạy trên tệp gốc, hoàn tác ngay các sửa đổi, mở lại bảng chia sẻ của tệp gốc xem có thêm người nào không, rồi báo tổ trưởng trong cùng buổi.</p></li>
+    <li id="b3"><b>Bước 3 · Dán đoạn mô tả vào tệp đích trước khi chạy</b>
+      <p>Trong bản sao, thêm một sheet đặt tên <code>GHI-CHU</code>. Dán khối dưới đây vào ô A1, điền tên thầy cô và ngày chạy vào hai ô vuông. Sheet <code>DAN-Y</code> giữ nguyên, không sửa gì thêm.</p>
+      <div class="prompt"><header><b id="b3-lenh">Đoạn mô tả dán vào ô A1 của sheet GHI-CHU trong tệp đích</b><button class="copy" data-target="b3-noidung">Sao chép</button></header><pre id="b3-noidung">GHI CHU DI KEM DOAN MA — ban nay nam trong ban sao, toi muon bat ky ai mo tep cung doc duoc
+Ma nay lam gi: doc bang DAN-Y cua chinh tep nay, tao MOT tep Google Slides moi mang hieu BAN-THU, moi hoat dong 4C mot trang, co ghi chu giang vien.
+Ma khong sua, khong xoa, khong doi quyen chia se cua bat ky tep nao dang co.
+Duong dan tep nguon to dan y, ghi bang chu: kho dot tap huan &gt; thu muc to &gt; dan y &gt; ten tep.
+Nguoi chay: [tên giáo viên] · Tai khoan don vi dung trong phieu bai tap · Ngay chay: [ngày chạy].
+Dieu kien dung: lan chay dau xin mot quyen ma toi khong giai thich duoc bang mot cau thi toi khong bam cho phep, hoi nguoi phu trach cong nghe cua phong ho So.
+Minh chung giu lai: anh nhat ky chay va anh dem so trang slide, luu vao thu muc kiem chung cua to.</pre><p class="p-meta"><b>Căn cứ</b> Yêu cầu "đọc hết mã trước khi chạy" và "chạy trên bản sao" ở <a href="hd-apps-script.html#dieu-kien">điều kiện trước khi mở của bản giải thích Apps Script</a><br><b>Độ tin cậy</b> Bản mô tả do nhóm giảng viên soạn cho lớp tập huấn; hai ô vuông phải điền bằng số thật của người chạy, nội dung mô tả phải khớp từng dòng với đoạn mã thật dán ở bước 5</p></div>
+      <p class="note-src"><b>Phải thấy:</b> sheet <code>GHI-CHU</code> hiện ở thanh tab, ô A1 dài đầy đủ chữ.</p><p class="note-src"><b>Không thấy thì:</b> không thêm được tab thì thường do thiếu quyền chỉnh sửa: xin lại quyền trên tệp bản sao, đừng chạy mã khi tệp đích chưa có bản mô tả.</p></li>
+    <li id="b4"><b>Bước 4 · Mở trình soạn thảo mã từ chính tệp bản sao</b>
+      <p>Trong menu của tệp bản sao, tìm mục có chữ Apps Script thuộc nhóm tiện ích mở rộng và bấm vào. Đọc email hiện ở góc trình soạn thảo. Ghi lại tên tệp hiển thị trên đầu trình soạn thảo.</p>
+      <p class="note-src"><b>Phải thấy:</b> trình soạn thảo mở kèm đúng tên tệp <code>BAN-THU</code>, một email duy nhất.</p><p class="note-src"><b>Không thấy thì:</b> không có mục Apps Script nghĩa là bạn đang ở mức xem hoặc tệp thuộc tài khoản khác; xin quyền chỉnh sửa rồi mở lại. Vào địa chỉ script.google.com tạo dự án rời là sai đường vì mã không gắn với tệp.</p></li>
+    <li id="b5"><b>Bước 5 · Dán đoạn mã vào trình soạn thảo</b>
+      <p>Chép hết nội dung có sẵn trong tệp mã, dán nguyên khối dưới đây. Không tự đổi tên hàm, không thêm biến có dấu tiếng Việt. Kiểm tra tên bài và tên lớp trong bảng <code>DAN-Y</code> đã là số của lớp bạn.</p>
+      <div class="prompt"><header><b id="b5-lenh">Đoạn mã dán vào trình soạn thảo của bản sao, rồi chạy hàm taoSlideTuBanSao</b><button class="copy" data-target="b5-noidung">Sao chép</button></header><pre id="b5-noidung">/**
+ * Tao mot bo Google Slides tu dan y 4C da duyet, doc truc tiep tu sheet DAN-Y cua ban sao.
+ * Mo: Extensions &gt; Apps Script &gt; dan doan nay &gt; chon ham taoSlideTuBanSao &gt; bam Run.
+ * Lan chay dau tien se hoi quyen: doc tung quyen, khong giai thich duoc mot quyen nao thi dung lai ma hoi. Ten ham va bien viet khong dau; chi chay tren ban sao mang hieu BAN-THU.
+ */
+function taoSlideTuBanSao() {
+  var so = SpreadsheetApp.getActiveSpreadsheet(), t = so.getSheetByName('DAN-Y');
+  if (!t) throw new Error('Ban sao thieu sheet DAN-Y');
+  var o = t.getDataRange().getValues(), ds = [], tong = 0, bai = String(o[0][0]), lop = String(o[1][0]);
+  for (var i = 2; i &lt; o.length; i++) {
+    if (!String(o[i][0]).trim()) continue;
+    var p = Number(o[i][1]) || 0; tong += p;
+    ds.push({ten: String(o[i][0]), phut: p, gv: String(o[i][2]), hs: String(o[i][3]), sp: String(o[i][4]), kt: String(o[i][5])});
+  }
+  if (ds.length !== 4) throw new Error('Can dung 4 hoat dong 4C, dang co ' + ds.length + ' hang');
+  var prs = SlidesApp.create(bai + ' — ' + lop + ' — BAN-THU');
+  var W = prs.getPageWidth(), H = prs.getPageHeight(), dau = prs.getSlides()[0];
+  dau.getTextShapes().forEach(function (h) { h.remove(); });
+  chu(dau, bai, W * 0.08, H * 0.32, W * 0.84, H * 0.24, 34, true);
+  chu(dau, lop + ' · tong ' + tong + ' phut · nguon: ' + so.getName(), W * 0.08, H * 0.60, W * 0.84, H * 0.12, 18, false);
+  ghi(dau, 'Do lai tong phut voi phan phoi chuong trinh truoc khi vao lop.');
+  ds.forEach(function (hd, k) {
+    var s = prs.appendSlide(SlidesApp.PrebuiltLayout.BLANK);
+    chu(s, (k + 1) + '. ' + hd.ten + ' — ' + hd.phut + ' phut', W * 0.06, H * 0.08, W * 0.88, H * 0.12, 28, true);
+    var hang = [['Viec cua giao vien', hd.gv], ['Viec cua hoc sinh', hd.hs], ['San pham can thu', hd.sp], ['Dau hieu kiem tra', hd.kt]];
+    hang.forEach(function (r, j) {
+      chu(s, r[0], W * 0.06, H * (0.25 + j * 0.17), W * 0.26, H * 0.15, 15, true);
+      chu(s, r[1], W * 0.35, H * (0.25 + j * 0.17), W * 0.59, H * 0.15, 15, false);
+    });
+    ghi(s, 'Chuyen tiep: nhac lai 1 y cua hoat dong ' + (k + 1) + ' roi noi sang hoat dong sau.');
+  });
+  Logger.log('Da tao bo slide BAN-THU tu tep: ' + so.getName());
+}
+function chu(trang, text, x, y, w, h, size, dam) { var b = trang.insertTextBox(text, x, y, w, h); b.getTextStyle().setFontSize(size).setBold(!!dam); return b; }
+function ghi(trang, text) { var n = trang.getNotesSlide(); if (n) n.getTextShape().setText(text); }</pre><p class="p-meta"><b>Căn cứ</b> Khuôn kỹ thuật ở mục "Chuyển dàn ý đã duyệt thành slide" của <a href="hd-apps-script.html#quy-trinh">bản giải thích Apps Script</a> và chặng 4 của <a href="quy-trinh-4c.html#chang-4">quy trình 4C</a>; bản đọc sẵn đối tượng trong mã nằm ở <a href="cau-lenh.html#kl-chung-2">kho câu lệnh</a><br><b>Độ tin cậy</b> Đoạn mã do nhóm giảng viên soạn, chưa chạy thử trên tài khoản của thầy cô; mã chỉ tạo tệp slide mới nên chạy hỏng không mất hồ sơ, nhưng vẫn phải chạy trên bản sao ở bước 2 và đọc hết từng dòng trước khi bấm Run</p></div>
+      <p class="note-src"><b>Phải thấy:</b> khối mã hiện nguyên vẹn, ô chọn hàm liệt kê <code>taoSlideTuBanSao</code>.</p><p class="note-src"><b>Không thấy thì:</b> trình soạn thảo báo lỗi cú pháp ngay khi dán thì kiểm tra đã dán hết khối chưa, tên biến tự thêm có dấu không; xóa hết rồi dán lại nguyên khối.</p></li>
+    <li id="b6"><b>Bước 6 · Chạy lần đầu và đọc kỹ quyền được xin</b>
+      <p>Chọn hàm <code>taoSlideTuBanSao</code> rồi bấm nút chạy. Khi tab xin quyền mở ra, chọn đúng tài khoản đơn vị, đọc từng dòng quyền. Dòng nào không giải thích được vì sao mã cần thì dừng, không bấm cho phép.</p>
+      <p class="note-src"><b>Phải thấy:</b> danh sách quyền khớp việc mã làm: đọc tệp bảng tính đang mở, tạo tệp trình bày mới.</p><p class="note-src"><b>Không thấy thì:</b> thấy quyền gửi thư hoặc xóa tệp thì đóng tab, giữ nguyên khối mã, hỏi người phụ trách công nghệ của phòng hoặc Sở trước khi chạy tiếp.</p></li>
+    <li id="b7"><b>Bước 7 · Đọc nhật ký chạy, mở tệp slide từ dòng cuối</b>
+      <p>Sau khi chạy, mở cửa sổ nhật ký, đọc hết các dòng. Chụp màn hình nhật ký. Mở tệp slide bằng liên kết ở dòng cuối nhật ký thay vì đi tìm trong danh sách tệp.</p>
+      <p class="note-src"><b>Phải thấy:</b> dòng cuối in tên tệp vừa tạo; ảnh chụp nhật ký lưu được vào thư mục kiểm chứng của tổ.</p><p class="note-src"><b>Không thấy thì:</b> báo lỗi đỏ mà không chỉ dòng hỏng thì chép nguyên văn dòng cuối nhật ký để hỏi báo cáo viên, đừng đoán. Chạy xong mà không thấy tệp nào thì tệp nằm trong không gian của tài khoản vừa chạy, mở liên kết rồi di chuyển về thư mục tổ.</p></li>
+    <li id="b8"><b>Bước 8 · Đếm trang và đọc ghi chú từng trang slide</b>
+      <p>Mở bộ slide, đếm số trang: phải bằng một trang đầu cộng một trang cho mỗi hoạt động. Đọc bốn dòng thân trang xem có rỗng hay tràn khung không. Đọc ghi chú giảng viên từng trang. Sửa tay ít nhất hai chỗ cho khớp lớp mình.</p>
+      <p class="note-src"><b>Phải thấy:</b> năm trang, tổng phút in ở trang đầu bằng đúng thời lượng tiết trong phân phối chương trình.</p><p class="note-src"><b>Không thấy thì:</b> thiếu một trang hoạt động nghĩa là hàng đó trong bảng <code>DAN-Y</code> bị trống cột tên, quay lại bước 1 điền đủ; trang thân rỗng thì dán thiếu dấu phẩy trong khối mã, dán lại nguyên khối.</p></li>
+    <li id="b9"><b>Bước 9 · Xác nhận tệp gốc không bị đụng tới</b>
+      <p>Mở lại tệp dàn ý gốc. So tên, số hàng, ngày sửa đổi gần nhất và danh sách người được chia sẻ với trạng thái trước lúc chạy. Ghi kết quả so sánh vào sheet <code>GHI-CHU</code> của bản sao.</p>
+      <p class="note-src"><b>Phải thấy:</b> tệp gốc không đổi nội dung, không thêm người, không đổi phạm vi liên kết.</p><p class="note-src"><b>Không thấy thì:</b> thấy khác biệt thì dừng mọi việc thêm, báo chủ sở hữu tệp gốc, mở bản lưu hoặc lịch sử phiên bản để khôi phục, rồi chạy lại đúng quy trình bản sao.</p></li>
+    <li id="b10"><b>Bước 10 · Lưu phiên bản mã có chú thích ngày</b>
+      <p>Trong trình soạn thảo, mở mục lưu phiên bản có ghi chú, đặt tên <code>2026-12-11 ban dau</code>. Chỉ sửa tiếp sau khi đã lưu bản đang chạy được. Muốn đặt lịch chạy tự động thì trả lời được mỗi lần chạy tạo gì và ghi vào đâu.</p>
+      <p class="note-src"><b>Phải thấy:</b> gọi lại được đúng bản vừa lưu bằng tên phiên bản.</p><p class="note-src"><b>Không thấy thì:</b> chưa có phiên bản nào thì chép nguyên khối mã ra một tệp văn bản trong thư mục nộp của tổ, coi đó là bản lưu, đừng sửa tiếp khi chưa có đường quay lại.</p></li>
+    <li id="b11"><b>Bước 11 · Đưa kết quả về thư mục nộp của tổ</b>
+      <p>Di chuyển bộ slide sang thư mục slide của tổ, xuất thêm một bản mở được trên Windows. Đưa tệp mã về thư mục lưu chung. Cấp cho tổ trưởng mức chỉ xem. Ghi đường dẫn bằng chữ vào bảng kê liên kết của tổ.</p>
+      <p class="note-src"><b>Phải thấy:</b> tổ trưởng mở được bằng tài khoản của họ; bản xuất tải về không báo lỗi phông.</p><p class="note-src"><b>Không thấy thì:</b> đồng nghiệp phải xin quyền thì quyền đang cấp cho tài khoản chạy chứ không cấp cho tổ; chia sẻ lại từ tệp đã di chuyển và làm lại bước kiểm bằng cửa sổ ẩn danh ở phiếu Drive.</p></li>
+  </ol>
+</section>
+<section class="band" id="mau">
+  <h2>4. Sản phẩm mẫu đã điền</h2>
+  <p>Đây là đúng thứ bạn phải có ở cuối bước 8: bộ slide mà đoạn mã ở bước 5 tạo ra từ bảng dàn ý. <b>Toàn bộ tên bài, tên lớp và số phút dưới đây là ví dụ minh họa</b>, không phải tiết của trường nào.</p>
+  <div class="card">
+    <span class="kicker">Địa lí 8 · Tiết 41 · Vai trò của rừng đối với khí hậu · 45 phút · sĩ số 36 · tệp tạo ra mang hậu tố BAN-THU · ví dụ minh họa</span>
+    <div class="table-scroll"><table>
+      <thead><tr><th>Trang</th><th>Chữ in trên trang</th><th>Ghi chú giảng viên do mã điền</th></tr></thead><tbody>
+        <tr><td>1</td><td>Vai trò của rừng đối với khí hậu · Địa lí 8 · tổng 45 phút · nguồn: Dia-li-8_Dan-y-4C_BAN-THU</td><td>Do lai tong phut voi phan phoi chuong trinh truoc khi vao lop.</td></tr>
+        <tr><td>2</td><td>1. Challenge — Mở vấn đề bằng hai lát cắt atlát · 5 phút · bốn dòng việc giáo viên, việc học sinh, sản phẩm, dấu hiệu kiểm tra</td><td>Chuyen tiep: nhac lai 1 y cua hoat dong 1 roi noi sang hoat dong sau.</td></tr>
+        <tr><td>3</td><td>2. Construct — Lập bảng số liệu khí hậu theo vùng · 15 phút · đủ bốn dòng thân trang</td><td>Chuyen tiep: nhac lai 1 y cua hoat dong 2 roi noi sang hoat dong sau.</td></tr>
+        <tr><td>4</td><td>3. Apply — Đọc biểu đồ nhiệt và mưa trên atlát · 15 phút · đủ bốn dòng thân trang</td><td>Chuyen tiep: nhac lai 1 y cua hoat dong 3 roi noi sang hoat dong sau.</td></tr>
+        <tr><td>5</td><td>4. Communicate — Đề xuất một việc giữ rừng của lớp · 10 phút · đủ bốn dòng thân trang</td><td>Chuyen tiep: nhac lai 1 y cua hoat dong 4 roi noi sang hoat dong sau.</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note-src">Bốn trang hoạt động sinh ra từ bốn hàng của sheet <code>DAN-Y</code>; tổng 5 + 15 + 15 + 10 = 45 phút, khớp thời lượng tiết. Bảng <code>DAN-Y</code> mẫu dùng cho bộ slide này ghi sĩ số 36, ở trang 3 có dấu hiệu kiểm tra "mỗi nhóm dán được 4 ý, 4 nhóm được 16 ý" và 16 ô trên bảng lớp là phép đếm thật của ví dụ. Đoạn mã chưa chạy thử trên tài khoản của thầy cô, nên ảnh chụp nhật ký chạy ở bước 7 là minh chứng bắt buộc kèm bản nộp.</p>
+  </div>
+</section>
+<section class="band" id="doi-chieu">
+  <h2>5. Đối chiếu tiêu chí chấm</h2>
+  <p>Bảng dưới nói bước nào tạo ra điểm nào trong <a href="rubrik.html#tieu-chi-chung">tiêu chí chung</a>. Ô "Đã làm" để trống cho thầy cô tick khi in ra giấy.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Bước</th><th>Tiêu chí chấm tương ứng</th><th>Bỏ bước này thì rơi xuống mức</th><th>Đã làm</th></tr></thead><tbody>
+      <tr><td>1, 5</td><td>Gắn yêu cầu cần đạt thật</td><td>Cần sửa — dàn ý trong bảng chưa khớp yêu cầu của tiết</td><td></td></tr>
+      <tr><td>1, 8</td><td>Dữ liệu của lớp, trường mình</td><td>Chưa đạt — slide tạo từ hàng mẫu, tên lớp vẫn là ví dụ</td><td></td></tr>
+      <tr><td>7, 10</td><td>Kiểm chứng nguồn và số liệu</td><td>Cần sửa — không có nhật ký chạy để truy vết tệp tạo lúc nào</td><td></td></tr>
+      <tr><td>8, 11</td><td>Mở được trên máy người khác</td><td>Chưa đạt — bộ slide nằm riêng trong kho cá nhân</td><td></td></tr>
+      <tr><td>8</td><td>Dấu vết người dùng sửa bản AI</td><td>Chưa đạt — nộp nguyên bộ slide mã tạo, chưa sửa trang nào</td><td></td></tr>
+      <tr><td>2, 3, 9</td><td>An toàn dữ liệu cá nhân</td><td>Cần sửa — chạy trên tệp gốc còn danh sách lớp kèm tên thật</td><td></td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section class="band" id="nop">
+  <h2>6. Nộp thế nào</h2>
+  <ol class="steps">
+    <li><b>Đặt tên tệp theo khuôn</b><p>Khuôn: <code>Apps-script Dan-y-4C [ten to] — [ngay]</code> cho tệp chứa mã, ví dụ <code>Apps-script Dan-y-4C To-Khxh — 11-12-2026</code>. Tên không dấu, đọc được trên máy Windows.</p></li>
+    <li><b>Chụp hai ảnh minh chứng</b><p>Một ảnh cửa sổ nhật ký chạy có dòng cuối in tên tệp slide, một ảnh bộ slide đang mở hiện đủ năm trang trong thanh trang. Đặt tên ảnh theo tệp, thêm hậu tố <code>nhatky</code> và <code>demtrang</code>.</p></li>
+    <li><b>Ghi vào phiếu bài tập</b><p>Mô tả vị trí tệp bằng chữ, kiểu "kho đợt tập huấn &gt; thư mục tổ &gt; slide &gt; tên tệp", kèm tên phiên bản mã ở bước 10 vào <a href="phieu-bai-tap.html">phiếu bài tập</a>. Không dán liên kết đầy đủ của kho vào phiếu.</p></li>
+    <li><b>Cấp quyền rồi mới nộp</b><p>Đặt quyền chỉ xem cho tổ trưởng trên cả ba tệp: bản sao chứa mã, bộ slide, bản xuất. Nhờ đồng nghiệp mở lại một lần trước khi bấm nộp.</p></li>
+  </ol>
+</section>
+<section class="band" id="mo">
+  <h2>7. Việc còn mở</h2>
+  <ul class="check">
+    <li>Danh sách quyền xin ở lần chạy đầu do hệ thống quyết theo tài khoản; chỗ không giải thích được phải dừng lại hỏi người có chuyên môn của phòng hoặc Sở, phần quyền thuộc thẩm quyền đơn vị.</li>
+    <li>Việc đặt lịch chạy tự động chỉ làm khi mã đã chạy tay thành công một lần; mỗi lần chạy tạo gì, ghi vào đâu phải trả lời được bằng một câu trước khi đặt lịch.</li>
+    <li>Một số tiện ích mở rộng và mức lưu trữ đi kèm gói trả phí có <b>mức tham khảo</b> khoảng 250.000 đồng/năm theo ưu đãi giáo dục; số thật và dung lượng thật phải xem trên chính tài khoản của thầy cô trước khi trả tiền.</li>
+    <li>Muốn đoạn mã nhắc tiến độ từ bảng theo dõi của tổ, xem khuôn câu lệnh ở <a href="hd-apps-script.html#lenh">mục câu lệnh của bản giải thích Apps Script</a>; đoạn mã nhận được vẫn chạy theo đúng trình tự bản sao ở phiếu này.</li>
+    <li>Muốn hiểu vì sao mỗi lần thử phải nhân bản tệp và vì sao mã không làm nội dung đúng hơn, đọc bản giải thích <a href="hd-apps-script.html">Hướng dẫn Apps Script</a>.</li>
+  </ul>
+</section>
+<div class="pager">
+  <a href="huong-dan.html"><span>Cụm hướng dẫn</span><b>18 công cụ</b></a>
+  <a href="hd-apps-script.html" style="text-align:right"><span>Bản giải thích</span><b>Vì sao làm thế</b></a>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p>Học liệu bồi dưỡng chuyên sâu AI, Hệ sinh thái Google và Năng lực số cho cán bộ quản lý, giáo viên THCS Nghệ An — đợt tháng 12/2026. Số liệu trong phiếu là ví dụ minh họa.</p></div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

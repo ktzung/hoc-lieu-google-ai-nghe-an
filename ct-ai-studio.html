@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google AI Studio · Phiếu cầm tay chỉ việc · Học liệu Google &amp; AI Nghệ An 2026</title>
+<meta name="description" content="Phiếu thao tác từng bước trên Google AI Studio cho giáo viên THCS Nghệ An: mười bước dựng một tệp HTML chạy offline cho web app mô phỏng thí nghiệm KHTN, có đoạn văn bản chép sẵn, kết quả phải thấy và bảng đối chiếu tiêu chí chấm.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Phiếu cầm tay chỉ việc · <span class="pill">Bắt buộc</span></p>
+      <h2 class="page">Google AI Studio · Một tệp HTML mô phỏng thí nghiệm chạy offline</h2>
+      <p class="lead">Làm liền mạch phiếu này, hết bước 10 bạn có một tệp HTML chứa web app mô phỏng thí nghiệm: rút mạng, đúp chuột trên máy khác vẫn chạy. Mỗi bước ghi rõ bấm gì, dán gì, phải thấy gì, không thấy thì làm gì. Đọc từ trên xuống, không nhảy bước.</p>
+    </div>
+    <div class="brand"><span class="mark">AL</span><div><strong style="font-size:14px">Học liệu Google &amp; AI</strong><p class="lead" style="font-size:13px;margin:0">Nghệ An · Đợt bồi dưỡng chuyên sâu</p></div></div>
+  </div>
+</header>
+<nav class="top"><div class="wrap"><ul>
+  <li><a href="index.html">Tổng quan</a></li>
+  <li><a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a></li>
+  <li><a href="quy-trinh-4c.html">Quy trình 4C</a></li>
+  <li><a href="cbql.html">Cán bộ quản lý</a></li>
+  <li><a href="ngu-van.html">Ngữ văn</a></li>
+  <li><a href="toan.html">Toán</a></li>
+  <li><a href="khtn.html">KHTN</a></li>
+  <li><a href="khxh.html">KHXH</a></li>
+  <li><a href="huong-dan.html">Hướng dẫn công cụ</a></li>
+  <li><a href="cau-lenh.html">Kho câu lệnh</a></li>
+  <li><a href="phieu-bai-tap.html">Phiếu bài tập</a></li>
+  <li><a href="rubrik.html">Rubrik</a></li>
+  <li><a href="can-cu.html">Căn cứ</a></li>
+</ul></div></nav>
+<main class="wrap">
+<ul class="toc">
+  <li><a href="#kich-ban">Kịch bản tổng</a></li>
+  <li><a href="#chuan-bi">Chuẩn bị 5 phút đầu</a></li>
+  <li><a href="#lam">Làm theo từng bước</a></li>
+  <li><a href="#mau">Sản phẩm mẫu đã điền</a></li>
+  <li><a href="#doi-chieu">Đối chiếu tiêu chí chấm</a></li>
+  <li><a href="#nop">Nộp thế nào</a></li>
+  <li><a href="#mo">Việc còn mở</a></li>
+</ul>
+
+<section class="band" id="kich-ban">
+  <h2>1. Kịch bản tổng</h2>
+  <p>Mười bước, khoảng 42 phút, một người làm được. Bốn việc đầu chuẩn bị nguyên liệu và tài khoản, bốn việc giữa chạy công cụ, hai việc cuối xuất tệp và thử offline.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Bước</th><th>Việc phải làm</th><th>Mốc thời gian</th><th>Xong khi</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Chép bài dạy và hai cặp giá trị đối chiếu vào nháp</td><td>4 phút</td><td>Nháp có yêu cầu cần đạt nguyên văn và hai cặp tính tay</td></tr>
+      <tr><td>2</td><td>Đăng nhập một tài khoản, đọc điều khoản, tắt tùy chọn dùng nội dung</td><td>3 phút</td><td>Góc trang hiện đúng email sẽ dùng đi tập huấn</td></tr>
+      <tr><td>3</td><td>Chuyển khung làm việc sang chế độ xây dựng ứng dụng</td><td>3 phút</td><td>Thấy cả khung mã lẫn vùng xem thử trên cùng màn hình</td></tr>
+      <tr><td>4</td><td>Ẩn danh mọi số liệu lớp trong tệp nháp</td><td>4 phút</td><td>Nháp không còn họ tên, ngày sinh, số điện thoại</td></tr>
+      <tr><td>5</td><td>Mở câu lệnh chuẩn trong kho, ghi đủ đại lượng và khoảng giá trị</td><td>3 phút</td><td>Nháp có hai đại lượng kèm khoảng giá trị hai đầu</td></tr>
+      <tr><td>6</td><td>Dán đoạn mô tả app vào ô gửi, bấm chạy</td><td>6 phút</td><td>Vùng xem thử hiện ống, thanh trượt, bảng số kèm đơn vị</td></tr>
+      <tr><td>7</td><td>Cuộn hết khung mã, tìm dòng tải tài nguyên ngoài tệp</td><td>4 phút</td><td>Một tệp duy nhất, không dòng nào nạp gì từ mạng</td></tr>
+      <tr><td>8</td><td>Dán đoạn yêu cầu sửa lỗi vào cùng cuộc trò chuyện</td><td>6 phút</td><td>Hết nhãn tiếng Anh, kéo thanh trượt là hình và số cùng đổi</td></tr>
+      <tr><td>9</td><td>Tải tệp HTML về máy, đặt tên có số phiên bản</td><td>3 phút</td><td>Tệp nằm trong thư mục 03_App, đúp chuột mở được</td></tr>
+      <tr><td>10</td><td>Rút mạng, mở trên máy Windows khác, bấm hết nút</td><td>6 phút</td><td>Chụp được hai ảnh: chạy khi ngắt mạng và số khớp tính tay</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout rule"><strong>Đọc một lần trước khi bấm</strong><p>Phiếu có đúng hai đoạn dán, nằm ở bước 6 và bước 8. Câu lệnh chuẩn của mọi app mô phỏng ở <a href="cau-lenh.html#kl-khtn-3">Kho câu lệnh</a>; phiếu chỉ mở tới đó để đối chiếu ràng buộc, không chép lại. Hai đoạn dán dưới đây là phần thao tác riêng với khung xây dựng app. Không đánh máy lại hai đoạn này: thiếu một dòng ràng buộc là tệp dễ đòi mạng khi mở ở trường.</p></div>
+</section>
+
+<section class="band" id="chuan-bi">
+  <h2>2. Chuẩn bị 5 phút đầu</h2>
+  <ul class="check">
+    <li>Chọn được một tiết KHTN sắp dạy có hiện tượng mô phỏng được, theo danh mục ở <a href="khtn.html">trang KHTN</a>.</li>
+    <li>Một tài khoản Google duy nhất, trùng tài khoản đã mở Gemini; email ghi sẵn vào <a href="phieu-bai-tap.html">phiếu bài tập</a>.</li>
+    <li>Trình duyệt Chrome hoặc Edge đã cập nhật, chưa bật đồng thời tài khoản thứ hai.</li>
+    <li>Một máy Windows khác trong phòng và một chiếc USB để thử ở bước 10.</li>
+    <li>Chưa chắc tài khoản đã bật AI Studio thì xem <a href="chuan-bi.html#mo-khoa">mục mở khóa</a>; phiếu vẫn chuẩn bị được tới bước 5 trong lúc chờ mở.</li>
+    <li>Giấy nháp và máy tính cầm tay để tính hai cặp giá trị đối chiếu ở bước 1.</li>
+  </ul>
+</section>
+
+<section class="band" id="lam">
+  <h2>3. Làm theo từng bước</h2>
+  <ol class="steps">
+    <li id="b1"><b>Bước 1 · Chép bài dạy và hai cặp giá trị đối chiếu vào nháp</b>
+      <p>Mở kế hoạch bài dạy của trường, chọn một tiết có hiện tượng mô phỏng được. Viết vào tệp nháp ba dòng: tên bài giữ nguyên như trong sổ, yêu cầu cần đạt chép nguyên văn, hiện tượng chọn mô phỏng. Dưới ba dòng ấy, tính tay hai cặp giá trị để đối chiếu, ví dụ với rơi tự do: g = 9,8 m/s² và t = 2 s cho s = 19,6 m; g = 1,6 m/s² và t = 2 s cho s = 3,2 m.</p>
+      <p class="note-src"><b>Phải thấy:</b> tệp nháp đủ ba dòng và hai cặp số bạn tự tính được bằng tay.</p>
+      <p class="note-src"><b>Không thấy thì:</b> chưa nghĩ ra hiện tượng nào có đáp số tính tay thì đổi sang bài khác trong danh mục trang KHTN. Đừng chọn hiện tượng mà chính bạn chưa kiểm được đáp số, bước 10 sẽ không có gì để đối chiếu.</p></li>
+
+    <li id="b2"><b>Bước 2 · Đăng nhập một tài khoản và tắt tùy chọn dùng nội dung cải thiện sản phẩm</b>
+      <p>Gõ địa chỉ (aistudio.google.com) vào trình duyệt, đăng nhập bằng đúng email đã ghi ở phiếu bài tập. Lần đầu vào, trang có thể hỏi chấp nhận điều khoản; đọc phần phạm vi dữ liệu rồi mới bấm đồng ý. Mở bảng cài đặt, tìm mục có chữ liên quan hoạt động hoặc dữ liệu, tắt tùy chọn cho phép dùng nội dung để cải thiện sản phẩm.</p>
+      <p class="note-src"><b>Phải thấy:</b> góc trang hiện đúng email dự định dùng; có ô mô tả để đánh chữ.</p>
+      <p class="note-src"><b>Không thấy thì:</b> trang đòi đăng nhập lặp lại thì đăng xuất hết, mở cửa sổ ẩn danh, vào lại một tài khoản. Không tìm được tùy chọn quyền riêng tư thì chưa dán gì có thông tin lớp, chỉ làm với dữ liệu đã ẩn danh ở bước 4.</p></li>
+
+    <li id="b3"><b>Bước 3 · Chuyển khung làm việc sang chế độ xây dựng ứng dụng</b>
+      <p>Ở bảng chọn chính, bấm nút có chữ tạo prompt mới. Tìm bảng chọn chuyển sang xây dựng app; tên mục đổi theo phiên bản nên đối chiếu mô tả trong <a href="hd-ai-studio.html">bản giải thích AI Studio</a> nếu không nhận ra. Chắc chắn soạn được câu mô tả và bấm được chạy, không bị quay về trang đăng nhập.</p>
+      <p class="note-src"><b>Phải thấy:</b> màn hình có khung mã và vùng xem thử, hoặc dấu hiệu hai khung này sẽ hiện sau khi gửi mô tả.</p>
+      <p class="note-src"><b>Không thấy thì:</b> chỉ có khung trò chuyện mà không tìm ra bảng chọn xây dựng app thì ghi lại hỏi Ban Tổ chức trong buổi; làm tiếp bước 4, bước 5 với dữ liệu lớp, khi nào mở được thì quay lại.</p></li>
+
+    <li id="b4"><b>Bước 4 · Ẩn danh mọi số liệu lớp trong tệp nháp</b>
+      <p>Quay lại tệp nháp, đổi mọi họ tên học sinh thành mã <code>HS01</code>, <code>HS02</code>; xóa hết ngày sinh, số điện thoại lấy từ bảng theo dõi. Giữ lại sĩ số, tên lớp, tên bài.</p>
+      <p class="note-src"><b>Phải thấy:</b> tìm từ khóa là họ tên bất kỳ trong tệp nháp đều không ra kết quả; sĩ số còn nguyên.</p>
+      <p class="note-src"><b>Không thấy thì:</b> còn tên thật ở cuối tệp thì cuộn hết chiều dài tệp rồi cắt đúng dòng đó; nháp đã dán vào khung trò chuyện thì xóa lượt trò chuyện trong lịch sử.</p></li>
+
+    <li id="b5"><b>Bước 5 · Mở câu lệnh chuẩn trong kho và ghi số của bài bạn vào nháp</b>
+      <p>Mở <a href="cau-lenh.html#kl-khtn-3">App mô phỏng một tệp HTML</a> ở cửa sổ bên, đọc đủ bốn nhóm ràng buộc: một tệp không thư viện ngoài, hiện nguyên văn phương trình và khoảng giá trị, kéo là số đổi ngay, thiếu dữ liệu thì hỏi lại. Ghi vào nháp các con số của bài bạn: tên đại lượng, đơn vị, khoảng giá trị hai đầu. Phiếu này không chép lại câu lệnh kho; hai đoạn dán ở bước 6 và bước 8 chỉ chứa phần thao tác riêng với khung xây dựng app.</p>
+      <p class="note-src"><b>Phải thấy:</b> nháp có bảng hai đại lượng kèm khoảng giá trị, sẵn sàng cho bước 6.</p>
+      <p class="note-src"><b>Không thấy thì:</b> sách giáo khoa không nêu khoảng giá trị thì lấy khoảng đủ rộng cho hai cặp đối chiếu ở bước 1 và ghi rõ đó là khoảng bạn tự chọn.</p></li>
+
+    <li id="b6"><b>Bước 6 · Dán đoạn mô tả app vào ô gửi và bấm chạy</b>
+      <p>Quay lại AI Studio, bảo đảm đang ở khung xây dựng app. Đọc hết đoạn dưới, thay [tên hiện tượng], [tên bài], [lớp] bằng số của bạn; dòng mô tả rơi tự do đổi thành đại lượng bài bạn đã ghi ở bước 5; các dòng ràng buộc chạy offline giữ nguyên từng chữ. Dán cả đoạn vào ô mô tả, bấm chạy, chờ khung mã điền đầy.</p>
+      <div class="prompt"><header><b id="b6-lenh">Đoạn dán vào ô mô tả ở khung xây dựng app</b><button class="copy" data-target="b6-noidung">Sao chép</button></header><pre id="b6-noidung">Dựng web app mô phỏng [tên hiện tượng] của tiết [tên bài], lớp [lớp], trong đúng MỘT tệp HTML: CSS và JavaScript nằm cùng tệp; không tải font, thư viện, ảnh hay bất kỳ tài nguyên nào từ mạng; rút kết nối Internet, đúp chuột vào tệp là app chạy. Màn hình gồm: thanh trượt đổi g từ 1,6 đến 24,8 mặc định 9,8; ô nhập t từ 0 đến 5 mặc định 2; viên bi rơi trong ống dọc, hình và bảng số s, v đổi ngay khi kéo, mỗi số kèm đơn vị; hộp "Giới hạn mô hình" ghi "bỏ qua lực cản của không khí". Nhãn tiếng Việt, cỡ chữ tối thiểu 16 px, không tràn ngang ở bề rộng 360 px. Thiếu hằng số hoặc khoảng giá trị thì dừng lại hỏi tôi, không tự sáng tác.</pre><p class="p-meta"><b>Căn cứ</b> Ràng buộc một tệp chạy offline bắt nguồn từ chuẩn nộp của buổi KHTN ghi ở <a href="khtn.html#muc-tieu">trang KHTN</a>; con số g, t là ví dụ rơi tự do, người dùng thay bằng đại lượng bài mình<br><b>Độ tin cậy</b> Đoạn dán do nhóm giảng viên soạn cho lớp tập huấn, chưa chạy thử trên tài khoản của thầy cô; phương trình và hằng số hiện trên app phải đối chiếu sách giáo khoa trước khi cho học sinh dùng</p></div>
+      <p class="note-src"><b>Phải thấy:</b> vùng xem thử hiện ống dọc có bi, thanh trượt g, ô nhập t, bảng số kèm đơn vị.</p>
+      <p class="note-src"><b>Không thấy thì:</b> máy hỏi lại thì trả lời đúng từng câu, đừng mô tả lại từ đầu; bấm chạy mà báo lỗi thì gửi lại nguyên đoạn một lần nữa, vẫn lỗi thì giữ khung này sang bước 8 dùng đoạn sửa.</p></li>
+
+    <li id="b7"><b>Bước 7 · Cuộn hết khung mã, tìm dòng gọi ra ngoài tệp</b>
+      <p>Mở khung mã, cuộn từ đầu đến hết tệp. Xác nhận phần kiểu chữ và phần kịch bản nằm trong cùng một tệp. Tìm mọi dòng nạp tài nguyên từ mạng (dòng chứa chữ http dẫn tới font, thư viện, ảnh) rồi ghi lại số dòng đó vào nháp.</p>
+      <p class="note-src"><b>Phải thấy:</b> một tệp duy nhất, không dòng nào nạp gì từ ngoài.</p>
+      <p class="note-src"><b>Không thấy thì:</b> còn dòng tải font hay thư viện thì chưa vội tải tệp, nhảy sang bước 8 yêu cầu gỡ; tệp bị cắt giữa chừng thì gửi đúng câu "Viết tiếp từ chỗ bị cắt", không yêu cầu viết lại từ đầu.</p></li>
+
+    <li id="b8"><b>Bước 8 · Dán đoạn yêu cầu sửa lỗi vào cùng cuộc trò chuyện</b>
+      <p>Ở đúng cuộc trò chuyện đã chạy bước 6, đừng tạo cuộc mới vì tạo mới dễ mất tệp đang tốt. Dán đoạn dưới, gửi, chờ vùng xem thử dựng lại, rồi đọc ba dòng máy khai đã sửa và so từng dòng với màn hình trước khi tin.</p>
+      <div class="prompt"><header><b id="b8-lenh">Đoạn dán sửa lỗi vào cùng cuộc trò chuyện</b><button class="copy" data-target="b8-noidung">Sao chép</button></header><pre id="b8-noidung">Kiểm tra lại tệp HTML hiện có và sửa đúng bốn điểm sau, giữ nguyên mọi phần đang chạy tốt: một, thay mọi nhãn tiếng Anh còn sót trên màn hình thành tiếng Việt; hai, gỡ mọi dòng tải font hoặc thư viện từ mạng, thay bằng chữ của hệ thống và hình vẽ trong tệp; ba, bảng số và đồ thị phải đổi ngay khi kéo thanh trượt, không chờ bấm nút cập nhật; bốn, cỡ chữ kết quả tối thiểu 20 px để học sinh cuối lớp đọc được. Sửa xong in lại toàn bộ mã trong MỘT khung để tôi tải về, cuối câu trả lời liệt kê ba dòng nêu rõ đã sửa chỗ nào.</pre><p class="p-meta"><b>Căn cứ</b> Bảng lỗi thường gặp ở <a href="hd-ai-studio.html">bản giải thích AI Studio</a>: font và thư viện ngoài làm trắng trang trên máy trường, mô tả lại từ đầu làm hỏng phần đang tốt<br><b>Độ tin cậy</b> Đoạn dán do nhóm giảng viên soạn, chưa chạy thử trên tài khoản của thầy cô; máy khai đã sửa chưa chắc đã sửa, phải mở xem thử kiểm từng điểm một</p></div>
+      <p class="note-src"><b>Phải thấy:</b> xem thử đổi ngay sau khi gửi; hết chữ tiếng Anh; kéo thanh trượt g thì hình và bảng số cùng đổi.</p>
+      <p class="note-src"><b>Không thấy thì:</b> sửa chỗ này hỏng chỗ kia thì gửi lại chỉ một yêu cầu duy nhất, kèm dòng "các phần khác giữ nguyên"; mỗi lần sửa một việc, bản nào khá thì tải ngay về tên <code>App trung gian v2.html</code> để giữ.</p></li>
+
+    <li id="b9"><b>Bước 9 · Tải tệp HTML về máy và đặt tên có số phiên bản</b>
+      <p>Tìm nút tải về hoặc lưu tệp cạnh khung mã, lưu vào thư mục <code>03_App</code> trong <code>BUOI-KHTN</code> theo cấu trúc nộp của <a href="khtn.html#thong-tin">buổi KHTN</a>, tên theo khuôn ở mục 6 phiếu này, đuôi <code>.html</code>. Chép tệp sang USB ngay; liên kết trong công cụ chỉ là bản tạm, phụ thuộc tài khoản.</p>
+      <p class="note-src"><b>Phải thấy:</b> tệp nằm trên máy, đúp chuột mở được, tên đọc được trên Windows.</p>
+      <p class="note-src"><b>Không thấy thì:</b> không có nút tải thì mở khung mã, chọn hết, dán vào tệp văn bản trên máy rồi tự đổi đuôi thành .html; tệp tải về mang đuôi .txt thì đổi lại tên.</p></li>
+
+    <li id="b10"><b>Bước 10 · Rút mạng, mở trên máy Windows khác và bấm hết nút</b>
+      <p>Chép tệp ra USB, cắm vào một máy Windows khác của trường; trên máy đó ngắt mạng rồi đúp chuột vào tệp. Kéo thanh trượt g về hai biên, bấm hết nút, so số trên màn hình với hai cặp tính tay ở bước 1; thu cửa sổ còn khoảng 360 px. Chụp hai ảnh: ảnh app chạy khi ngắt mạng và ảnh bảng số khớp kết quả tính tay.</p>
+      <p class="note-src"><b>Phải thấy:</b> không mạng mà app vẫn hiện đủ hình và số; hai cặp số khớp tính tay; không tràn ngang.</p>
+      <p class="note-src"><b>Không thấy thì:</b> trắng trang thì tệp còn gọi tài nguyên ngoài, về lại bước 8 gỡ nốt dòng bị sót; số lệch tính tay thì ghi rõ chỗ lệch vào phiếu, coi bản đó chưa dùng được, quay lại bước 6 với số đã sửa.</p></li>
+  </ol>
+</section>
+
+<section class="band" id="mau">
+  <h2>4. Sản phẩm mẫu đã điền</h2>
+  <p>Đây là đúng thứ bạn phải có ở cuối bước 10: một tệp HTML mở bằng đúp chuột chứa web app mô phỏng, kèm hai ảnh thử mạng. <b>Toàn bộ số liệu dưới đây là ví dụ minh họa</b>, không phải số của trường nào; hãy thay bằng số bài bạn ở bước 6.</p>
+  <div class="card">
+    <span class="kicker">KHTN 8 · Tiết 12 · Sự rơi tự do · mô hình bỏ qua lực cản · ví dụ minh họa</span>
+    <div class="table-scroll"><table>
+      <thead><tr><th>Phần tử trên màn hình app</th><th>Giá trị hoặc khoảng (ví dụ)</th><th>Đơn vị</th><th>Đối chiếu tính tay</th></tr></thead>
+      <tbody>
+        <tr><td>Thanh trượt g</td><td>1,6 đến 24,8, mặc định 9,8</td><td>m/s²</td><td>kéo về hai biên khi thử</td></tr>
+        <tr><td>Ô nhập t</td><td>0 đến 5, mặc định 2</td><td>s</td><td>thử t = 2 và t = 4</td></tr>
+        <tr><td>Kết quả s</td><td>19,6 ở mặc định; 78,4 khi t = 4</td><td>m</td><td>0,5 × 9,8 × 2² = 19,6</td></tr>
+        <tr><td>Kết quả v</td><td>19,6 ở mặc định</td><td>m/s</td><td>9,8 × 2 = 19,6</td></tr>
+        <tr><td>Hộp "Giới hạn mô hình"</td><td>Bỏ qua lực cản của không khí</td><td>chữ</td><td>đọc to một lần trước khi cho học sinh kéo</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note-src"><b>Tên tệp xuất ra:</b> <code>KHTN 8 — Tiet 12 — App mo phong — v1 — 11-12-2026.html</code>, nằm trong thư mục 03_App của buổi nộp và một bản trong USB.</p>
+    <p class="note-src"><b>Cách thử khi rút mạng:</b> cắm USB vào máy Windows khác, ngắt WiFi, đúp chuột vào tệp; kéo thanh trượt g về hai biên 1,6 và 24,8, bấm hết nút; app phải hiện đủ hình và số, không trắng trang, không ô chờ tải; thu cửa sổ còn khoảng 360 px mà không tràn ngang.</p>
+    <p class="note-src">Số ví dụ do nhóm giảng viên đặt ra; cặp t = 4 cho s = 78,4 tính theo cùng công thức. Bài Hóa hoặc Sinh thì thay đại lượng, khoảng giá trị và hộp giới hạn bằng nội dung bài mình.</p>
+  </div>
+</section>
+
+<section class="band" id="doi-chieu">
+  <h2>5. Đối chiếu tiêu chí chấm</h2>
+  <p>Bảng dưới nối từng bước với <a href="rubrik.html#tieu-chi-chung">tiêu chí chung</a> trong rubrik. Ô "Đã làm" để trống cho thầy cô tick khi in ra giấy.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Bước</th><th>Tiêu chí chấm tương ứng</th><th>Bỏ bước này thì rơi xuống mức</th><th>Đã làm</th></tr></thead>
+    <tbody>
+      <tr><td>1, 6</td><td>Gắn yêu cầu cần đạt thật</td><td>Chưa đạt — thay tên bài khác, app vẫn dùng được</td><td></td></tr>
+      <tr><td>4, 5</td><td>Dữ liệu của lớp, trường mình</td><td>Cần sửa — trộn số của lớp với hằng số máy tự đặt</td><td></td></tr>
+      <tr><td>7, 10</td><td>Kiểm chứng nguồn và số liệu</td><td>Chưa đạt — số trên app không truy về sách giáo khoa hay phép tính tay</td><td></td></tr>
+      <tr><td>8, 9</td><td>Dấu vết người dùng sửa bản AI</td><td>Chưa đạt — nộp nguyên bản máy tạo ra từ lần chạy đầu</td><td></td></tr>
+      <tr><td>2, 4</td><td>An toàn dữ liệu cá nhân</td><td>Cần sửa — còn tên thật trong dữ liệu dán vào công cụ</td><td></td></tr>
+      <tr><td>9, 10</td><td>Mở được trên máy người khác</td><td>Cần sửa — tệp chỉ chạy trong vùng xem thử của công cụ</td><td></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="band" id="nop">
+  <h2>6. Nộp thế nào</h2>
+  <ol class="steps">
+    <li><b>Đặt tên tệp theo khuôn</b><p>Khuôn: <code>KHTN [lop] — Tiet [so tiet] — App mo phong — v[so ban] — [ngay].html</code>. Ví dụ <code>KHTN 8 — Tiet 12 — App mo phong — v1 — 11-12-2026.html</code>. Tên không dấu, đọc được trên Windows; bản sửa sau tăng số phiên bản, giữ lại cả bản cũ để đối chiếu.</p></li>
+    <li><b>Chụp hai ảnh minh chứng</b><p>Một ảnh app chạy trên máy đã ngắt mạng, một ảnh bảng số khớp hai cặp tính tay ở bước 1. Đặt tên ảnh theo tệp, thêm hậu tố <code>offline</code> và <code>doi-chieu</code>.</p></li>
+    <li><b>Ghi vào phiếu bài tập</b><p>Ghi tên tệp, tên lớp, số phiên bản và một dòng nêu rõ bạn đã yêu cầu máy sửa những gì vào <a href="phieu-bai-tap.html">phiếu bài tập</a>. Không dán kèm danh sách học sinh, không nộp đường dẫn chỉ mở được trong tài khoản của bạn.</p></li>
+    <li><b>Nộp đúng chỗ</b><p>Chép tệp HTML vào thư mục 03_App của buổi KHTN trong không gian nộp của đợt tập huấn, theo cách nộp ghi ở <a href="khtn.html#thong-tin">trang KHTN</a>; giữ một bản trong USB phòng mất mạng.</p></li>
+  </ol>
+</section>
+
+<section class="band" id="mo">
+  <h2>7. Việc còn mở</h2>
+  <ul class="check">
+    <li>Tên nút và bảng chọn của AI Studio đổi theo phiên bản; tìm không ra mục xây dựng app thì hỏi Ban Tổ chức trước buổi, đừng bấm vào mục có dấu hiệu tính phí.</li>
+    <li>Theo <a href="chuan-bi.html#mo-khoa">trang Chuẩn bị</a>, AI Studio miễn phí và tốc độ cao; hạn mức nào hiện trên tài khoản của mình thì tự kiểm tra. Nếu đơn vị dùng gói trả phí, mọi con số giá nêu trong tài liệu chỉ là mức tham khảo, phải xem lại trên chính tài khoản trước khi trả tiền.</li>
+    <li>Tài khoản do trường quản lý thì mọi tệp tạo ra nằm trong không gian lưu trữ của đơn vị; việc chia app rộng ra toàn trường cần hiệu trưởng hoặc người có thẩm quyền duyệt trước.</li>
+    <li>Tệp HTML ở phiếu này là đầu vào cho chặng nhúng slide; chèn vào bản sao bài giảng theo <a href="hd-slides.html">bản giải thích Slides</a>, không sửa trực tiếp bài đang dạy.</li>
+    <li>Muốn hiểu vì sao mỗi bước làm như vậy, đọc bản giải thích <a href="hd-ai-studio.html">Hướng dẫn Google AI Studio</a>.</li>
+  </ul>
+</section>
+
+<div class="pager">
+  <a href="huong-dan.html"><span>Cụm hướng dẫn</span><b>18 công cụ</b></a>
+  <a href="hd-ai-studio.html" style="text-align:right"><span>Bản giải thích</span><b>Vì sao làm thế</b></a>
+</div>
+</main>
+
+<footer class="site"><div class="wrap"><p>Học liệu bồi dưỡng chuyên sâu AI, Hệ sinh thái Google và Năng lực số cho cán bộ quản lý, giáo viên THCS Nghệ An — đợt tháng 12/2026. Số liệu trong phiếu là ví dụ minh họa.</p></div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

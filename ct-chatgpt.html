@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChatGPT · Phiếu cầm tay chỉ việc · Học liệu Google &amp; AI Nghệ An 2026</title>
+<meta name="description" content="Phiếu thao tác từng bước trên ChatGPT cho giáo viên Toán THCS Nghệ An: mười một bước lấy bộ mã LaTeX biên dịch được trên máy mình kèm bản phản biện liệt kê giả định, có bước biên dịch thật, bước xử lý khi báo lỗi và quy tắc không nạp dữ liệu học sinh.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Phiếu cầm tay chỉ việc · <span class="pill grey">Bổ trợ</span></p>
+      <h2 class="page">ChatGPT · Bộ mã LaTeX biên dịch được và bản phản biện có ghi giả định</h2>
+      <p class="lead">Làm liền mạch phiếu này, hết bước 11 bạn có ba tệp trên máy: một tệp <code>.tex</code> đã tự biên dịch sạch lỗi ở máy của bạn, một bản PDF in vừa khổ A4, và một bản phản biện mà máy phải liệt kê mọi giả định nó tự suy ra trước khi nhận xét. ChatGPT nằm ngoài hệ sinh thái Google nên phải đọc điều khoản quyền riêng tư và tắt tùy chọn dùng nội dung để cải thiện sản phẩm trước khi dán. Không nạp dữ liệu cá nhân của học sinh.</p>
+    </div>
+    <div class="brand"><span class="mark">CT</span><div><strong style="font-size:14px">Học liệu Google &amp; AI</strong><p class="lead" style="font-size:13px;margin:0">Nghệ An · Đợt bồi dưỡng chuyên sâu</p></div></div>
+  </div>
+</header>
+<nav class="top"><div class="wrap"><ul>
+  <li><a href="index.html">Tổng quan</a></li>
+  <li><a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a></li>
+  <li><a href="quy-trinh-4c.html">Quy trình 4C</a></li>
+  <li><a href="cbql.html">Cán bộ quản lý</a></li>
+  <li><a href="ngu-van.html">Ngữ văn</a></li>
+  <li><a href="toan.html">Toán</a></li>
+  <li><a href="khtn.html">KHTN</a></li>
+  <li><a href="khxh.html">KHXH</a></li>
+  <li><a href="huong-dan.html">Hướng dẫn công cụ</a></li>
+  <li><a href="cau-lenh.html">Kho câu lệnh</a></li>
+  <li><a href="phieu-bai-tap.html">Phiếu bài tập</a></li>
+  <li><a href="rubrik.html">Rubrik</a></li>
+  <li><a href="can-cu.html">Căn cứ</a></li>
+</ul></div></nav>
+<main class="wrap">
+<ul class="toc">
+  <li><a href="#kich-ban">Kịch bản tổng</a></li>
+  <li><a href="#chuan-bi">Chuẩn bị 5 phút đầu</a></li>
+  <li><a href="#lam">Làm theo từng bước</a></li>
+  <li><a href="#mau">Sản phẩm mẫu đã điền</a></li>
+  <li><a href="#doi-chieu">Đối chiếu tiêu chí chấm</a></li>
+  <li><a href="#nop">Nộp thế nào</a></li>
+  <li><a href="#mo">Việc còn mở</a></li>
+</ul>
+
+<section class="band" id="kich-ban">
+  <h2>1. Kịch bản tổng</h2>
+  <p>Mười một bước, khoảng 90 phút, một người làm được. Ba việc đầu dựng hiện trường và làm sạch đầu vào, bốn việc giữa lấy mã và biên dịch thật, bốn việc cuối phản biện, sửa và gói hồ sơ. Mã do máy viết chỉ là bản nháp cho tới khi chính bạn biên dịch ra PDF trên máy mình.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Bước</th><th>Việc phải làm</th><th>Mốc thời gian</th><th>Xong khi</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Chọn một đề thật của trường và mở tệp ghi hồ sơ giải trình</td><td>5 phút</td><td>Tệp hồ sơ có ba dòng: tên đề, lớp, số tiết đã dạy</td></tr>
+      <tr><td>2</td><td>Đăng nhập, đọc điều khoản quyền riêng tư, tắt tùy chọn dùng nội dung để cải thiện sản phẩm</td><td>5 phút</td><td>Thấy trạng thái tắt, email hiện đúng email dùng cho khoá</td></tr>
+      <tr><td>3</td><td>Làm sạch đầu vào: đổi tên học sinh thành mã, xóa header và footer, cất bảng điểm</td><td>6 phút</td><td>Bản dán không còn tên thật, ngày sinh, xếp loại</td></tr>
+      <tr><td>4</td><td>Dán đặc tả đề LaTeX, điền ô vuông bằng số của lớp</td><td>7 phút</td><td>Đặc tả đủ số câu, thang điểm, danh mục môi trường và gói</td></tr>
+      <tr><td>5</td><td>Nhận mã, chép thành tệp <code>.tex</code>, lưu vào thư mục của buổi</td><td>6 phút</td><td>Tệp tồn tại trên máy, dài hơn 40 dòng, chưa có dòng nào bỏ trống</td></tr>
+      <tr><td>6</td><td>Biên dịch ở máy mình bằng TeX Live hoặc một trình soạn trực tuyến</td><td>10 phút</td><td>Có bản PDF mở được, số trang in ra đếm được</td></tr>
+      <tr><td>7</td><td>Xử lý khi báo lỗi: dán nguyên văn dòng lỗi đầu tiên, yêu cầu sửa đúng chỗ đó</td><td>12 phút</td><td>Vòng cuối biên dịch sạch, không còn dòng báo lỗi</td></tr>
+      <tr><td>8</td><td>Dán đoạn yêu cầu phản biện buộc liệt kê giả định</td><td>7 phút</td><td>Bản trả lời có mục "Giả định của tôi" với mỗi giả định một dòng</td></tr>
+      <tr><td>9</td><td>Gạn bản phản biện: xóa giả định suy diễn, chỉ giữ nhận xét có dẫn chứng trong đề</td><td>10 phút</td><td>Mỗi nhận xét còn lại chỉ đúng một số câu</td></tr>
+      <tr><td>10</td><td>Sửa đề theo nhận xét, đối chiếu bảng tọa độ và đo lại hình trên bản in thử</td><td>12 phút</td><td>Hình khớp số liệu đề, không lệch tỉ lệ trên bản in A4</td></tr>
+      <tr><td>11</td><td>Chốt hồ sơ giải trình và đóng gói ba tệp</td><td>8 phút</td><td>Ba tệp cùng tên, sáu dòng ở mục 5 tick hết hoặc có lý do</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout rule"><strong>Đọc một lần trước khi bấm</strong><p>Phiếu dùng hai đoạn dán riêng của công cụ, nằm ở bước 4 và bước 8: một đặc tả bản in, một yêu cầu phản biện. Khuôn chuẩn cho cả phần hình học động đã có sẵn ở <a href="cau-lenh.html#kl-toan-3">Mã LaTeX cho đề và trang hình học động</a>, bấm Sao chép trên trang kho, đừng chép lại từ phiếu này.</p></div>
+</section>
+
+<section class="band" id="chuan-bi">
+  <h2>2. Chuẩn bị 5 phút đầu</h2>
+  <ul class="check">
+    <li>Một máy có trình biên dịch LaTeX: TeX Live đã cài, hoặc một trình soạn LaTeX trực tuyến vào được từ nơi làm việc. Chưa có trình biên dịch thì làm tới bước 5 rồi dừng, vì mã chưa dịch chỉ là bản nháp.</li>
+    <li>Một tài khoản ChatGPT tự đăng ký; chưa dùng email trường cho công cụ ngoài khi nhà trường chưa cho phép, và ghi email sẽ dùng vào <a href="phieu-bai-tap.html">phiếu bài tập</a>. Đọc điều khoản quyền riêng tư bằng chính tài khoản định dùng, làm theo <a href="chuan-bi.html#antoan">quy tắc an toàn dữ liệu</a> trước khi dán bất kỳ tài liệu nào.</li>
+    <li>Nguyên liệu thật của lớp: một đề kiểm tra trường đang dùng, bảng phân phối chương trình của tổ, yêu cầu cần đạt chép nguyên văn. Xem <a href="toan.html#thuc-hanh">bước sinh mã ở trang Toán</a> để nắm thứ tự việc.</li>
+    <li>Được phép nạp: đề thi, bản nháp đã ẩn danh, đoạn văn tự soạn. Không nạp: danh sách học sinh, bảng điểm, bài làm có tên học sinh, ảnh, hồ sơ kỷ luật.</li>
+    <li>Thư mục chứa sản phẩm theo <a href="toan.html#chuan-bi">khuôn trang Toán</a>, trong đó <code>04_LaTeX</code> là nơi đặt tệp <code>.tex</code> và PDF.</li>
+  </ul>
+</section>
+
+<section class="band" id="lam">
+  <h2>3. Làm theo từng bước</h2>
+  <ol class="steps">
+    <li id="b1"><b>Bước 1 · Chọn đề thật và mở tệp hồ sơ giải trình</b>
+      <p>Mở bảng phân phối chương trình của tổ, chọn một đề kiểm tra trường đang dùng. Tạo một tệp văn bản tên <code>hoso-laTeX</code>, ghi ba dòng đầu: tên đề, lớp, số tiết đã dạy của chương. Ghi tiếp nguyên văn yêu cầu cần đạt của chương.</p>
+      <p class="note-src"><b>Phải thấy:</b> ba dòng đầu và phần yêu cầu cần đạt chép nguyên văn, không dòng nào bạn tự đặt tên lại.</p>
+      <p class="note-src"><b>Không thấy thì:</b> chưa mở được sổ của tổ thì dừng phiếu này, chờ bản phân phối chương trình. Đừng để máy tự chọn đề, rubrik chấm tiêu chí "gắn yêu cầu cần đạt thật" ở mức chưa đạt.</p></li>
+    <li id="b2"><b>Bước 2 · Đăng nhập, đọc điều khoản, tắt tùy chọn dùng nội dung cải thiện sản phẩm</b>
+      <p>Gõ địa chỉ (chatgpt.com) vào Chrome hoặc Edge đã cập nhật, đăng nhập bằng tài khoản đã chọn. Mở bảng chọn tài khoản, đọc mục có chữ liên quan tới quyền riêng tư. Tìm mục có chữ dữ liệu hoặc cải thiện sản phẩm, tắt nếu đang bật. Tìm theo chữ trên màn hình, không theo vị trí, vì tên mục đổi theo phiên bản.</p>
+      <p class="note-src"><b>Phải thấy:</b> trạng thái tùy chọn ở mức tắt; email góc trang đúng email đã ghi ở bước chuẩn bị; chưa dán gì vào ô hỏi.</p>
+      <p class="note-src"><b>Không thấy thì:</b> không tìm được tùy chọn thì chỉ dán văn bản do chính bạn soạn, chưa nạp đề của trường, và ghi câu hỏi này vào mục 7 để hỏi ở buổi tập huấn.</p></li>
+    <li id="b3"><b>Bước 3 · Làm sạch đầu vào trước khi dán</b>
+      <p>Trên bản đề chép ra, đổi mọi họ tên học sinh thành mã <code>HS01</code>, <code>HS02</code>. Xóa header, footer và tên tệp nguồn có chứa họ tên. Cất bảng điểm sang nơi khác, không dán kèm. Tìm lại họ tên trong đoạn văn sắp dán lần cuối.</p>
+      <p class="note-src"><b>Phải thấy:</b> đoạn sắp dán chỉ còn mã và số; tìm từ khóa là họ tên bất kỳ đều không ra kết quả.</p>
+      <p class="note-src"><b>Không thấy thì:</b> cuộn hết đoạn tìm lần nữa rồi xóa; nếu đã lỡ dán thì xóa cả cuộc trò chuyện trong lịch sử tài khoản, đừng dùng lại cuộc trò chuyện đó cho đề khác.</p></li>
+    <li id="b4"><b>Bước 4 · Dán đặc tả đề LaTeX</b>
+      <p>Dán đoạn dưới đây vào ô hỏi của cuộc trò chuyện mới, thay các ô vuông bằng số thật của lớp bạn ở bước 1. Gửi một lần duy nhất, không cắt thành nhiều lượt.</p>
+      <div class="prompt"><header><b id="b4-lenh">Đoạn dán vào ô hỏi: đặc tả bản in đề</b><button class="copy" data-target="b4-noidung">Sao chép</button></header><pre id="b4-noidung">VIẾT ĐẶC TẢ THÀNH MỘT TỆP .tex HOÀN CHỈNH · trả về trong một khối mã duy nhất, không kèm giải thích ngoài mã, không tóm tắt lại đề.
+ĐỀ: [kiểm tra giữa kì Đại số 8], thời gian làm bài [45] phút, [12] câu, mã đề [M01], lớp [8A]; thang điểm: 8 câu trắc nghiệm mỗi câu 0,5 điểm, C9 và C10 mỗi câu 1,5 điểm, C11 hai điểm, C12 một điểm, tổng in rõ là 10,0 điểm ngay dưới đầu đề.
+MÔI TRƯỜNG BẮT BUỘC DÙNG: document, center cho đầu đề, quote cho dòng ghi chú làm bài, enumerate cho câu tự luận, multicols hai cột cho bốn lựa chọn A B C D, tabular cho bảng ma trận đề, figure kèm tikzpicture cho hình. Mỗi môi trường mở và đóng đúng một cặp. Ngoài danh sách này thì không dùng môi trường nào khác.
+GÓI ĐƯỢC PHÉP: inputenc, fontenc bảng mã T5, babel tiếng Việt, geometry, amsmath, amssymb, graphicx, xcolor, array, enumitem, multicol, tikz. Thiếu gói thì để một dòng chú thích ở đúng chỗ thiếu, không tự thêm gói lạ.
+KHỔ VÀ ĐẦU TRANG: a4paper, cỡ chữ 12pt, lề trên và dưới 2 cm, lề trái 3 cm, lề phải 2 cm, font có dấu tiếng Việt; đầu trang ghi tên trường, tên đề, lớp, mã đề, thời gian, dòng "Học sinh không được sử dụng tài liệu".
+HÌNH: tam giác ABC vuông tại A với AB bằng 6, AC bằng 8, M là trung điểm của BC. Vẽ theo tọa độ A(0;0), B(6;0), C(0;8), M(3;4), tỉ lệ một đơn vị bằng 1 cm. Nhãn điểm đặt ngoài hình, không chồng nét vẽ, không tràn lề. Ngay dưới hình là bảng bốn dòng liệt kê đúng bốn cặp tọa độ đó.
+ĐÁP ÁN VÀ LỆNH DỊCH: xuống trang riêng, mỗi câu một dòng gồm đáp án và lời giải không quá 3 dòng; dòng đầu của tệp là chú thích nêu lệnh dịch chạy trên TeX Live cơ bản. Không tự chọn số khi dữ liệu thiếu, hỏi lại tôi trước.</pre><p class="p-meta"><b>Căn cứ</b> Đặc tả do nhóm giảng viên soạn cho phần hồ sơ in của sản phẩm Toán, khớp khung <a href="cau-lenh.html#kl-toan-3">Mã LaTeX cho đề và trang hình học động</a>; khổ A4 và lề theo yêu cầu in của máy trường.<br><b>Độ tin cậy</b> Đoạn dán và danh mục gói do nhóm soạn, chưa chạy thử trên tài khoản của thầy cô; bản dịch thật ở bước 6 mới là bằng chứng tệp dùng được.</p></div>
+      <p class="note-src"><b>Phải thấy:</b> trong ô hỏi không còn cặp ngoặc vuông nào chưa điền; máy trả lời bằng một khối mã duy nhất bắt đầu bằng dòng khai báo lớp tài liệu.</p>
+      <p class="note-src"><b>Không thấy thì:</b> máy hỏi lại vì thiếu dữ liệu thì trả lời đúng dữ liệu đó, đừng cho nó tự chọn số. Máy trả lời văn xuôi lẫn mã thì gửi một câu: "Chỉ trả về khối mã, không thêm đoạn nào khác."</p></li>
+    <li id="b5"><b>Bước 5 · Chép mã thành tệp và lưu đúng chỗ</b>
+      <p>Chép nguyên khối mã sang một tệp văn bản mới, lưu với tên <code>Dai-so-8-giua-ky-M01.tex</code> trong thư mục <code>04_LaTeX</code>. Mở tệp bằng trình soạn xem thử, đếm số dòng. Muốn làm thêm trang hình học động thì mở <a href="cau-lenh.html#kl-toan-3">kho câu lệnh</a>, bấm Sao chép trên trang đó, dán vào một cuộc trò chuyện riêng.</p>
+      <p class="note-src"><b>Phải thấy:</b> tệp tồn tại trên máy, đuôi <code>.tex</code>, phần đầu và phần cuối khớp khối mã, không có dòng nào bị cắt.</p>
+      <p class="note-src"><b>Không thấy thì:</b> sao chép bị thiếu đoạn cuối thì gửi tiếp "Viết tiếp từ dòng đang dừng", đừng bắt viết lại cả tệp vì bản mới sẽ đổi số câu.</p></li>
+    <li id="b6"><b>Bước 6 · Biên dịch ở máy mình</b>
+      <p>Mở TeX Live hoặc trình soạn LaTeX trực tuyến đã chuẩn bị. Dán nguyên tệp, chạy lệnh dịch nêu ở dòng đầu. Mở bản PDF, đếm số trang và đối chiếu với số câu trong đề. Ghi dòng cuối cùng của bảng log vào tệp <code>hoso-laTeX</code>.</p>
+      <p class="note-src"><b>Phải thấy:</b> trình dịch báo hoàn tất không kèm dòng lỗi, bản PDF mở được, đủ 12 câu, hình vẽ hiện ra, đáp án nằm ở trang riêng.</p>
+      <p class="note-src"><b>Không thấy thì:</b> không cài được TeX Live trên máy trường thì nhờ tổ phụ trách thiết bị, hoặc dịch ở máy cá nhân rồi sao PDF và tệp <code>.tex</code> ra USB. Chuyển sang bước 7 khi có dòng báo lỗi.</p></li>
+    <li id="b7"><b>Bước 7 · Xử lý khi bản LaTeX báo lỗi</b>
+      <p>Đọc dòng báo lỗi đầu tiên trong bảng log, chép nguyên văn cả dòng kèm tên tệp và số dòng nó trỏ tới. Dán vào cuộc trò chuyện đang chứa mã, gửi kèm một câu duy nhất: "Sửa đúng chỗ này, trả lại nguyên tệp hoàn chỉnh, không đổi nội dung câu nào khác." Biên dịch lại. Lặp lại từng vòng cho tới khi sạch lỗi, mỗi vòng ghi một dòng vào <code>hoso-laTeX</code>.</p>
+      <p class="note-src"><b>Phải thấy:</b> sau mỗi vòng số dòng báo lỗi giảm; vòng cuối biên dịch ra PDF; tên tệp và số dòng máy sửa khớp nhau.</p>
+      <p class="note-src"><b>Không thấy thì:</b> máy chữa lỗi bằng cách bỏ hẳn gói thì yêu cầu đưa gói về và đổi cú pháp chỗ khác, vì bỏ gói thường làm mất dấu tiếng Việt. Máy sửa lan man sang câu khác thì dán lại bản bạn đã lưu ở bước 5 và chạy lại một vòng.</p></li>
+    <li id="b8"><b>Bước 8 · Dán đoạn yêu cầu phản biện buộc liệt kê giả định</b>
+      <p>Ở cuộc trò chuyện khác, dán lại bản đề đã ẩn danh ở bước 3, rồi gửi tiếp đoạn dưới đây. Giữ nguyên dòng buộc liệt kê giả định, đây là dòng tạo ra phần nộp được chấm.</p>
+      <div class="prompt"><header><b id="b8-lenh">Đoạn dán sau khi đã dán lại đề</b><button class="copy" data-target="b8-noidung">Sao chép</button></header><pre id="b8-noidung">PHẢN BIỆN BẢN IN ĐỀ · bạn là tổ trưởng chuyên môn Toán. Không khen, không tóm tắt lại đề, không sửa hộ khi tôi chưa yêu cầu.
+TRƯỚC HẾT, mục "Giả định của tôi": liệt kê mọi điều bạn phải tự hiểu vì đề không ghi. Mỗi giả định đúng một dòng. Cuối mỗi dòng ghi "suy ra từ câu C[số câu]" hoặc ghi "đề không nói". Không gộp hai giả định vào một dòng. Không bỏ mục này, kể cả khi bạn cho rằng không có giả định nào.
+SAU ĐÓ, bảng cho từng câu từ C1 đến C12, bốn cột: số câu, điểm đã ghi trong đề, điểm suy ra từ ma trận, độ dài lời giải dự kiến; dòng nào hai cột điểm lệch nhau thì ghi chữ "lệch" kèm lý do. Phần ĐIỂM YẾU: mỗi điểm yếu trích nguyên văn một dòng trong đề làm dẫn chứng, nêu đúng số câu, nêu cách sửa trong một câu; bỏ mọi nhận xét chung mà thay đề khác vẫn đọc được.
+DANH MỤC SOÁT, trả lời từng dòng: dữ kiện có đủ để dựng hình không; hai phương án nào trùng giá trị; câu nào thiếu điều kiện của ẩn; đơn vị đã khai chưa; hình có đủ nhãn điểm chưa; đáp án có khớp lời giải không; tổng điểm có bằng 10,0 không. CUỐI CÙNG, mục "Câu cần người kiểm lại": liệt kê số câu bạn không tự chắc kèm lý do; nếu không có thì ghi đúng chữ "không có".</pre><p class="p-meta"><b>Căn cứ</b> Yêu cầu phản biện theo vai trò và bắt buộc khai giả định do nhóm soạn, lấy từ mục quy trình tới sản phẩm của <a href="hd-chatgpt.html">bản giải thích ChatGPT</a>; thang điểm và số câu lấy từ đặc tả ở bước 4.<br><b>Độ tin cậy</b> Đoạn dán do nhóm giảng viên soạn cho lớp tập huấn, chưa chạy thử trên tài khoản của thầy cô; mọi nhận xét của máy phải có người đối chiếu lại với đề gốc ở bước 9.</p></div>
+      <p class="note-src"><b>Phải thấy:</b> mục "Giả định của tôi" đứng trước phần nhận xét, mỗi giả định một dòng và có một trong hai nhãn cuối dòng.</p>
+      <p class="note-src"><b>Không thấy thì:</b> máy nhảy thẳng vào nhận xét thì gửi đúng một câu: "Liệt kê giả định trước, rồi mới phản biện." Máy chèn nhận xét vào giữa bảng giả định thì yêu cầu trình bày lại đúng thứ tự hai mục.</p></li>
+    <li id="b9"><b>Bước 9 · Gạn bản phản biện</b>
+      <p>Đọc từng giả định và tự hỏi: đề của tôi có dòng nào nói điều này không. Xóa mọi giả định không có trong đề và không cần thiết. Với mỗi điểm yếu, mở đề gốc, dò đúng dòng dẫn chứng; không tìm thấy thì xóa nhận xét đó. Giữ lại nguyên văn những gì bạn xóa vào tệp <code>hoso-laTeX</code> kèm một chữ "xóa" và lý do.</p>
+      <p class="note-src"><b>Phải thấy:</b> bản phản biện còn lại mà mỗi nhận xét chỉ đúng một số câu, mỗi nhận xét có một dòng dẫn chứng đọc lại được trong đề.</p>
+      <p class="note-src"><b>Không thấy thì:</b> máy đưa ra dẫn chứng không có trong đề thì xóa cả nhận xét, đừng giữ lại kèm ghi chú, vì rubrik chấm "nguồn bịa" ở mức thấp nhất.</p></li>
+    <li id="b10"><b>Bước 10 · Sửa đề, đối chiếu hình và in thử</b>
+      <p>Theo bảng giả định đã gạn, bổ sung vào đề những điều đề còn thiếu. Yêu cầu máy sửa đúng số câu bị nêu, không viết lại cả tệp. Chép bảng tọa độ từ mã sang, tính lại độ dài BC và AM bằng tay: với A(0;0), B(6;0), C(0;8) thì BC bằng 10 và AM bằng 5. In thử bản PDF ra A4, đo lại hình bằng thước.</p>
+      <p class="note-src"><b>Phải thấy:</b> số đo trên bản in khớp số đo tính tay; nhãn điểm không chồng nét; đề sau sửa khớp từng câu với bản <code>.tex</code>.</p>
+      <p class="note-src"><b>Không thấy thì:</b> hình lệch tỉ lệ thì sửa lại tọa độ trong mã rồi dịch lại, không kéo lệch hình bằng mắt. Bảng tọa độ thiếu thì yêu cầu bổ sung đúng bảng đó, giữ nguyên phần còn lại.</p></li>
+    <li id="b11"><b>Bước 11 · Chốt hồ sơ giải trình và đóng gói</b>
+      <p>Ghi vào <code>hoso-laTeX</code>: đặc tả đã dán ở bước 4, nguyên văn từng dòng báo lỗi và từng vòng sửa ở bước 7, đoạn phản biện ở bước 8, danh sách giả định đã duyệt ở bước 9. Tìm lại họ tên một lần cuối trong ba tệp. Mở lại bảng ở mục 5 và tick từng dòng.</p>
+      <p class="note-src"><b>Phải thấy:</b> ba tệp cùng mang tên đề: <code>.tex</code>, bản PDF, bản phản biện; tệp hồ sơ đọc lại được toàn bộ vòng đã làm.</p>
+      <p class="note-src"><b>Không thấy thì:</b> chưa dịch được thì nộp bản <code>.tex</code> kèm dòng ghi rõ "chưa dịch được vì máy trường chưa có trình biên dịch", đừng nộp ảnh chụp màn hình thay bản PDF.</p></li>
+  </ol>
+</section>
+
+<section class="band" id="mau">
+  <h2>4. Sản phẩm mẫu đã điền</h2>
+  <p>Đây là đúng thứ bạn phải có ở cuối bước 11, dưới dạng ba tệp và một bảng. <b>Toàn bộ số liệu, tên tệp, tọa độ và ngày dưới đây là ví dụ minh họa</b> do nhóm giảng viên tự đặt, không phải số của trường nào; hãy thay bằng số của lớp bạn ở bước 4.</p>
+  <div class="card">
+    <span class="kicker">Đại số 8 · Kiểm tra giữa kì · 45 phút · sĩ số 36 · mã đề M01 · lớp chưa có số liệu thật · ví dụ minh họa</span><h3>Tệp <code>Dai-so-8-giua-ky-M01.tex</code> · bảng ma trận in ở đầu trang</h3><div class="table-scroll"><table>
+      <thead><tr><th>Mức độ</th><th>Số câu</th><th>Điểm mỗi câu</th><th>Tổng điểm</th><th>Tỉ lệ</th></tr></thead>
+      <tbody>
+        <tr><td>Nhận biết</td><td>8</td><td>0,5</td><td>4,0</td><td>40</td></tr>
+        <tr><td>Thông hiểu</td><td>2</td><td>1,5</td><td>3,0</td><td>30</td></tr>
+        <tr><td>Vận dụng</td><td>1</td><td>2,0</td><td>2,0</td><td>20</td></tr>
+        <tr><td>Vận dụng cao</td><td>1</td><td>1,0</td><td>1,0</td><td>10</td></tr>
+        <tr><td>Tổng</td><td>12</td><td>không đều</td><td>10,0</td><td>100</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Phần phải thấy khi biên dịch</h3><p class="note-src">Dòng cuối bảng log là dòng báo hoàn tất không kèm lỗi; bản PDF 3 trang gồm trang đề, trang hình, trang đáp án. Bảng tọa độ dưới hình ghi A(0;0), B(6;0), C(0;8), M(3;4); kiểm tay BC bằng 10 vì căn bậc hai của 36 cộng 64, và AM bằng 5 vì trung tuyến ứng với cạnh huyền bằng nửa cạnh huyền.</p>
+    <h3>Bản phản biện có ghi giả định</h3><div class="table-scroll"><table>
+      <thead><tr><th>Giả định của máy</th><th>Nhãn cuối dòng</th><th>Người duyệt</th></tr></thead>
+      <tbody>
+        <tr><td>Học sinh đã học định lí Pythagore trước tiết kiểm tra</td><td>đề không nói</td><td>Giữ, sổ đầu bài ghi đã dạy hai tiết.</td></tr>
+        <tr><td>Mỗi câu trắc nghiệm có bốn lựa chọn và một đáp án đúng</td><td>suy ra từ câu C1</td><td>Giữ, khớp thể thức đề của trường.</td></tr>
+        <tr><td>Một đơn vị tọa độ bằng 1 cm trên bản in</td><td>đề không nói</td><td>Giữ, thêm vào dòng ghi chú làm bài.</td></tr>
+        <tr><td>Đề dùng cho lớp chọn</td><td>đề không nói</td><td>Xóa, lớp bạn dạy là lớp đại trà.</td></tr>
+      </tbody>
+    </table></div><p class="note-src">Điểm yếu giữ lại: "C5 ghi 0,5 điểm nhưng ma trận tính 1,0 điểm, lệch 0,5" kèm dẫn chứng đúng dòng ghi điểm của C5. Giả định bị xóa vẫn lưu trong <code>hoso-laTeX</code> kèm lý do. Người duyệt quyết, công cụ không quyết.</p>
+  </div>
+</section>
+
+<section class="band" id="doi-chieu">
+  <h2>5. Đối chiếu tiêu chí chấm</h2>
+  <p>Bảng dưới nói bước nào tạo ra điểm nào trong <a href="rubrik.html#tieu-chi-chung">tiêu chí chung</a>. Ô "Đã làm" để trống cho thầy cô tick khi in ra giấy.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Bước</th><th>Tiêu chí chấm tương ứng</th><th>Bỏ bước này thì rơi xuống mức</th><th>Đã làm</th></tr></thead>
+    <tbody>
+      <tr><td>1, 4</td><td>Gắn yêu cầu cần đạt thật</td><td>Chưa đạt — đề sinh ra không bám chủ đề đã dạy</td><td></td></tr>
+      <tr><td>3, 4, 9</td><td>Dữ liệu của lớp, trường mình</td><td>Cần sửa — trộn số của lớp với số máy tự thêm</td><td></td></tr>
+      <tr><td>6, 10</td><td>Kiểm chứng nguồn và số liệu</td><td>Chưa đạt — chưa dịch thật, chưa đo lại hình</td><td></td></tr>
+      <tr><td>9, 10, 11</td><td>Dấu vết người dùng sửa bản AI</td><td>Chưa đạt — nộp nguyên bản máy viết</td><td></td></tr>
+      <tr><td>2, 3</td><td>An toàn dữ liệu cá nhân</td><td>Chưa đạt — còn tên học sinh trong tệp dán vào</td><td></td></tr>
+      <tr><td>6, 11</td><td>Mở được trên máy người khác</td><td>Cần sửa — chỉ nộp ảnh màn hình, thiếu <code>.tex</code> và PDF</td><td></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="band" id="nop">
+  <h2>6. Nộp thế nào</h2>
+  <ol class="steps">
+    <li><b>Đặt tên bộ tệp theo khuôn</b><p>Khuôn: <code>[Mon]-[Lop]-[loai-de]-M[ma-de]</code> cho cả ba tệp. Ví dụ <code>Dai-so-8-giua-ky-M01.tex</code>, <code>Dai-so-8-giua-ky-M01.pdf</code>, <code>Dai-so-8-giua-ky-M01-phan-bien.txt</code>. Tên không dấu, không ký tự đặc biệt để máy Windows đọc được.</p></li>
+    <li><b>Nộp đủ ba tệp, không nộp tệp rỗng</b><p>Mã nguồn, bản dịch PDF, bản phản biện có mục giả định. Thiếu một trong ba thì phần còn lại chưa được tính là xong.</p></li>
+    <li><b>Ghi hồ sơ giải trình vào phiếu bài tập</b><p>Chép vào <a href="phieu-bai-tap.html">phiếu bài tập</a>: đặc tả đã dán, số vòng sửa lỗi, danh sách giả định đã giữ và đã xóa, email tài khoản dùng. Không dán kèm danh sách học sinh hay bảng điểm.</p></li>
+    <li><b>Nộp ở nơi không cần mạng</b><p>Sao cả ba tệp ra USB cùng thư mục bài dạy trên máy trường, bên cạnh liên kết mà Ban Tổ chức yêu cầu, vì PDF và <code>.tex</code> mở được mà không cần đăng nhập.</p></li>
+  </ol>
+</section>
+
+<section class="band" id="mo">
+  <h2>7. Việc còn mở</h2>
+  <ul class="check">
+    <li>Trên máy trường chưa cài trình biên dịch thì bước 6 chưa làm được; việc cài phần mềm cần người có quyền quản lý máy, đừng tự cài.</li>
+    <li>Hạn mức tin nhắn và tính năng phụ thuộc gói của từng tài khoản, phiếu không nêu giá gói hay hạn mức cụ thể vì các con số thay đổi; hãy tự kiểm tra trên tài khoản mình theo <a href="chuan-bi.html#mo-khoa">mục mở khóa</a>. Quyền xuất dữ liệu tài khoản, xóa lịch sử trò chuyện và điều khoản với nội dung đã nạp cũng phụ thuộc chính sách nền tảng.</li>
+    <li>Bản LaTeX nằm trong sản phẩm A của buổi Toán cùng ma trận đề và bộ đề tự chấm, xem <a href="toan.html#muc-tieu">mục tiêu trang Toán</a>; trang hình học động làm ở phiếu riêng.</li>
+    <li>Muốn hiểu vì sao mỗi bước lại làm như vậy, đọc bản giải thích <a href="hd-chatgpt.html">Hướng dẫn ChatGPT</a>.</li>
+  </ul>
+</section>
+
+<div class="pager">
+  <a href="huong-dan.html"><span>Cụm hướng dẫn</span><b>18 công cụ</b></a>
+  <a href="hd-chatgpt.html" style="text-align:right"><span>Bản giải thích</span><b>Vì sao làm thế</b></a>
+</div>
+</main>
+
+<footer class="site"><div class="wrap"><p>Học liệu bồi dưỡng chuyên sâu AI, Hệ sinh thái Google và Năng lực số cho cán bộ quản lý, giáo viên THCS Nghệ An — đợt tháng 12/2026. Số liệu trong phiếu là ví dụ minh họa.</p></div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

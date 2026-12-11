@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sheets · Phiếu cầm tay chỉ việc · Học liệu Google &amp; AI Nghệ An 2026</title>
+<meta name="description" content="Phiếu thao tác từng bước trên Google Sheets cho giáo viên Toán THCS Nghệ An: mười bước dựng bảng ma trận đề bốn mức có kiểm tra nhập liệu, 12 câu khớp tổng 10,0 điểm, có đoạn dán sẵn và bảng đối chiếu tiêu chí chấm.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Phiếu cầm tay chỉ việc · <span class="pill">Bắt buộc</span></p>
+      <h2 class="page">Sheets · Bảng ma trận đề bốn mức có kiểm tra nhập liệu</h2>
+      <p class="lead">Làm liền mạch phiếu này, hết bước 10 bạn có một tệp bảng tính gồm trang <code>MaTran</code> với 12 dòng câu chia bốn mức, trang <code>TongHop</code> đếm số câu và số điểm mỗi mức, trang <code>KiemTra</code> báo đỏ khi tổng lệch 10,0 điểm. Đọc từ trên xuống, không nhảy bước. Bảng chỉ là nguồn số liệu: ma trận đúng hay sai, đề có được dùng làm điểm định kỳ chính thức hay không, là quyết định của người duyệt và của trường.</p>
+    </div>
+    <div class="brand"><span class="mark">SH</span><div><strong style="font-size:14px">Học liệu Google &amp; AI</strong><p class="lead" style="font-size:13px;margin:0">Nghệ An · Đợt bồi dưỡng chuyên sâu</p></div></div>
+  </div>
+</header>
+<nav class="top"><div class="wrap"><ul>
+  <li><a href="index.html">Tổng quan</a></li>
+  <li><a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a></li>
+  <li><a href="quy-trinh-4c.html">Quy trình 4C</a></li>
+  <li><a href="cbql.html">Cán bộ quản lý</a></li>
+  <li><a href="ngu-van.html">Ngữ văn</a></li>
+  <li><a href="toan.html">Toán</a></li>
+  <li><a href="khtn.html">KHTN</a></li>
+  <li><a href="khxh.html">KHXH</a></li>
+  <li><a href="huong-dan.html">Hướng dẫn công cụ</a></li>
+  <li><a href="cau-lenh.html">Kho câu lệnh</a></li>
+  <li><a href="phieu-bai-tap.html">Phiếu bài tập</a></li>
+  <li><a href="rubrik.html">Rubrik</a></li>
+  <li><a href="can-cu.html">Căn cứ</a></li>
+</ul></div></nav>
+<main class="wrap">
+<ul class="toc">
+  <li><a href="#kich-ban">Kịch bản tổng</a></li>
+  <li><a href="#chuan-bi">Chuẩn bị 5 phút đầu</a></li>
+  <li><a href="#lam">Làm theo từng bước</a></li>
+  <li><a href="#mau">Sản phẩm mẫu đã điền</a></li>
+  <li><a href="#doi-chieu">Đối chiếu tiêu chí chấm</a></li>
+  <li><a href="#nop">Nộp thế nào</a></li>
+  <li><a href="#mo">Việc còn mở</a></li>
+</ul>
+<section class="band" id="kich-ban">
+  <h2>1. Kịch bản tổng</h2>
+  <p>Mười bước, khoảng 50 phút, một người làm được. Ba việc đầu dựng khung cột, bốn việc giữa nhập liệu và siết nhập liệu, ba việc cuối kiểm tra nhập liệu, dán nhãn và gói bản nộp.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Bước</th><th>Việc phải làm</th><th>Mốc thời gian</th><th>Xong khi</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Viết ra giấy câu hỏi của bảng và danh sách cột định dùng</td><td>5 phút</td><td>Danh sách cột đọc ra đúng câu hỏi cần trả lời</td></tr>
+      <tr><td>2</td><td>Tạo tệp bảng tính, đặt tên ba trang, bật làm việc ngoại tuyến</td><td>4 phút</td><td>Tệp và ba trang đã mang tên dự kiến</td></tr>
+      <tr><td>3</td><td>Dán cấu trúc cột vào dòng tiêu đề của trang MaTran</td><td>4 phút</td><td>Mười ô tiêu đề không dấu, không khoảng trắng</td></tr>
+      <tr><td>4</td><td>Nhập 12 dòng câu theo ma trận, mỗi câu một dòng</td><td>10 phút</td><td>Đủ 12 dòng, không ô gộp, không dòng trống</td></tr>
+      <tr><td>5</td><td>Siết nhập liệu: danh sách thả xuống cho mức, kiểu số cho điểm</td><td>6 phút</td><td>Nhập giá trị lạ thì ô báo đỏ ngay</td></tr>
+      <tr><td>6</td><td>Tạo vùng lọc và dựng bảng tổng hợp theo bốn mức</td><td>6 phút</td><td>Bảng tổng hiện số câu và số điểm từng mức</td></tr>
+      <tr><td>7</td><td>Dán quy tắc kiểm tra nhập liệu vào trang KiemTra</td><td>5 phút</td><td>Sáu ô kiểm ra đúng giá trị phải ra</td></tr>
+      <tr><td>8</td><td>Thử phá bảng bằng một dòng rác rồi dọn sạch, cộng tay đối chiếu</td><td>5 phút</td><td>Dòng rác bị chặn, tổng cộng tay khớp bảng</td></tr>
+      <tr><td>9</td><td>Ghi nhãn ví dụ minh họa, ẩn danh dữ liệu, lưu bản đã kiểm</td><td>3 phút</td><td>Có tệp bản sao mang tên ở bước 9</td></tr>
+      <tr><td>10</td><td>Xuất tệp mở được trên máy khác và đặt quyền xem cho tổ</td><td>5 phút</td><td>Một người khác mở được không phải xin quyền</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout rule"><strong>Nguồn nội dung các dòng</strong><p>Số câu, số điểm và nội dung 12 câu lấy từ khuôn <a href="cau-lenh.html#kl-toan-1">ma trận bốn mức và bộ đề có kiểm chứng</a> trong kho câu lệnh; mỗi dòng chỉ được nhập vào bảng khi cột KiemChung đã có phép thử lại. Hai đoạn dán ở bước 3 và bước 7 là phần thao tác riêng của bảng, không trùng kho.</p></div>
+</section>
+<section class="band" id="chuan-bi">
+  <h2>2. Chuẩn bị 5 phút đầu</h2>
+  <ul class="check">
+    <li>Một đề kiểm tra thật của trường và bảng phân phối chương trình của tổ, để lấy tên chủ đề, số tiết và yêu cầu cần đạt.</li>
+    <li>Bảng điểm lớp đã ẩn danh: học sinh mang mã <code>HS01</code>, <code>HS02</code>, giữ sĩ số và tỉ lệ chưa đạt theo chủ đề.</li>
+    <li>Quyết định trước thang điểm và số câu: phiếu dùng bộ 12 câu, thang 10,0 điểm, năm học 2026–2027 cho Toán 8, sĩ số 34.</li>
+    <li>Đăng nhập đúng email sẽ dùng suốt khoá; quyền tạo bảng và một số loại biểu đồ phụ thuộc gói, tự kiểm tra trên tài khoản của mình.</li>
+    <li>Không đưa vào bảng: họ tên, ngày sinh, số điện thoại, email, mã định danh, ảnh, kết luận kỷ luật.</li>
+    <li>Viết sẵn danh sách cột ra giấy trước khi mở máy; dựng cột rồi nhập nhanh hơn sửa bảng đã đầy.</li>
+  </ul>
+</section>
+<section class="band" id="lam">
+  <h2>3. Làm theo từng bước</h2>
+  <ol class="steps">
+    <li id="b1"><b>Bước 1 · Viết câu hỏi của bảng ra giấy</b>
+      <p>Viết một câu: đề này phân bố 12 câu và 10,0 điểm theo bốn mức ra sao, câu nào chưa được kiểm chứng. Dưới dòng đó, liệt kê tên cột theo thứ tự sẽ gõ. Bảng chỉ có cột sau khi biết sẽ lọc theo gì.</p>
+      <p class="note-src"><b>Phải thấy:</b> trên giấy có câu hỏi một dòng và mười tên cột.</p><p class="note-src"><b>Không thấy thì:</b> chưa phác xong thì dừng, đừng mở máy; bảng dựng khi chưa rõ câu hỏi sẽ phải đập ra làm lại và mất cột kiểm chứng.</p></li>
+    <li id="b2"><b>Bước 2 · Tạo tệp và đặt tên ba trang</b>
+      <p>Vào (sheets.google.com), tạo tệp trống, đặt tên <code>Toan 8 — Ma tran 4 muc — 11-12-2026</code>. Đổi tên ba trang thành <code>MaTran</code>, <code>TongHop</code>, <code>KiemTra</code>. Mở bảng chọn Tệp, bật chế độ ngoại tuyến để còn sửa khi phòng học mất mạng.</p>
+      <p class="note-src"><b>Phải thấy:</b> tên tệp ở đầu trang và ba nhãn trang đúng như trên.</p><p class="note-src"><b>Không thấy thì:</b> không tìm được mục ngoại tuyến thì cập nhật trình duyệt rồi mở lại tệp; vẫn không có thì làm trên tệp mẫu của giảng viên và sao chép về bản riêng.</p></li>
+    <li id="b3"><b>Bước 3 · Dán cấu trúc cột vào dòng tiêu đề</b>
+      <p>Chọn ô A1 của trang <code>MaTran</code>, dán đoạn dưới đây theo thứ tự từng cột một. Một dòng tiêu đề duy nhất, viết không dấu, không khoảng trắng để tiện ích và biểu mẫu đọc được.</p>
+      <div class="prompt"><header><b id="b3-lenh">Đoạn dán làm dòng tiêu đề trang MaTran</b><button class="copy" data-target="b3-noidung">Sao chép</button></header><pre id="b3-noidung">CẤU TRÚC CỘT CỦA BẢNG MA TRẬN — lớp [tên lớp], sĩ số [sĩ số lớp], đề 45 phút, thang 10,0 điểm, năm học 2026–2027
+A1 MaCau — duy nhất theo khuôn C1 đến C12, không lấy số thứ tự dòng làm khóa.
+B1 ChuDe — lấy nguyên văn tên chủ đề trong phân phối chương trình của tổ, mỗi dòng một chủ đề.
+C1 Muc — chỉ bốn giá trị: Nhan biet, Thong hieu, Van dung, Van dung cao.
+D1 Diem — số thuần theo thang 10,0, không kèm chữ "diem", đơn vị ghi ở tên cột.
+E1 DangCauHoi — Trac nghiem hoặc Tra loi ngan.
+F1 DapAn — một giá trị, ghi kèm điều kiện nếu có.
+G1 KhoaChapNhan — các cách viết cùng một đáp số, ngăn nhau bằng dấu phẩy.
+H1 KiemChung — phép thử lại cụ thể; ô trống nghĩa là dòng chưa được duyệt, chưa nhập vào đề.
+I1 NguonYCDD — số tiết trong phân phối chương trình của tổ.
+J1 KyBaoCao — ngày thiết kế, để kiểu ngày.
+Quy tắc: một cột một loại thông tin, một dòng một bản ghi, một dòng tiêu đề duy nhất, không gộp ô trong vùng dữ liệu, không dòng trống xen giữa, không ghi chú tự do ở cột bên phải khối dữ liệu.</pre><p class="p-meta"><b>Căn cứ</b> Bốn quy tắc cấu trúc bảng nguồn ở trang hướng dẫn Sheets: một cột một loại thông tin, một dòng một bản ghi, có dòng tiêu đề, không gộp ô trong vùng dữ liệu<br><b>Độ tin cậy</b> Tên cột do nhóm giảng viên đặt cho ví dụ minh họa, chưa nối vào biểu mẫu hay tiện ích của trường bạn; nếu đã có biểu mẫu đọc bảng này thì đổi tên cột sẽ làm lệch cột thu về</p></div>
+      <p class="note-src"><b>Phải thấy:</b> mười ô A1 đến J1 đầy đủ, không ô nào có dấu hay khoảng trắng.</p><p class="note-src"><b>Không thấy thì:</b> dán ra một ô dãy dài thì dùng mục chia văn bản theo dấu gạch ngang, hoặc gõ tay mười ô; đừng để hai dòng tiêu đề.</p></li>
+    <li id="b4"><b>Bước 4 · Nhập 12 dòng câu theo ma trận</b>
+      <p>Nhập theo từng dòng, đúng thứ tự cột ở bước 3: C1 đến C4 mức Nhận biết, mỗi câu 1,0 điểm; C5 đến C7 mức Thông hiểu, mỗi câu 1,0 điểm; C8 đến C11 mức Vận dụng, mỗi câu 0,5 điểm; C12 mức Vận dụng cao, 1,0 điểm. Điền đủ cột DapAn, KiemChung, NguonYCDD cho từng dòng.</p>
+      <p class="note-src"><b>Phải thấy:</b> khối dữ liệu liền từ dòng 2 đến dòng 13, tổng cột Diem bằng 10,0.</p><p class="note-src"><b>Không thấy thì:</b> có dòng trống xen giữa thì xóa dòng trống rồi nhập tiếp; cột Diem ra chữ thì sửa thành số thuần, đẩy chữ sang cột khác.</p></li>
+    <li id="b5"><b>Bước 5 · Siết nhập liệu</b>
+      <p>Chọn C2 đến C13, mở mục xác thực dữ liệu trong bảng chọn Dữ liệu, chọn loại danh sách giá trị và gõ bốn mức ở bước 3. Chọn D2 đến D13, đặt kiểu số và ràng buộc giá trị trong khoảng từ 0,25 đến 2,0. Chọn J2 đến J13, đặt kiểu ngày.</p>
+      <p class="note-src"><b>Phải thấy:</b> ô cột Muc hiện mũi tên thả xuống; thử gõ "vận dụng thấp" thì ô báo đỏ và từ chối.</p><p class="note-src"><b>Không thấy thì:</b> không thấy mục xác thực dữ liệu thì đối chiếu trên tài khoản khác vì tính năng phụ thuộc gói; khi chưa siết được thì thêm cột ghi chú "da kiem thu cong" để người sau biết dòng nào chưa chặn.</p></li>
+    <li id="b6"><b>Bước 6 · Tạo vùng lọc và bảng tổng hợp</b>
+      <p>Chọn một ô trong khối dữ liệu, mở bảng chọn Dữ liệu, tìm mục tạo vùng lọc. Sang trang <code>TongHop</code>, dựng bảng bốn hàng theo mức, hai cột: số câu và tổng điểm, dùng hàm đếm và hàm tổng có điều kiện trên trang <code>MaTran</code>.</p>
+      <p class="note-src"><b>Phải thấy:</b> lọc theo "Van dung cao" ra đúng một dòng C12; bảng tổng hiện 4, 3, 4, 1 câu.</p><p class="note-src"><b>Không thấy thì:</b> vùng lọc bắt đầu từ dòng 2 thì tiêu đề mất nút lọc, tạo lại từ dòng 1; bảng tổng tính cả dòng đã xóa thì thu phạm vi tham chiếu về A2:J13.</p></li>
+    <li id="b7"><b>Bước 7 · Dán quy tắc kiểm tra nhập liệu</b>
+      <p>Sang trang <code>KiemTra</code>, dán đoạn dưới đây vào ô A1, gõ các ô kiểm theo đúng số dòng của bảng, rồi đặt định dạng tô đỏ khi ô không đạt. Không rời phiếu khi còn ô đỏ.</p>
+      <div class="prompt"><header><b id="b7-lenh">Đoạn dán vào trang KiemTra</b><button class="copy" data-target="b7-noidung">Sao chép</button></header><pre id="b7-noidung">QUY TẮC KIỂM TRA NHẬP LIỆU — bảng MaTran, 12 câu, thang 10,0 điểm
+Kiểm tra 1 — đếm dòng có mã câu: COUNTIF trên vùng MaCau theo khuôn chữ C cộng một chữ số; giá trị phải ra 12.
+Kiểm tra 2 — tổng điểm: SUM trên vùng Diem; giá trị phải ra 10,0.
+Kiểm tra 3 — đếm câu theo từng mức: COUNTIF trên vùng Muc; phải ra lần lượt 4, 3, 4, 1.
+Kiểm tra 4 — tổng điểm theo từng mức: SUMIF với điều kiện lấy từ vùng Muc, cộng dồn vùng Diem; phải ra 4,0 rồi 3,0 rồi 2,0 rồi 1,0.
+Kiểm tra 5 — đếm mã câu bị trùng: số lần mỗi mã xuất hiện lớn hơn 1; giá trị phải ra 0.
+Kiểm tra 6 — đếm giá trị Diem nằm ngoài tập 0,25; 0,5; 0,75; 1,0; 1,5; 2,0; giá trị phải ra 0.
+Kiểm tra 7 — đếm dòng trống ở cột KiemChung; giá trị phải ra 0.
+Dòng cuối ghi cả hai tổng: số câu phải bằng 12 và tổng điểm phải bằng 10,0. Ô nào lệch thì đặt định dạng tô đỏ ô đó, sửa lại dòng tương ứng rồi mới nhập vào biểu mẫu.</pre><p class="p-meta"><b>Căn cứ</b> Mốc chấp nhận ở trang hướng dẫn Sheets: tổng dòng khớp sổ gốc, bảng chặn nhập sai, mỗi số truy được về cột nguồn; tỉ lệ bốn mức theo Công văn 5512/BGDĐT-GDTrH<br><b>Độ tin cậy</b> Tên hàm viết theo cú pháp tiếng Anh, chưa chạy thử trên tài khoản của thầy cô; nếu bảng hiển thị hàm lỗi thì đổi dấu phân tách tham số sang phẩy hoặc chấm phẩy tùy ngôn ngữ bảng tính</p></div>
+      <p class="note-src"><b>Phải thấy:</b> bảy ô kiểm ra đúng giá trị phải ra, không ô nào đỏ.</p><p class="note-src"><b>Không thấy thì:</b> ô tổng ra 0 thì cột Diem đang chứa chữ, đặt lại kiểu số; số câu ra 11 thì dò lại mã câu bị trùng hoặc bị xóa.</p></li>
+    <li id="b8"><b>Bước 8 · Thử phá bảng rồi dọn</b>
+      <p>Nhập một dòng rác: mã C5 trùng, mức "hieu", điểm "khoảng 1", ngày "13/1". Sau đó xóa dòng rác, tắt hết bộ lọc, bỏ ẩn dòng, đếm lại số dòng và đọc lại bảy ô kiểm tra.</p>
+      <p class="note-src"><b>Phải thấy:</b> ba lỗi đều bị chặn hoặc báo đỏ ngay tại ô; sau khi dọn, bảng về đúng 12 dòng và 10,0 điểm.</p><p class="note-src"><b>Không thấy thì:</b> bảng âm thầm nhận chữ vào cột điểm thì ràng buộc lại kiểu số; bộ lọc còn thu hẹp thì xóa vùng lọc và tạo lại trên khối liền mạch.</p></li>
+    <li id="b9"><b>Bước 9 · Dán nhãn ví dụ minh họa và lưu bản đã kiểm</b>
+      <p>Ghi vào ô A1 của mỗi trang nhãn <code>vi du minh hoa</code> kèm ngày; ở chú thích cuối bảng, ghi rõ sĩ số 34, mã HS01 đến HS34, ba chủ đề và tỉ lệ điểm tự dựng. Sau đó nhân bản tệp thành <code>Toan 8 — Ma tran — da kiem nhap lieu — 11-12-2026</code> để giữ nguyên bản trước khi sửa.</p>
+      <p class="note-src"><b>Phải thấy:</b> người mở sau biết ngay dòng nào là ví dụ; hai tệp cùng tồn tại.</p><p class="note-src"><b>Không thấy thì:</b> quên nhãn thì dán thêm trước khi chia sẻ; số ví dụ bị đọc thành số của đơn vị là lỗi bị trừ điểm ở tiêu chí dữ liệu của lớp mình.</p></li>
+    <li id="b10"><b>Bước 10 · Gói bản nộp</b>
+      <p>Xuất tệp ra định dạng bảng tính của Office và xuất trang <code>TongHop</code> cùng <code>KiemTra</code> ra PDF. Mở bản xuất trên máy khác để kiểm font và công thức. Đặt quyền cho tổ chuyên môn ở mức xem, rồi ghi liên kết vào phiếu bài tập.</p>
+      <p class="note-src"><b>Phải thấy:</b> tệp xuất mở được không báo lỗi; bảy ô kiểm tra trong PDF đều đạt.</p><p class="note-src"><b>Không thấy thì:</b> công thức mất tác dụng trong bản xuất thì giữ liên kết tệp gốc kèm ảnh chụp bảy ô đạt; mất quyền tài khoản thì nộp bản xuất qua người được ủy quyền.</p></li>
+  </ol>
+</section>
+<section class="band" id="mau">
+  <h2>4. Sản phẩm mẫu đã điền</h2>
+  <p>Đây là đúng thứ bạn phải có ở cuối bước 7. <b>Toàn bộ số liệu dưới đây là ví dụ minh họa</b>, tự dựng theo môn Toán lớp 8 với sĩ số 34 và mã học sinh <code>HS01</code>, không phải số của trường nào.</p>
+  <div class="card">
+    <span class="kicker">Toán 8 · Tiết 45 · 12 câu · thang 10,0 điểm · năm học 2026–2027 · trang MaTran có 12 dòng dữ liệu · ví dụ minh họa</span>
+    <div class="table-scroll"><table>
+      <thead><tr><th>Chủ đề (cột B)</th><th>Nhận biết</th><th>Thông hiểu</th><th>Vận dụng</th><th>Vận dụng cao</th><th>Tổng mỗi chủ đề</th></tr></thead>
+      <tbody>
+        <tr><td>Phân thức đại số</td><td>C1, C2 · 2,0đ</td><td>C5 · 1,0đ</td><td>C8 · 0,5đ</td><td>—</td><td>4 câu · 3,5đ</td></tr>
+        <tr><td>Phương trình bậc nhất một biến</td><td>C3, C4 · 2,0đ</td><td>C6 · 1,0đ</td><td>C9, C10 · 1,0đ</td><td>—</td><td>5 câu · 4,0đ</td></tr>
+        <tr><td>Tam giác đồng dạng</td><td>—</td><td>C7 · 1,0đ</td><td>C11 · 0,5đ</td><td>C12 · 1,0đ</td><td>3 câu · 2,5đ</td></tr>
+        <tr><td><strong>Tổng mỗi mức</strong></td><td>4 câu · 4,0đ</td><td>3 câu · 3,0đ</td><td>4 câu · 2,0đ</td><td>1 câu · 1,0đ</td><td><strong>12 câu · 10,0đ</strong></td></tr>
+      </tbody>
+    </table></div>
+    <div class="table-scroll"><table>
+      <thead><tr><th>Ô kiểm tra ở trang KiemTra</th><th>Nội dung kiểm tra</th><th>Giá trị phải ra</th><th>Đang ra</th></tr></thead>
+      <tbody>
+        <tr><td>K1</td><td>Đếm dòng có mã câu</td><td>12</td><td>12</td></tr>
+        <tr><td>K2</td><td>Tổng cột Diem</td><td>10,0</td><td>10,0</td></tr>
+        <tr><td>K3</td><td>Đếm câu theo mức: nhận biết, thông hiểu, vận dụng, vận dụng cao</td><td>4, 3, 4, 1</td><td>4, 3, 4, 1</td></tr>
+        <tr><td>K4</td><td>Tổng điểm theo mức</td><td>4,0 · 3,0 · 2,0 · 1,0</td><td>4,0 · 3,0 · 2,0 · 1,0</td></tr>
+        <tr><td>K5</td><td>Số mã câu trùng nhau</td><td>0</td><td>0</td></tr>
+        <tr><td>K6</td><td>Số điểm ngoài tập 0,25; 0,5; 0,75; 1,0; 1,5; 2,0</td><td>0</td><td>0</td></tr>
+        <tr><td>K7</td><td>Số dòng trống ở cột KiemChung</td><td>0</td><td>0</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note-src">Cộng kiểm chứng: 2,0 + 1,0 + 0,5 = 3,5 ở dòng một; 2,0 + 1,0 + 1,0 = 4,0 ở dòng hai; 1,0 + 0,5 + 1,0 = 2,5 ở dòng ba; 3,5 + 4,0 + 2,5 = 10,0. Theo mức: 4,0 + 3,0 + 2,0 + 1,0 = 10,0 và 4 + 3 + 4 + 1 = 12 câu. Phân loại minh họa trên sĩ số 34 sau ba lượt nộp thử: từ 8,0 điểm trở lên 12 em, 6,5 đến 7,75 điểm 14 em, 5,0 đến 6,25 điểm 6 em, dưới 5,0 điểm 2 em, cộng lại đúng 34.</p>
+  </div>
+</section>
+<section class="band" id="doi-chieu">
+  <h2>5. Đối chiếu tiêu chí chấm</h2>
+  <p>Bảng dưới nói bước nào tạo ra điểm nào trong <a href="rubrik.html#tieu-chi-chung">tiêu chí chung</a>. Ô "Đã làm" để trống cho thầy cô tick khi in ra giấy.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Bước</th><th>Tiêu chí chấm tương ứng</th><th>Bỏ bước này thì rơi xuống mức</th><th>Đã làm</th></tr></thead>
+    <tbody>
+      <tr><td>1, 4</td><td>Gắn yêu cầu cần đạt thật</td><td>Cần sửa — cột NguonYCDD để trống, chủ đề tự đặt</td><td></td></tr>
+      <tr><td>4, 9</td><td>Dữ liệu của lớp, trường mình</td><td>Cần sửa — trộn số của lớp với bộ số ví dụ minh họa</td><td></td></tr>
+      <tr><td>4, 7, 8</td><td>Kiểm chứng nguồn và số liệu</td><td>Chưa đạt — tổng lệch 10,0, dòng chưa thử lại vẫn nằm trong đề</td><td></td></tr>
+      <tr><td>3, 10</td><td>Mở được trên máy người khác</td><td>Cần sửa — tiêu đề cột có dấu nên biểu mẫu đọc sai cột, tệp xuất vỡ</td><td></td></tr>
+      <tr><td>6, 7</td><td>Dấu vết người dùng sửa bản AI</td><td>Chưa đạt — dán nguyên bảng máy sinh, không có ô kiểm tra</td><td></td></tr>
+      <tr><td>2, 9</td><td>An toàn dữ liệu cá nhân</td><td>Cần sửa — còn họ tên hoặc ngày sinh trong cột, thiếu nhãn ví dụ</td><td></td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section class="band" id="nop">
+  <h2>6. Nộp thế nào</h2>
+  <ol class="steps">
+    <li><b>Đặt tên theo khuôn</b><p>Khuôn <code>Toan [lop] — Ma tran 4 muc — [ngay]</code>. Ba tệp của phiếu gồm bản gốc, bản <code>da kiem nhap lieu</code> ở bước 9 và bản xuất <code>.xlsx</code> ở bước 10; tên không dấu để mở được trên Windows.</p></li>
+    <li><b>Chụp hai ảnh minh chứng</b><p>Một ảnh trang <code>TongHop</code> có bốn mức và dòng tổng 12 câu · 10,0đ, một ảnh trang <code>KiemTra</code> với bảy ô đạt. Thêm hậu tố <code>tonghop</code> và <code>kiemtra</code>.</p></li>
+    <li><b>Ghi vào phiếu bài tập</b><p>Dán liên kết tệp, tên lớp, sĩ số đã ẩn danh, dòng ghi rõ tỉ lệ bốn mức bạn dùng và ô nào đang đỏ nếu còn, vào <a href="phieu-bai-tap.html">phiếu bài tập</a>.</p></li>
+    <li><b>Chia sẻ đúng quyền</b><p>Cấp quyền xem cho tổ chuyên môn, giữ bảng ánh xạ mã ở tệp riêng hạn chế quyền; kiểm tra bằng cửa sổ ẩn danh trước khi nộp.</p></li>
+  </ol>
+</section>
+<section class="band" id="mo">
+  <h2>7. Việc còn mở</h2>
+  <ul class="check">
+    <li>Xác thực dữ liệu, vùng lọc và một số loại biểu đồ phụ thuộc gói của tài khoản; tự kiểm tra trên chính tài khoản, phiếu không cam kết tính năng theo gói.</li>
+    <li>Giá gói nâng cấp nếu đơn vị dùng có mức tham khảo khoảng 250.000 đồng/năm theo ưu đãi giáo dục; con số thật phải xem trên trang thanh toán của tài khoản trước khi trả tiền.</li>
+    <li>Người duyệt của tổ phải ký xác nhận ma trận trước khi nhập câu vào biểu mẫu; bảng không tự quyết định giá trị đích hay thang điểm.</li>
+    <li>Muốn hiểu vì sao mỗi bước làm như vậy, đọc bản giải thích <a href="hd-sheets.html">Hướng dẫn Sheets</a>; muốn dựng đề tự chấm từ bảng này, xem <a href="hd-forms.html">Hướng dẫn Forms</a>.</li>
+  </ul>
+</section>
+<div class="pager">
+  <a href="huong-dan.html"><span>Cụm hướng dẫn</span><b>18 công cụ</b></a>
+  <a href="hd-sheets.html" style="text-align:right"><span>Bản giải thích</span><b>Vì sao làm thế</b></a>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p>Học liệu bồi dưỡng chuyên sâu AI, Hệ sinh thái Google và Năng lực số cho cán bộ quản lý, giáo viên THCS Nghệ An — đợt tháng 12/2026. Số liệu trong phiếu là ví dụ minh họa.</p></div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
