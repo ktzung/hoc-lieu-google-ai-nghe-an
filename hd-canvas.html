@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canvas · Hướng dẫn từng bước · Học liệu Google &amp; AI Nghệ An 2026</title>
+<meta name="description" content="Hướng dẫn dùng khung làm việc văn bản dài trong Gemini: sửa từng đoạn, giữ bối cảnh qua nhiều lượt, chốt bản xuất sang văn bản để nộp sản phẩm Ngữ văn và cán bộ quản lý.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Hướng dẫn công cụ · <span class="pill blue">Nên có</span></p>
+      <h2 class="page">Canvas — làm việc dài hơi trên một bản nháp</h2>
+      <p class="lead">Canvas là khung làm việc văn bản ngay trong Gemini: bản nháp nằm ở một khung bên cạnh, sửa được từng đoạn, giữ bối cảnh qua nhiều lượt mà không phải dán lại từ đầu. Nó phục vụ hai sản phẩm nộp — kịch bản bài giảng dài của <a href="ngu-van.html">Ngữ văn</a> và khung kế hoạch năm học của <a href="cbql.html">cán bộ quản lý</a>. Giới hạn lớn nhất: tính năng nằm trong phạm vi gói và đổi theo phiên bản, nên phải nhìn thấy khung sửa được trên tài khoản của chính mình rồi mới dựa vào nó.</p>
+    </div>
+    <div class="brand"><span class="mark">CV</span><div><strong style="font-size:14px">Học liệu Google &amp; AI</strong><p class="lead" style="font-size:13px;margin:0">Nghệ An · Đợt bồi dưỡng chuyên sâu</p></div></div>
+  </div>
+</header>
+<nav class="top"><div class="wrap"><ul>
+  <li><a href="index.html">Tổng quan</a></li>
+  <li><a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a></li>
+  <li><a href="quy-trinh-4c.html">Quy trình 4C</a></li>
+  <li><a href="cbql.html">Cán bộ quản lý</a></li>
+  <li><a href="ngu-van.html">Ngữ văn</a></li>
+  <li><a href="toan.html">Toán</a></li>
+  <li><a href="khtn.html">KHTN</a></li>
+  <li><a href="khxh.html">KHXH</a></li>
+  <li><a href="huong-dan.html">Hướng dẫn công cụ</a></li>
+  <li><a href="cau-lenh.html">Kho câu lệnh</a></li>
+  <li><a href="phieu-bai-tap.html">Phiếu bài tập</a></li>
+  <li><a href="rubrik.html">Rubrik</a></li>
+  <li><a href="can-cu.html">Căn cứ</a></li>
+</ul></div></nav>
+<main class="wrap">
+<ul class="toc">
+  <li><a href="#dung-gi">Dùng vào việc gì</a></li>
+  <li><a href="#dieu-kien">Điều kiện trước khi mở</a></li>
+  <li><a href="#bat-dau">Mở ở đâu, bật gì</a></li>
+  <li><a href="#quy-trinh">Quy trình tới sản phẩm</a></li>
+  <li><a href="#lenh">Câu lệnh dùng với công cụ này</a></li>
+  <li><a href="#kiem-chung">Kiểm chứng trước khi dùng</a></li>
+  <li><a href="#loi">Lỗi thường gặp</a></li>
+  <li><a href="#mat-mang">Khi mất mạng hoặc mất quyền</a></li>
+</ul>
+
+<section class="band" id="dung-gi">
+  <h2>1. Dùng vào việc gì</h2>
+  <p>Khác với một câu lệnh hỏi một lần trả lời một lần, Canvas giữ bản nháp sống trong một khung bên cạnh: thầy cô yêu cầu sửa đúng một đoạn, đoạn khác đứng nguyên, và mọi lượt sau vẫn nhớ nội dung các lượt trước. Dùng nó khi văn bản dài hơn một màn hình và cần qua ba vòng sửa trở lên. Không dùng nó để tạo tệp HTML trò chơi hay tiện ích chạy được (việc của công cụ dựng ứng dụng), không dùng làm nơi lưu và phân quyền hồ sơ (việc của Drive và Google Docs), và không coi nó là người duyệt: văn bản nộp vẫn do thầy cô đọc, sửa và ký.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Việc trong khoá</th><th>Canvas giúp gì</th><th>Đi tới đâu</th></tr></thead>
+    <tbody>
+      <tr><td>Viết kịch bản 4C cho một tiết Ngữ văn</td><td>Giữ cả bốn hoạt động trong một khung, siết riêng phần Luyện tập mà không viết lại phần Khởi động</td><td>Bản kịch bản nộp kèm <a href="ngu-van.html#thuc-hanh">bài giảng của khối</a></td></tr>
+      <tr><td>Dựng khung kế hoạch năm học, báo cáo sơ kết</td><td>Làm dần từng khối trong bảy khối, mỗi lượt chỉ siết một chỉ tiêu cho khớp số thật</td><td>Văn bản trên Google Docs của <a href="cbql.html#nhom-a">nhóm soạn văn bản quản trị</a></td></tr>
+      <tr><td>Tinh chỉnh một văn bản qua nhiều vòng</td><td>Đổi giọng, cắt chữ thừa, thêm dẫn chứng trên cùng một bản, không dán lại từ đầu</td><td>Bản chốt mang tên kèm ngày</td></tr>
+      <tr><td>Rà một bản nháp dài theo mục lục</td><td>Yêu cầu soát từng mục, giữ nguyên các mục đã duyệt</td><td>Phiếu tự kiểm và hồ sơ giải trình</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="band" id="dieu-kien">
+  <h2>2. Điều kiện trước khi mở</h2>
+  <p>Khả năng thấy được khung làm việc phụ thuộc tài khoản và gói đang dùng, và thay đổi theo phiên bản. Kiểm tra một lần trên chính tài khoản của mình trước buổi học, đừng cho rằng đồng nghiệp có thì mình cũng có.</p>
+  <ul class="check">
+    <li>Tài khoản đã vào được Gemini bằng đúng email sẽ dùng đi tập huấn (xem <a href="chuan-bi.html#mo-khoa">bốn thứ phải mở khóa</a>).</li>
+    <li>Dấu hiệu dùng được: sau khi hỏi một nội dung dài, màn hình hiện ra khung tài liệu cho phép sửa trực tiếp bên cạnh câu trả lời.</li>
+    <li>Không thấy khung đó: mở song song Google Docs cạnh cửa sổ Gemini, dán từng phần sang Docs rồi sửa — vẫn đi tới cùng sản phẩm, chỉ thêm vài thao tác.</li>
+    <li>Được nạp: đoạn trích văn bản do thầy cô tự đánh máy, phân phối chương trình của trường, số liệu đã rút gọn và ẩn danh.</li>
+    <li>Không nạp: họ tên, ngày sinh, số điện thoại, email, mã định danh học sinh, hồ sơ sức khỏe, đơn thư, danh sách thu nộp gắn tên, văn bản có độ mật.</li>
+    <li>Làm sạch trước khi dán: đổi tên thật thành mã tự đặt như <code>HS01</code>, <code>TO03</code>; tách phần dữ liệu khỏi phần mô tả.</li>
+    <li>Tài khoản do trường quản lý: hỏi trước phạm vi được tạo và lưu tệp, vì mọi bản nháp nằm trong không gian lưu trữ của đơn vị.</li>
+  </ul>
+</section>
+
+<section class="band" id="bat-dau">
+  <h2>3. Mở ở đâu, bật gì</h2>
+  <ol class="steps">
+    <li><b>Mở địa chỉ</b><p>Gõ (gemini.google.com) vào trình duyệt Chrome hoặc Edge đã cập nhật, đăng nhập bằng tài khoản đã chọn cho cả khoá.</p></li>
+    <li><b>Gửi một câu hỏi cần bản dài</b><p>Chép một câu lệnh trong <a href="cau-lenh.html">kho câu lệnh</a>, điền các ô vuông thành dữ liệu của lớp mình rồi gửi. Câu càng cụ thể về độ dài và cấu trúc thì càng dễ thấy khung làm việc.</p></li>
+    <li><b>Nhìn hai vùng trên màn hình</b><p>Vùng trả lời ngắn để hỏi tiếp, vùng bản nháp dài để sửa. Dấu hiệu đã có Canvas: chữ trong vùng bản nháp bấm được và sửa trực tiếp như trong trình soạn thảo.</p></li>
+    <li><b>Thử sửa một đoạn</b><p>Chọn đoạn muốn đổi, viết rõ yêu cầu cho riêng đoạn đó và gửi. Kiểm tra ngay: đoạn kia có bị viết lại không.</p></li>
+    <li><b>Thục hiện một lượt xuất</b><p>Tìm mục trong bảng chọn của khung cho phép sao chép toàn bộ hoặc đưa bản nháp ra văn bản, dán sang Google Docs, đặt tên tệp kèm ngày.</p></li>
+    <li><b>Chốt phương án của mình</b><p>Ghi vào phiếu: tài khoản của tôi có khung sửa trực tiếp hay phải dùng Docs song song. Thông tin này dùng lại cho mọi buổi sau.</p></li>
+  </ol>
+</section>
+
+<section class="band" id="quy-trinh">
+  <h2>4. Quy trình tới sản phẩm</h2>
+  <p>Lấy ví dụ một kịch bản 4C dài. Nguyên tắc xuyên suốt: mỗi lượt chỉ yêu cầu sửa một đoạn; chốt phiên bản bằng cách xuất ra văn bản và đặt tên kèm ngày; không sửa tiếp trên khung sau khi đã xuất.</p>
+  <ol class="steps">
+    <li><b>Khung sườn trước, chi tiết sau</b><p>Gửi câu lệnh xin dàn ý bốn hoạt động kèm thời lượng và sản phẩm học sinh.<br><em>Được khi:</em> bản khung có đủ tên hoạt động và dòng trống cho số liệu.<br><em>Chưa được khi:</em> nhận một bản văn xuôi liền mạch không chia hoạt động.</p></li>
+    <li><b>Dán dữ liệu thật của tiết học</b><p>Cấp đoạn trích, yêu cầu cần đạt nguyên văn, mô tả học sinh.<br><em>Được khi:</em> mỗi chỗ trống được điền bằng số liệu của trường mình.<br><em>Chưa được khi:</em> để công cụ tự chọn ví dụ, tự đặt tên nhân vật.</p></li>
+    <li><b>Sửa từng đoạn, một đoạn mỗi lượt</b><p>Chọn riêng hoạt động Luyện tập, yêu cầu thêm sản phẩm quan sát được.<br><em>Được khi:</em> lượt gửi nêu rõ đoạn nào được chạm tới.<br><em>Chưa được khi:</em> mô tả lại cả bài, khiến ba đoạn đã duyệt bị viết đè.</p></li>
+    <li><b>Siết ràng buộc sau mỗi ba lượt</b><p>Quay lại khung đầu: tổng thời lượng, số câu hỏi, ngôi kể, độ dài mỗi hoạt động.<br><em>Được khi:</em> bản nháp vẫn khớp các ràng buộc ban đầu.<br><em>Chưa được khi:</em> tin rằng bối cảnh được nhớ mãi mà không cần nhắc lại.</p></li>
+    <li><b>Xoá chỗ công cụ tự suy đoán</b><p>Tìm các đánh dấu cần kiểm chứng và hoặc điền số thật hoặc cắt bỏ.<br><em>Được khi:</em> không còn tên riêng, số liệu nào chưa có nguồn.<br><em>Chưa được khi:</em> để nguyên vì "để mai sửa".</p></li>
+    <li><b>Xuất ra văn bản và đặt tên kèm ngày</b><p>Sao chép toàn bộ sang Google Docs, tên tệp gồm môn, bài, ngày.<br><em>Được khi:</em> bản nộp mở được khi đã đóng phiên làm việc.<br><em>Chưa được khi:</em> sản phẩm chỉ tồn tại trong khung trên màn hình.</p></li>
+    <li><b>Sửa nốt trên văn bản đã xuất</b><p>Hoàn thiện thể thức, số trang, ghi chú giảng viên ngay trong Docs.<br><em>Được khi:</em> mọi sửa đổi sau chốt nằm trong tệp đã xuất.<br><em>Chưa được khi:</em> quay lại khung sửa tiếp — sẽ tạo bản thứ hai không ai biết bản nào đúng.</p></li>
+    <li><b>Đối chiếu và nộp</b><p>Chạy bảng kiểm mục 6 rồi dán liên kết đã đặt quyền xem vào biểu mẫu thu.<br><em>Được khi:</em> đồng nghiệp mở được tệp không phải xin quyền.<br><em>Chưa được khi:</em> nộp bản chưa có ai đọc toàn văn.</p></li>
+  </ol>
+</section>
+
+<section class="band" id="lenh">
+  <h2>5. Câu lệnh dùng với công cụ này</h2>
+  <p class="note-src"><a href="cau-lenh.html#kl-ngu-van-1">Kịch bản 4C cho một tiết Ngữ văn</a> — câu mở khung, sau đó mỗi lượt sửa một hoạt động.</p>
+  <p class="note-src"><a href="cau-lenh.html#kl-cbql-1">Khung kế hoạch năm học, báo cáo sơ kết</a> — câu mở đủ bảy khối, sau đó siết từng chỉ tiêu cho khớp số thật.</p>
+  <p class="note-src">Giữ nguyên các dòng ràng buộc trong câu lệnh; chính chúng buộc công cụ đánh dấu chỗ suy đoán thay vì tự bịa.</p>
+</section>
+
+<section class="band" id="kiem-chung">
+  <h2>6. Kiểm chứng trước khi dùng</h2>
+  <p>Người duyệt là thầy cô, không phải khung văn bản. Mỗi lượt sửa có thể làm hỏng chỗ đã tốt, nên kiểm ở cả nội dung lẫn tình trạng phiên bản.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Đối tượng kiểm tra</th><th>Cách kiểm tra</th><th>Mốc chấp nhận</th></tr></thead>
+    <tbody>
+      <tr><td>Số liệu trong bản xuất</td><td>Đối chiếu từng con số với tệp nguồn của trường, mở lại cột gốc</td><td>Mọi số truy được về nguồn và ghi rõ kỳ</td></tr>
+      <tr><td>Tên riêng, chức danh, địa danh</td><td>So với hồ sơ gốc của đơn vị</td><td>Không còn tên nào do công cụ tự đặt</td></tr>
+      <tr><td>Chỗ còn đánh dấu cần kiểm chứng</td><td>Đọc toàn văn một lượt, đánh dấu vào lề</td><td>Bản nộp không còn ô vuông chưa điền</td></tr>
+      <tr><td>Thời lượng và cấu trúc tiết học</td><td>Cộng dồn thời lượng từng hoạt động</td><td>Khớp đúng số phút của tiết</td></tr>
+      <tr><td>Đoạn đã duyệt có bị viết đè không</td><td>Mở bản xuất trước đó và bản hiện tại cạnh nhau</td><td>Đoạn đã chốt không đổi ngoài ý muốn</td></tr>
+      <tr><td>Bản được coi là chốt</td><td>Kiểm tra tên tệp có ngày và ngày sửa gần nhất</td><td>Chỉ một bản mang tên chốt, đúng ngày</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="band" id="loi">
+  <h2>7. Lỗi thường gặp</h2>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Hiện tượng</th><th>Nguyên nhân hay gặp</th><th>Xử lý</th></tr></thead>
+    <tbody>
+      <tr><td>Hỏi nội dung dài nhưng chỉ thấy trả lời một khối chat</td><td>Tài khoản chưa được bật tính năng, hoặc phiên bản đang khác</td><td>Mở Google Docs song song, dán từng phần sang Docs rồi sửa; ghi lại tình trạng để báo Ban Tổ chức</td></tr>
+      <tr><td>Sửa một đoạn làm hai đoạn khác đổi theo</td><td>Yêu cầu gửi cho cả bản thay vì cho đoạn được chọn</td><td>Chọn đúng đoạn, nói rõ chỉ sửa đoạn này, giữ nguyên phần còn lại</td></tr>
+      <tr><td>Bản trên khung khác bản đã dán vào Docs</td><td>Vẫn sửa tiếp trên khung sau khi đã xuất</td><td>Xuất một lần, đặt tên kèm ngày, mọi sửa đổi sau làm trong Docs</td></tr>
+      <tr><td>Số liệu bị làm tròn cho đẹp văn bản</td><td>Công cụ diễn đạt lại thay vì sao chép</td><td>Dán số liệu dạng bảng, yêu cầu giữ nguyên chữ số, đối chiếu lại cột nguồn</td></tr>
+      <tr><td>Mọi hoạt động có giọng văn trùng nhau</td><td>Câu lệnh không phân biệt việc của từng hoạt động</td><td>Viết lại yêu cầu riêng cho từng hoạt động, mỗi lượt một hoạt động</td></tr>
+      <tr><td>Đóng trình duyệt, bản nháp biến mất</td><td>Chưa xuất bản nào ra ngoài</td><td>Xuất và lưu sang tệp của mình sau mỗi hai lượt sửa, đừng đợi tới cuối buổi</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="band" id="mat-mang">
+  <h2>8. Khi mất mạng hoặc mất quyền</h2>
+  <p>Canvas chỉ tồn tại khi còn phiên trực tuyến, còn sản phẩm thì phải còn khi mất điện. Vì vậy bản xuất ra văn bản là đơn vị làm việc thật: mất mạng thì thầy cô vẫn còn trọn bản để sửa tay và nộp. Mất quyền truy cập tài khoản thì phần chưa xuất coi như mất, nên xuất sớm và xuất nhiều lần trong buổi.</p>
+  <ul class="check">
+    <li>Giữ bản sao văn bản đã xuất trong Google Docs và trong USB ngay sau mỗi lần chốt.</li>
+    <li>Mất mạng giữa buổi: soạn tiếp trên giấy theo mẫu ở <a href="phieu-bai-tap.html">phiếu bài tập</a>, nhập lại sau.</li>
+    <li>Google Docs và Sheets chạy offline được một phần nếu đã bật chế độ ngoại tuyến trước đó; chuẩn bị từ hôm trước.</li>
+    <li>Tài khoản mất quyền: dùng tài khoản dự phòng đã ghi trong phiếu, dán lại câu lệnh đã lưu trong <a href="cau-lenh.txt">bản văn kho câu lệnh</a>.</li>
+    <li>Không có Canvas: phương án Docs song song ở mục 2 cho ra cùng sản phẩm nộp, chỉ tốn thêm thao tác.</li>
+  </ul>
+</section>
+
+<div class="pager">
+  <a href="huong-dan.html"><span>Cụm hướng dẫn</span><b>18 công cụ</b></a>
+  <a href="hd-gems.html" style="text-align:right"><span>Đọc tiếp</span><b>Gems</b></a>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p>Học liệu bồi dưỡng chuyên sâu AI, Hệ sinh thái Google và Năng lực số cho cán bộ quản lý, giáo viên THCS Nghệ An — đợt tháng 12/2026.</p></div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

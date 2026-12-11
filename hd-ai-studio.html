@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google AI Studio · Hướng dẫn từng bước · Học liệu Google &amp; AI Nghệ An 2026</title>
+<meta name="description" content="Hướng dẫn dùng Google AI Studio dựng ứng dụng HTML chạy trong trình duyệt, xuất mã nhúng Slides và lấy mã Apps Script cho tiện ích quản lý.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Hướng dẫn công cụ · <span class="pill">Bắt buộc</span></p>
+      <h2 class="page">Google AI Studio</h2>
+      <p class="lead">Công cụ dựng ứng dụng nhỏ chạy ngay trong trình duyệt: mô phỏng hiện tượng, trò chơi ôn tập, bảng tra, tiện ích theo dõi tiến độ. Đây là nguồn mã HTML nộp ở sản phẩm KHTN và mã Apps Script cho nhóm cán bộ quản lý. Giới hạn lớn nhất là mã sinh ra chưa chắc mở được trên máy Windows của trường khi mất mạng, nên phải tải về và mở thử trên máy khác trước khi dùng.</p>
+    </div>
+    <div class="brand"><span class="mark">AL</span><div><strong style="font-size:14px">Học liệu Google &amp; AI</strong><p class="lead" style="font-size:13px;margin:0">Nghệ An · Đợt bồi dưỡng chuyên sâu</p></div></div>
+  </div>
+</header>
+<nav class="top"><div class="wrap"><ul>
+  <li><a href="index.html">Tổng quan</a></li>
+  <li><a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a></li>
+  <li><a href="quy-trinh-4c.html">Quy trình 4C</a></li>
+  <li><a href="cbql.html">Cán bộ quản lý</a></li>
+  <li><a href="ngu-van.html">Ngữ văn</a></li>
+  <li><a href="toan.html">Toán</a></li>
+  <li><a href="khtn.html">KHTN</a></li>
+  <li><a href="khxh.html">KHXH</a></li>
+  <li><a href="huong-dan.html">Hướng dẫn công cụ</a></li>
+  <li><a href="cau-lenh.html">Kho câu lệnh</a></li>
+  <li><a href="phieu-bai-tap.html">Phiếu bài tập</a></li>
+  <li><a href="rubrik.html">Rubrik</a></li>
+  <li><a href="can-cu.html">Căn cứ</a></li>
+</ul></div></nav>
+<main class="wrap">
+<ul class="toc">
+  <li><a href="#dung-gi">Dùng vào việc gì</a></li>
+  <li><a href="#dieu-kien">Điều kiện trước khi mở</a></li>
+  <li><a href="#bat-dau">Mở ở đâu, bật gì</a></li>
+  <li><a href="#quy-trinh">Quy trình tới sản phẩm</a></li>
+  <li><a href="#lenh">Câu lệnh dùng với công cụ này</a></li>
+  <li><a href="#kiem-chung">Kiểm chứng trước khi dùng</a></li>
+  <li><a href="#loi">Lỗi thường gặp</a></li>
+  <li><a href="#mat-mang">Khi mất mạng hoặc mất quyền</a></li>
+</ul>
+
+<section class="band" id="dung-gi">
+  <h2>1. Dùng vào việc gì</h2>
+  <p>Trong khoá này AI Studio nhận một việc: biến mô tả bằng lời thành mã chạy được. Ba dạng sản phẩm nộp có nguồn gốc từ đây: app mô phỏng một tệp HTML của <a href="khtn.html">KHTN</a>, trò chơi đọc hiểu một tệp HTML của <a href="ngu-van.html">Ngữ văn</a>, tiện ích Apps Script nhắc tiến độ của <a href="cbql.html">cán bộ quản lý</a>. Công cụ không thay người soạn nội dung: nó không kiểm chứng kiến thức sách giáo khoa, không quyết định đáp án đúng, không phải nơi lưu trữ hay chia sẻ học liệu cho lớp. Việc viết câu chữ vẫn làm ở Gemini hay Docs rồi mới đưa mô tả sang đây.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Việc trong khoá</th><th>Kết quả lấy được</th><th>Đi tới đâu</th></tr></thead>
+    <tbody>
+      <tr><td>Dựng app mô phỏng hiện tượng chạy trong trình duyệt</td><td>Một tệp HTML có sẵn CSS và JavaScript</td><td>Nộp cùng thư mục Drive của sản phẩm KHTN</td></tr>
+      <tr><td>Dựng trò chơi ôn tập, bảng tra</td><td>Tệp HTML mở bằng đúp chuột</td><td>Nhúng hoặc dẫn liên kết trong Slides</td></tr>
+      <tr><td>Lấy mã Apps Script cho tiện ích quản lý</td><td>Đoạn mã dán vào trình soạn thảo tiện ích</td><td>Bảng theo dõi tiến độ của tổ chuyên môn</td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section class="band" id="dieu-kien">
+  <h2>2. Điều kiện trước khi mở</h2>
+  <p>Site ghi AI Studio miễn phí và tốc độ cao (<a href="chuan-bi.html#mo-khoa">trang Chuẩn bị</a>). Tính năng nào hiện trên màn hình tài khoản của mình thì tự kiểm tra trước buổi học; điều khoản và phạm vi dữ liệu được dùng cũng phải tự đọc trên chính tài khoản đó.</p>
+  <ul class="check">
+    <li>Một tài khoản duy nhất đã đăng nhập, trùng với tài khoản đã mở Gemini.</li>
+    <li>Đầu vào chỉ là mô tả bằng lời: tên hiện tượng, lớp, các đại lượng, thang đo, nhãn muốn hiển thị.</li>
+    <li>Được phép nạp: đoạn trích SGK đã số hoá do thầy cô tự đánh máy, dữ liệu đã ẩn danh theo mã tự đặt.</li>
+    <li>Không nạp: họ tên và ngày sinh học sinh, ảnh giấy tờ, hồ sơ sức khỏe, đơn thư, danh sách thu nộp gắn tên, mật khẩu quản trị, văn bản có độ mật.</li>
+    <li>Làm sạch trước: xoá tên thật khỏi bảng số liệu, đổi thành <code>HS01</code>, <code>TO03</code>; tách riêng phần dữ liệu khỏi mô tả.</li>
+    <li>Nếu tài khoản do trường quản lý: hỏi trước phạm vi được phép tạo và lưu tệp, vì mọi thứ nằm trong không gian lưu trữ của đơn vị.</li>
+  </ul>
+</section>
+<section class="band" id="bat-dau">
+  <h2>3. Mở ở đâu, bật gì</h2>
+  <ol class="steps">
+    <li><b>Mở địa chỉ</b><p>Gõ (aistudio.google.com) vào thanh trình duyệt Chrome hoặc Edge đã cập nhật, đăng nhập bằng tài khoản đã chọn.</p></li>
+    <li><b>Khởi tạo một prompt</b><p>Tìm nút có chữ tạo prompt mới hoặc Gem mới ở bảng chọn chính. Dấu hiệu đã sẵn sàng: soạn được câu mô tả và bấm chạy, không bị quay về trang đăng nhập.</p></li>
+    <li><b>Dán mô tả</b><p>Chép một câu lệnh trong kho câu lệnh, điền các ô vuông thành chi tiết của lớp mình rồi gửi.</p></li>
+    <li><b>Bật chế độ xây dựng ứng dụng</b><p>Tìm bảng chọn chuyển sang xây dựng app để thấy khung mã và vùng xem thử giao diện.</p></li>
+    <li><b>Xem mã</b><p>Mở bảng mã, cuộn hết để chắc chắn CSS và JavaScript nằm trong cùng một tệp.</p></li>
+    <li><b>Tải tệp về</b><p>Lưu HTML vào thư mục bài dạy trên máy, đồng thời giữ một bản trong Drive để lần sau dùng lại.</p></li>
+  </ol>
+</section>
+<section class="band" id="quy-trinh">
+  <h2>4. Quy trình tới sản phẩm</h2>
+  <ol class="steps">
+    <li><b>Chọn một hiện tượng có đáp số kiểm được</b><p>Ưu tiên hiện tượng tính được bằng tay, ví dụ rơi tự do với g = 9,8.<br><em>Được khi:</em> nói rõ đại lượng, đơn vị, khoảng giá trị.<br><em>Chưa được khi:</em> mô tả chung chung kiểu "làm app vật lý hấp dẫn".</p></li>
+    <li><b>Gửi mô tả ràng buộc một tệp, chạy offline</b><p>Yêu cầu rõ CSS và JavaScript cùng tệp, không thư viện ngoài, không cần Internet.<br><em>Được khi:</em> câu gửi có dòng cấm thư viện tải từ mạng.<br><em>Chưa được khi:</em> chấp nhận mã gọi font hay thư viện bên ngoài.</p></li>
+    <li><b>Đọc phản hồi và sửa từng việc một</b><p>Sửa lần lượt: Việt hóa nhãn, tăng cỡ chữ, đổi thang trượt.<br><em>Được khi:</em> mỗi lần gửi một yêu cầu sửa.<br><em>Chưa được khi:</em> mô tả lại từ đầu khiến bản trước mất.</p></li>
+    <li><b>Xuất mã và tải HTML về máy</b><p>Lưu tệp với tên có môn, bài, phiên bản.<br><em>Được khi:</em> tệp nằm trên máy, mở được không cần trình duyệt đang đăng nhập.<br><em>Chưa được khi:</em> chỉ giữ liên kết trong AI Studio.</p></li>
+    <li><b>Mở bằng Chrome trên một máy Windows khác</b><p>Đúp chuột vào tệp, kéo thanh trượt về hai biên, bấm hết nút.<br><em>Được khi:</em> máy thử không nối mạng mà app vẫn chạy.<br><em>Chưa được khi:</em> mới chỉ xem trong vùng xem thử của công cụ.</p></li>
+    <li><b>Nhờ đồng nghiệp đọc mã hoặc tự đọc phần chạy</b><p>Soát xem mã có gửi dữ liệu đi đâu không, có đường dẫn ra bên ngoài không.<br><em>Được khi:</em> mã gọn, không lời gọi ra ngoài.<br><em>Chưa được khi:</em> chưa ai đọc mà đã đưa vào giờ học.</p></li>
+    <li><b>Thử trên bản sao rồi mới nhúng Slides</b><p>Nhân đôi slide, chèn app vào bản sao.<br><em>Được khi:</em> bản sao chạy đúng trong tiết thử.<br><em>Chưa được khi:</em> sửa trực tiếp bài giảng đang dùng.</p></li>
+  </ol>
+</section>
+<section class="band" id="lenh">
+  <h2>5. Câu lệnh dùng với công cụ này</h2>
+  <p class="note-src"><a href="cau-lenh.html#kl-khtn-3">App mô phỏng một tệp HTML</a>: dùng khi cần mô phỏng hiện tượng mà tiết học không làm thật được, ví dụ biến đổi theo thời gian hoặc mạch điện.</p>
+  <p class="note-src"><a href="cau-lenh.html#kl-ngu-van-3">Trò chơi đọc hiểu một tệp HTML</a>: dùng khi cần một màn ôn tập cuối tiết cho một văn bản cụ thể, có chấm đúng sai tại chỗ.</p>
+  <p class="note-src"><a href="cau-lenh.html#kl-cbql-2">Tiện ích Apps Script nhắc tiến độ</a>: dùng khi đã có bảng theo dõi và cần đoạn mã cảnh báo tổ chậm hạn. Dán mã vào trình soạn thảo tiện ích của bảng tính, không chạy trong AI Studio.</p>
+</section>
+<section class="band" id="kiem-chung">
+  <h2>6. Kiểm chứng trước khi dùng</h2>
+  <p>Công cụ tạo ra giao diện đẹp nhanh hơn tạo ra kiến thức đúng. Người duyệt quyết là thầy cô, không phải màn hình xem thử.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Đối tượng kiểm tra</th><th>Cách kiểm tra</th><th>Mốc chấp nhận</th></tr></thead>
+    <tbody>
+      <tr><td>Công thức trong app mô phỏng</td><td>Tính tay một trường hợp rồi so với kết quả app hiển thị</td><td>Trùng khớp ở mọi trường hợp thử, kể hai biên</td></tr>
+      <tr><td>Đáp án và câu hỏi trong trò chơi</td><td>Làm hết một lượt trên giấy trước, sau đó bấm lại trong app</td><td>Không có câu nào sai đáp án hoặc trùng phương án</td></tr>
+      <tr><td>Chạy offline</td><td>Tắt mạng, mở tệp bằng Chrome trên máy Windows của trường</td><td>App hiện đủ nội dung, không ô trống, không chờ tải</td></tr>
+      <tr><td>Hình trên màn hình nhỏ</td><td>Thu cửa sổ trình duyệt còn khoảng 360 px</td><td>Nhãn không tràn, nút bấm được bằng một tay</td></tr>
+      <tr><td>Mã Apps Script</td><td>Chạy thử trên một bảng sao chép, không phải bảng thật</td><td>Chỉ ghi vào ô dự kiến, không xoá dữ liệu cũ</td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section class="band" id="loi">
+  <h2>7. Lỗi thường gặp</h2>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Hiện tượng</th><th>Nguyên nhân hay gặp</th><th>Xử lý</th></tr></thead>
+    <tbody>
+      <tr><td>Trang báo cần đăng nhập lặp lại</td><td>Trình duyệt chặn cookie bên thứ ba hoặc đang bật hai tài khoản cùng lúc</td><td>Đăng xuất hết, mở cửa sổ ẩn danh, đăng nhập một tài khoản duy nhất</td></tr>
+      <tr><td>Vào được nhưng không tạo được prompt</td><td>Tài khoản chưa được bật tính năng hoặc chưa chấp nhận điều khoản lần đầu</td><td>Thử tài khoản khác để phân biệt lỗi cá nhân hay lỗi đơn vị, rồi báo Ban Tổ chức</td></tr>
+      <tr><td>Mở tệp HTML trên máy trường thì trắng trang</td><td>Mã dùng font hoặc thư viện tải từ mạng</td><td>Quay lại AI Studio yêu cầu làm tất cả trong một tệp, không tài nguyên ngoài</td></tr>
+      <tr><td>App chạy trong xem thử nhưng hỏng khi tải về</td><td>Vùng xem thử có môi trường riêng mà trình duyệt thường không có</td><td>Luôn kiểm chứng bằng tệp đã tải về, coi đó là bản thật</td></tr>
+      <tr><td>Nhãn tiếng Anh lẫn lộn, chữ quá nhỏ</td><td>Câu lệnh không nêu ngôn ngữ và cỡ chữ</td><td>Gửi thêm yêu cầu Việt hóa nhãn, tăng cỡ chữ cho phòng học</td></tr>
+      <tr><td>Sửa một chi tiết làm hỏng phần đang tốt</td><td>Gửi mô tả lại từ đầu, bản mã bị viết đè</td><td>Giữ bản mã cũ trong Drive, sửa từng việc một và lưu theo phiên bản</td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section class="band" id="mat-mang">
+  <h2>8. Khi mất mạng hoặc mất quyền</h2>
+  <p>Quy trình tạo mã phụ thuộc mạng, sản phẩm thì không: đã tải tệp HTML về máy và chép ra USB thì tiết học vẫn chạy khi phòng mất kết nối. Lấy tệp mã sớm, đừng đợi phút chót. Mất quyền truy cập tài khoản: phần đã tải về vẫn dùng, phần chưa xuất phải làm lại bằng tài khoản khác.</p>
+  <ul class="check">
+    <li>Giữ bản sao mọi tệp HTML trong USB và trong thư mục nộp trên Drive ngay sau khi xuất.</li>
+    <li>Không có AI Studio: dùng tệp HTML mẫu trên USB, chỉ sửa công thức, khoảng giá trị, nhãn.</li>
+    <li>Muốn sửa mã mà mất mạng: ghi nguyên văn yêu cầu sửa vào phiếu, chờ có mạng thì dán lại, không nhớ miệng.</li>
+    <li>NotebookLM hoặc Docs không thay được phần dựng app, nhưng thay được phần soạn nội dung câu hỏi và phương án.</li>
+  </ul>
+</section>
+
+<div class="pager">
+  <a href="huong-dan.html"><span>Cụm hướng dẫn</span><b>18 công cụ</b></a>
+  <a href="hd-notebooklm.html" style="text-align:right"><span>Đọc tiếp</span><b>NotebookLM</b></a>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p>Học liệu bồi dưỡng chuyên sâu AI, Hệ sinh thái Google và Năng lực số cho cán bộ quản lý, giáo viên THCS Nghệ An · đợt tháng 12/2026.</p></div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

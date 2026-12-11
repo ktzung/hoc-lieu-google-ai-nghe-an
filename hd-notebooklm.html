@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NotebookLM · Hướng dẫn từng bước · Học liệu Google &amp; AI Nghệ An 2026</title>
+<meta name="description" content="Hướng dẫn dựng sổ tra cứu văn bản chỉ đạo, sổ học liệu theo môn và chuyển tệp ghi âm họp thành bản nháp biên bản bằng NotebookLM, kèm mốc nguồn để đối chiếu.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Hướng dẫn công cụ · <span class="pill">Bắt buộc</span></p>
+      <h2 class="page">NotebookLM</h2>
+      <p class="lead">Sổ tay tra cứu chỉ trả lời dựa trên đúng các tệp bạn nạp, mỗi câu trả lời kèm mốc nguồn trỏ về đoạn trích. Trong khoá, nó phục vụ nhóm Cán bộ quản lý đối chiếu văn bản chỉ đạo và soạn biên bản, phục vụ giáo viên dựng sổ học liệu theo môn. Giới hạn lớn nhất: sổ chỉ đúng bằng chất lượng tệp nạp vào.</p>
+    </div>
+    <div class="brand"><span class="mark">NL</span><div><strong style="font-size:14px">Học liệu Google &amp; AI</strong><p class="lead" style="font-size:13px;margin:0">Nghệ An · Đợt bồi dưỡng chuyên sâu</p></div></div>
+  </div>
+</header>
+<nav class="top"><div class="wrap"><ul>
+  <li><a href="index.html">Tổng quan</a></li>
+  <li><a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a></li>
+  <li><a href="quy-trinh-4c.html">Quy trình 4C</a></li>
+  <li><a href="cbql.html">Cán bộ quản lý</a></li>
+  <li><a href="ngu-van.html">Ngữ văn</a></li>
+  <li><a href="toan.html">Toán</a></li>
+  <li><a href="khtn.html">KHTN</a></li>
+  <li><a href="khxh.html">KHXH</a></li>
+  <li><a href="huong-dan.html">Hướng dẫn công cụ</a></li>
+  <li><a href="cau-lenh.html">Kho câu lệnh</a></li>
+  <li><a href="phieu-bai-tap.html">Phiếu bài tập</a></li>
+  <li><a href="rubrik.html">Rubrik</a></li>
+  <li><a href="can-cu.html">Căn cứ</a></li>
+</ul></div></nav>
+<main class="wrap">
+<ul class="toc">
+  <li><a href="#dung-gi">Dùng vào việc gì</a></li>
+  <li><a href="#dieu-kien">Điều kiện trước khi mở</a></li>
+  <li><a href="#bat-dau">Mở ở đâu, bật gì</a></li>
+  <li><a href="#quy-trinh">Quy trình tới sản phẩm</a></li>
+  <li><a href="#lenh">Câu lệnh dùng với công cụ này</a></li>
+  <li><a href="#kiem-chung">Kiểm chứng trước khi dùng</a></li>
+  <li><a href="#loi">Lỗi thường gặp</a></li>
+  <li><a href="#mat-mang">Khi mất mạng hoặc mất quyền</a></li>
+</ul>
+
+<section class="band" id="dung-gi">
+  <h2>1. Dùng vào việc gì</h2>
+  <p>Thông báo của Sở GD&amp;ĐT nêu cơ chế Grounded AI: công cụ chỉ trả lời dựa trên tài liệu người dùng nạp và kèm mốc nguồn trỏ về đoạn trích. Đó là lý do dùng nó để đối chiếu văn bản chỉ đạo thay vì hỏi một trợ lý chung. Ba việc trong khoá: dựng sổ tra cứu văn bản chỉ đạo của phòng, của Sở cùng quy chế của trường; dựng sổ học liệu theo môn cho <a href="khxh.html">KHXH</a> và các môn khác; biến tệp ghi âm cuộc họp thành bản tổng hợp có mục để biên bản soạn nhanh hơn, theo <a href="cbql.html#nhom-d">nhóm d lớp Cán bộ quản lý</a>. Công cụ <strong>không</strong> dùng để sáng tác nội dung mới, trả lời câu hỏi ngoài tệp nạp, thay ý kiến pháp lý, hoặc phát hành biên bản chưa qua người ký.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Việc</th><th>Cách dùng trong khoá</th><th>Đầu ra kiểm tra được</th></tr></thead>
+    <tbody>
+      <tr><td>Đối chiếu văn bản chỉ đạo</td><td>Nạp tệp văn bản gốc và kế hoạch của trường vào một sổ, hỏi bảng ba cột: yêu cầu của cấp trên, phần đã có, khoảng trống.</td><td>Bảng đối chiếu mà mỗi dòng bấm được mốc nguồn về đoạn trích.</td></tr>
+      <tr><td>Sổ học liệu theo môn</td><td>Nạp trích đoạn văn bản, bảng số liệu, quy chế đã làm sạch vào sổ riêng của môn.</td><td>Câu trả lời kèm mốc nguồn dùng cho phiếu bài tập, tiết dạy.</td></tr>
+      <tr><td>Tổng hợp từ tệp ghi âm</td><td>Nạp tệp ghi âm cuộc họp đã có sự đồng ý của người dự, hỏi bản tổng hợp theo mục.</td><td>Bản nháp biên bản bảy mục, có danh sách nghi vấn để nghe lại.</td></tr>
+      <tr><td>Việc không làm</td><td>Hỏi chuyện chung ngoài sổ; nhờ công cụ quyết định thể thức văn bản hay nhân sự.</td><td>Không nhận đầu ra; mọi quyết định thuộc người duyệt.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="band" id="dieu-kien">
+  <h2>2. Điều kiện trước khi mở</h2>
+  <ul class="check">
+    <li>Đăng nhập bằng đúng email sẽ dùng suốt khoá; Drive của tài khoản đó bật được. Dấu hiệu đã sẵn sàng theo <a href="chuan-bi.html#mo-khoa">trang Chuẩn bị</a>: tạo được sổ mới và tải được một tệp lên.</li>
+    <li>Tệp nguồn phải nằm trong Drive của tài khoản sẽ dùng; tệp lưu ở máy hoặc ở tài khoản khác thì chuyển vào Drive trước.</li>
+    <li>Trước khi nạp, loại khỏi tệp: họ tên học sinh, ngày sinh, số điện thoại, email, mã định danh, ảnh rõ mặt của học sinh; thay bằng mã như <code>HS01</code>, <code>GV01</code>.</li>
+    <li>Không nạp: văn bản có độ mật, kết luận kỷ luật, đơn thư, hồ sơ sức khỏe, danh sách thu nộp hoặc miễn giảm gắn tên, mật khẩu quản trị.</li>
+    <li>Tệp ghi âm chỉ được nạp khi người dự đồng ý ghi và đồng ý cho xử lý trên công cụ.</li>
+    <li>Một số giới hạn nạp hoặc tính năng tổng hợp có thể phụ thuộc gói của tài khoản. Nếu công cụ chặn, kiểm tra ngay trên tài khoản của chính bạn và báo cáo viên; trang này không cam kết mức cụ thể.</li>
+  </ul>
+</section>
+
+<section class="band" id="bat-dau">
+  <h2>3. Mở ở đâu, bật gì</h2>
+  <ol class="steps">
+    <li><b>Mở công cụ</b><p>Vào địa chỉ (notebooklm.google.com) bằng tài khoản đã chuẩn bị; nếu màn hình báo chưa bật Drive, quay lại <a href="chuan-bi.html">trang Chuẩn bị</a>.</p></li>
+    <li><b>Tạo sổ đầu tiên</b><p>Bấm tạo sổ mới, đặt tên theo mảng công tác, ví dụ <code>Sổ Van-ban-chi-dao</code>. Một sổ chỉ nên chứa một chủ đề để câu trả lời không lẫn nguồn.</p></li>
+    <li><b>Nạp tệp từ Drive</b><p>Tìm nút thêm nguồn, chọn tệp văn bản đã làm sạch. Đợi đến khi tệp hiện trong danh sách nguồn bên trái với trạng thái đã xử lý xong.</p></li>
+    <li><b>Thử một câu có mốc nguồn</b><p>Gõ một câu hỏi mà đáp án chắc chắn nằm trong tệp vừa nạp; câu trả lời đạt phải kèm mốc nguồn bấm được về đoạn trích.</p></li>
+    <li><b>Chuẩn bị sổ cho buổi thực hành</b><p>Tạo thêm sổ <code>So Buoi-hop</code> để nạp tệp ghi âm và sổ riêng theo môn nếu bạn dạy <a href="khtn.html">KHTN</a> hay <a href="ngu-van.html">Ngữ văn</a>.</p></li>
+  </ol>
+</section>
+
+<section class="band" id="quy-trinh">
+  <h2>4. Quy trình tới sản phẩm: sổ đối chiếu và bản nháp biên bản</h2>
+  <ol class="steps">
+    <li><b>Lập sổ và nạp văn bản chỉ đạo</b><p>Tải tệp văn bản chỉ đạo từ cổng thông tin chính thức về Drive, nạp cùng kế hoạch của trường vào một sổ.</p><p><b>Được khi</b> cả hai tệp hiện trong danh sách nguồn. <b>Chưa được khi</b> tệp scan không có lớp chữ được chấp nhận nhưng không trích được đoạn nào.</p></li>
+    <li><b>Lập phiếu nguồn cho từng tệp</b><p>Ghi tên văn bản, cơ quan ban hành, ngày ban hành, đường dẫn gốc, ngày tải vào một tệp riêng; đây là căn cứ thật, không lấy từ bộ nhớ công cụ.</p><p><b>Được khi</b> mỗi tệp trong sổ có một dòng phiếu. <b>Chưa được khi</b> còn tệp không rõ nguồn gốc.</p></li>
+    <li><b>Hỏi bảng đối chiếu ba cột</b><p>Dán câu lệnh <a href="cau-lenh.html#kl-khxh-1">truy vấn có mốc nguồn</a>, yêu cầu cột khoảng trống kèm việc bổ sung và mốc thời gian.</p><p><b>Được khi</b> mỗi dòng trả lời bấm mốc nguồn thấy đúng đoạn trích. <b>Chưa được khi</b> công cụ trả lời mà sổ đang thiếu văn bản liên quan.</p></li>
+    <li><b>Nạp tệp ghi âm vào sổ họp</b><p>Đưa tệp ghi âm cuộc họp vào sổ riêng, chờ công cụ xử lý xong tệp.</p><p><b>Được khi</b> hỏi thử về một nội dung nói rõ trong họp và công cụ trích lại đúng. <b>Chưa được khi</b> âm thanh lẫn nhiều người mà chưa nghe mẫu.</p></li>
+    <li><b>Sinh bản nháp biên bản bảy mục</b><p>Dán câu lệnh <a href="cau-lenh.html#kl-cbql-4">bản nháp biên bản</a>; khai riêng tên cuộc họp, chủ tọa, thư ký vì công cụ không suy ra từ file ghi âm.</p><p><b>Được khi</b> bản nháp đủ bảy mục và có danh sách nghi vấn. <b>Chưa được khi</b> bản nháp thiếu mục nghi vấn: hỏi lại trước khi dùng.</p></li>
+    <li><b>Nghe lại các điểm nghi vấn</b><p>Vừa nghe lại vừa sửa từng tên riêng, chức danh, con số, ngày tháng, kết quả biểu quyết.</p><p><b>Được khi</b> mọi điểm trong danh sách nghi vấn đã xác nhận. <b>Chưa được khi</b> còn bất kỳ dòng nào chưa nghe lại.</p></li>
+    <li><b>Bàn giao để duyệt và ký</b><p>Chép bản nháp sang văn bản của trường, thư ký đối chiếu ghi chú tay, trình chủ tọa ký; lưu lại danh sách tệp đã nạp.</p><p><b>Được khi</b> người duyệt ghi rõ đã sửa gì. <b>Chưa được khi</b> định phát hành nguyên bản xuất của công cụ.</p></li>
+  </ol>
+</section>
+
+<section class="band" id="lenh">
+  <h2>5. Câu lệnh dùng với công cụ này</h2>
+  <p>Dùng <a href="cau-lenh.html#kl-khxh-1">Truy vấn NotebookLM có mốc nguồn</a> khi cần đối chiếu kế hoạch trường với văn bản chỉ đạo hoặc rút số liệu kèm nguồn từ sổ học liệu của môn.</p>
+  <p>Dùng <a href="cau-lenh.html#kl-cbql-4">Bản nháp biên bản họp từ tệp ghi âm</a> khi một cuộc họp đã có tệp ghi âm nạp vào sổ và cần khung bảy mục để thư ký hoàn thiện.</p>
+  <p class="note-src">Nguồn: <a href="cau-lenh.html">kho câu lệnh</a>, hai mục <code>kl-khxh-1</code> và <code>kl-cbql-4</code>; dán nguyên văn rồi thay phần trong ngoặc vuông.</p>
+</section>
+
+<section class="band" id="kiem-chung">
+  <h2>6. Kiểm chứng trước khi dùng</h2>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Đối tượng</th><th>Cách kiểm tra</th><th>Mốc chấp nhận</th></tr></thead>
+    <tbody>
+      <tr><td>Mỗi câu trả lời quan trọng</td><td>Bấm mốc nguồn, đọc hết đoạn trích được trỏ tới.</td><td>Đoạn trích nói đúng nghĩa câu trả lời; không khớp thì cắt câu đó.</td></tr>
+      <tr><td>Dòng căn cứ pháp lý trong văn bản</td><td>Mở tệp gốc theo phiếu nguồn đối chiếu, không tin số hiệu công cụ tự thêm.</td><td>Mọi căn cứ có tệp gốc; dòng chưa mở tệp thì xóa.</td></tr>
+      <tr><td>Bản nháp biên bản</td><td>Nghe lại toàn bộ đoạn chứa tên riêng, chức danh, con số, biểu quyết.</td><td>Danh sách nghi vấn về không; số liệu biểu quyết đúng như băng.</td></tr>
+      <tr><td>Quyền quyết định</td><td>Người duyệt ký tên vào bản cuối, ghi rõ phần đã sửa.</td><td>Người duyệt quyết, không phải công cụ; bản xuất luôn là bản nháp.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section class="band" id="loi">
+  <h2>7. Lỗi thường gặp</h2>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Hiện tượng</th><th>Nguyên nhân hay gặp</th><th>Xử lý</th></tr></thead>
+    <tbody>
+      <tr><td>Không tải được tệp lên</td><td>Tệp quá lớn, tệp scan không có lớp chữ, hoặc định dạng không hỗ trợ (sự cố đã ghi ở <a href="chuan-bi.html#su-co">trang Xử lý sự cố</a>).</td><td>Cắt thành tệp nhỏ hơn hoặc dán trực tiếp văn bản vào sổ.</td></tr>
+      <tr><td>Công cụ im lặng hoặc trả lời lệch</td><td>Sổ thiếu đúng văn bản, dữ liệu đang hỏi.</td><td>Nạp thêm nguồn rồi hỏi lại; đừng chấp nhận câu "không có thông tin" khi chưa kiểm danh sách nguồn.</td></tr>
+      <tr><td>Câu trả lời không có mốc nguồn</td><td>Hỏi chung chung ngoài phạm vi tệp nạp.</td><td>Hỏi lại theo từng văn bản cụ thể, yêu cầu trích kèm nguồn.</td></tr>
+      <tr><td>Tổng hợp từ ghi âm mất ý kiến khác</td><td>Nhiều người nói chồng, âm vang, giọng địa phương.</td><td>Đối chiếu ghi chú tay của thư ký; nghe lại các đoạn nghi vấn trước khi trình ký.</td></tr>
+      <tr><td>Mở sổ thấy trống</td><td>Đang đăng nhập email khác email đã tạo sổ.</td><td>Đăng xuất, vào lại đúng tài khoản theo phiếu ghi ở <a href="chuan-bi.html">trang Chuẩn bị</a>.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="band" id="mat-mang">
+  <h2>8. Khi mất mạng hoặc mất quyền</h2>
+  <p>Sổ nằm trên máy chủ của Google; mất mạng là mất hoàn toàn khả năng truy vấn. Vì vậy trước buổi thực hành, xuất các bảng đối chiếu và bản tổng hợp đang dùng sang văn bản của trường, chép ra USB kèm tệp nguồn gốc. Khi mất quyền tài khoản, người được ủy quyền trong trường mở bản xuất để tiếp tục, không cho ai dùng nhờ mật khẩu (quy tắc ở <a href="chuan-bi.html#antoan">mục an toàn dữ liệu</a>).</p>
+  <ul class="check">
+    <li>Đối chiếu văn bản chỉ đạo bằng tìm kiếm trong tệp gốc đã tải về máy, theo phương án nhóm d ở <a href="cbql.html#offline">trang Cán bộ quản lý</a>.</li>
+    <li>Biên bản viết tay theo đúng bảy mục của câu lệnh <code>kl-cbql-4</code>, đánh dấu chỗ chưa nghe lại được.</li>
+    <li>Giữ danh sách tệp đã nạp và phiếu nguồn trong một tệp văn bản lưu cục bộ để đối chiếu và giải trình.</li>
+  </ul>
+</section>
+
+<div class="pager">
+  <a href="huong-dan.html"><span>Cụm hướng dẫn</span><b>18 công cụ</b></a>
+  <a href="hd-veo-3.html" style="text-align:right"><span>Đọc tiếp</span><b>Veo 3</b></a>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p>Học liệu bồi dưỡng chuyên sâu AI, Hệ sinh thái Google và Năng lực số cho cán bộ quản lý, giáo viên THCS Nghệ An — đợt tháng 12/2026.</p></div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

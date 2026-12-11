@@ -29,6 +29,8 @@ Cần Node 18+. Không có dependency, không có bước cài đặt.
 | `toan.html` | Bộ đề phân hóa tự chấm trên Forms/LaTeX + slide hình học | Khối Toán |
 | `khtn.html` | Video mô phỏng thí nghiệm + web app tương tác | Khối Lý, Hóa, Sinh |
 | `khxh.html` | Bản đồ/số liệu kiểm chứng bằng Grounded AI + tình huống pháp luật | Khối Sử, Địa, GDKT&amp;PL |
+| `huong-dan.html` | Cụm hướng dẫn từng công cụ: bảng 18 công cụ, đường đọc theo nhóm, thứ tự làm quen, quy ước viết | Mọi người dùng |
+| `hd-<tool>.html` | 18 trang hướng dẫn thao tác chi tiết, mỗi công cụ một trang: `hd-gemini`, `hd-ai-studio`, `hd-notebooklm`, `hd-veo-3`, `hd-canvas`, `hd-gems`, `hd-appsheet`, `hd-forms`, `hd-calendar`, `hd-gmail`, `hd-docs`, `hd-sheets`, `hd-slides`, `hd-drive`, `hd-apps-script`, `hd-canva`, `hd-chatgpt`, `hd-claude` | Trước và trong buổi thực hành |
 | `cau-lenh.html` | Kho câu lệnh lọc theo nhóm — **sinh tự động**, sửa ở trang nguồn rồi build lại | Dùng chung |
 | `phieu-bai-tap.html` | 5 phiếu bài tập + phiếu tự kiểm | Phát tại lớp |
 | `rubrik.html` | Tiêu chí chung, tiêu chí riêng từng nhóm, cách tính điểm, biên bản chấm | Chấm chéo |
@@ -52,6 +54,11 @@ Cần Node 18+. Không có dependency, không có bước cài đặt.
 Sửa trực tiếp tệp `.html` của trang tương ứng, chạy lại `node scripts/kiem-tra.mjs`.
 Riêng `cau-lenh.html` và `cau-lenh.txt` **không sửa tay**: câu lệnh nằm trong trang nguồn, chạy
 `node scripts/build-kho-cau-lenh.mjs` để dựng lại.
+
+18 trang `hd-*.html` viết theo `scripts/khuon-huong-dan.md`: tám mục có id cố định, chỉ dùng lớp CSS đã có,
+không khối câu lệnh mới (trang hướng dẫn liên kết về `cau-lenh.html#kl-...`), không đường dẫn ra ngoài,
+không nêu đường dẫn đầy đủ của các miền Drive/Docs/Sheets/Sites. Thêm công cụ mới thì chép một trang
+`hd-` làm mẫu, khai ở bảng trong `huong-dan.html` và nối `pager` của trang đứng trước.
 
 ## GitHub Pages
 

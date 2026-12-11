@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gemini · Hướng dẫn từng bước · Học liệu Google &amp; AI Nghệ An 2026</title>
+<meta name="description" content="Hướng dẫn thao tác Gemini cho giáo viên và cán bộ quản lý THCS Nghệ An: tìm ý cho dàn ý 4C, tóm tắt tệp, viết lại theo độ dài, khởi động bản nháp văn bản quản lý, kiểm chứng trước khi dùng.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Hướng dẫn công cụ · <span class="pill">Bắt buộc</span></p>
+      <h2 class="page">Gemini</h2>
+      <p class="lead">Gemini đảm nhận chặng tìm ý của quy trình 4C: dàn ý kịch bản tiết học, bản tóm tắt tệp, đoạn viết lại theo độ dài và đối tượng, khung mở đầu cho văn bản quản lý, nhận xét từ bảng số liệu. Giới hạn lớn nhất cần nhớ ngay từ đầu: máy chỉ làm bản nháp, mọi con số và tên riêng phải do chính thầy cô đối chiếu với hồ sơ gốc trước khi nộp.</p>
+    </div>
+    <div class="brand"><span class="mark">GM</span><div><strong style="font-size:14px">Học liệu Google &amp; AI</strong><p class="lead" style="font-size:13px;margin:0">Nghệ An · Đợt bồi dưỡng chuyên sâu</p></div></div>
+  </div>
+</header>
+<nav class="top"><div class="wrap"><ul>
+  <li><a href="index.html">Tổng quan</a></li>
+  <li><a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a></li>
+  <li><a href="quy-trinh-4c.html">Quy trình 4C</a></li>
+  <li><a href="cbql.html">Cán bộ quản lý</a></li>
+  <li><a href="ngu-van.html">Ngữ văn</a></li>
+  <li><a href="toan.html">Toán</a></li>
+  <li><a href="khtn.html">KHTN</a></li>
+  <li><a href="khxh.html">KHXH</a></li>
+  <li><a href="huong-dan.html">Hướng dẫn công cụ</a></li>
+  <li><a href="cau-lenh.html">Kho câu lệnh</a></li>
+  <li><a href="phieu-bai-tap.html">Phiếu bài tập</a></li>
+  <li><a href="rubrik.html">Rubrik</a></li>
+  <li><a href="can-cu.html">Căn cứ</a></li>
+</ul></div></nav>
+<main class="wrap">
+<ul class="toc">
+  <li><a href="#dung-gi">Dùng vào việc gì</a></li>
+  <li><a href="#dieu-kien">Điều kiện trước khi mở</a></li>
+  <li><a href="#bat-dau">Mở ở đâu, bật gì</a></li>
+  <li><a href="#quy-trinh">Quy trình tới sản phẩm</a></li>
+  <li><a href="#khuon-lenh">Câu lệnh dùng với công cụ này</a></li>
+  <li><a href="#kiem-chung">Kiểm chứng trước khi dùng</a></li>
+  <li><a href="#loi-thuong-gap">Lỗi thường gặp</a></li>
+  <li><a href="#mat-mang">Khi mất mạng hoặc mất quyền</a></li>
+</ul>
+<section class="band" id="dung-gi">
+  <h2>1. Dùng vào việc gì</h2>
+  <p>Trong khoá này Gemini là chỗ gõ câu hỏi và nhận bản nháp nhanh nhất. Năm việc dưới đây là đúng phạm vi dùng tại lớp; mỗi việc trỏ tới một sản phẩm nộp của nhóm.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Việc</th><th>Thao tác chính</th><th>Phục vụ sản phẩm nộp</th></tr></thead>
+    <tbody>
+      <tr><td>Tìm ý cho dàn ý 4C</td><td>Dán nguyên văn yêu cầu cần đạt, môn, lớp, sĩ số, thiết bị; yêu cầu trả về bảng bốn hàng sáu cột.</td><td>Kịch bản tiết học ở <a href="quy-trinh-4c.html#chang-2">chặng dàn ý</a>, dùng cho cả <a href="ngu-van.html">Ngữ văn</a>, <a href="toan.html">Toán</a>, <a href="khtn.html">KHTN</a>, <a href="khxh.html">KHXH</a>.</td></tr>
+      <tr><td>Tóm tắt tệp</td><td>Gắn tệp đã dọn dữ liệu cá nhân rồi hỏi theo mục cần: nội dung, số liệu, việc còn tồn.</td><td>Bản tóm tắt báo cáo kỳ cho <a href="cbql.html">Cán bộ quản lý</a>.</td></tr>
+      <tr><td>Viết lại theo độ dài và đối tượng</td><td>Dán đoạn gốc, nêu rõ người đọc và số chữ tối đa, giữ nguyên thuật ngữ trong chương trình.</td><td>Lời dẫn và phiếu học tập ngắn cho mọi nhóm.</td></tr>
+      <tr><td>Khởi động bản nháp văn bản quản lý</td><td>Yêu cầu khung đề mục trước, điền dữ liệu thật của trường vào sau; không xin bản hoàn chỉnh.</td><td>Khung kế hoạch năm học, báo cáo sơ kết của nhóm <a href="cbql.html">Cán bộ quản lý</a>.</td></tr>
+      <tr><td>Chuyển bảng số liệu thành nhận xét</td><td>Dán bảng đã ẩn danh, xin ba nhận xét và hai câu hỏi cần làm rõ, cấm suy diễn thêm.</td><td>Nhận xét trong hồ sơ <a href="khxh.html">KHXH</a> và <a href="cbql.html">Cán bộ quản lý</a>.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout warn"><strong>Gemini không dùng để làm gì</strong><p>Không dùng để quyết định xếp loại hay kỷ luật học sinh, không thay người ký văn bản, không đưa số liệu chưa kiểm chứng vào báo cáo. Ba việc này thuộc người đọc; kết quả của máy chỉ là đầu vào để xem xét.</p></div>
+</section>
+<section class="band" id="dieu-kien">
+  <h2>2. Điều kiện trước khi mở</h2>
+  <ul class="check">
+    <li>Một tài khoản duy nhất dùng suốt khoá, ghi sẵn địa chỉ email đó vào <a href="phieu-bai-tap.html">phiếu bài tập</a>. Không dùng email của trường cho việc thử nghiệm nếu chưa được phép, vì tệp tạo ra nằm trong không gian lưu trữ của đơn vị.</li>
+    <li>Tài khoản phải thuộc không gian làm việc đã bật cho giáo viên. Dấu hiệu nhận biết nằm ở mục 3 dưới đây; nếu chưa bật thì phần hỏi đáp vẫn dùng được.</li>
+    <li>Được phép nạp: giáo án bản mềm của một bài sắp dạy, đoạn trích văn bản, đề thi, phiếu học tập, bảng số liệu của lớp mình.</li>
+    <li>Không nạp: họ tên học sinh, ngày sinh, số điện thoại, email, mã định danh, ảnh rõ mặt và bất kỳ thông tin nào khác của người học.</li>
+    <li>Làm sạch trước khi dán: đổi tên học sinh thành mã như <code>HS01</code>, bỏ hết trường thông tin cá nhân, rồi dò lại một lượt bằng cách tìm họ và tên đệm trong văn bản.</li>
+    <li>Tính năng gắn với gói nâng cấp có mức tham khảo khoảng 250.000 đồng/năm theo ưu đãi giáo dục. Con số này chỉ là tham khảo tại thời điểm ban hành văn bản; thầy cô tự kiểm tra giá và điều khoản trên trang thanh toán của tài khoản mình trước khi trả tiền. Chi tiết ở <a href="chuan-bi.html#mo-khoa">mục mở khóa</a>.</li>
+    <li>Không đưa mật khẩu cho bất kỳ ai, kể cả người giới thiệu là hỗ trợ nâng cấp gói.</li>
+  </ul>
+</section>
+<section class="band" id="bat-dau">
+  <h2>3. Mở ở đâu, bật gì</h2>
+  <ol class="steps">
+    <li><b>Mở trang và kiểm tra tài khoản</b><p>Gõ địa chỉ (gemini.google.com) trên trình duyệt Chrome hoặc Edge đã cập nhật, đăng nhập bằng đúng email sẽ dùng đi tập huấn. Nhìn biểu tượng tài khoản ở góc trang để đọc email hiện ra; nếu thấy hai tài khoản cùng bật, đăng xuất hết rồi vào lại một tài khoản duy nhất.</p></li>
+    <li><b>Thử một câu hỏi</b><p>Gõ một câu ngắn về môn mình dạy rồi gửi. Dấu hiệu đã sẵn sàng: gõ được câu hỏi và thấy tùy chọn gắn tài liệu Drive hoặc Gmail vào câu trả lời.</p></li>
+    <li><b>Nếu không thấy tùy chọn gắn tài liệu</b><p>Coi như tài khoản chưa được bật trong không gian làm việc của đơn vị. Phần hỏi đáp vẫn dùng bình thường bằng cách dán trực tiếp văn bản đã ẩn danh; ghi lại hiện tượng và báo Ban Tổ chức trong buổi học.</p></li>
+    <li><b>Kiểm tra điều khoản quyền riêng tư</b><p>Xem tài khoản của mình có tùy chọn cho phép dùng nội dung để cải thiện sản phẩm hay không, tắt tùy chọn đó trước khi nạp tài liệu có thông tin cá nhân. Giao diện đổi theo phiên bản nên hãy tìm mục có chữ liên quan tới hoạt động hoặc dữ liệu.</p></li>
+    <li><b>Mở sẵn một tệp văn bản để chứa kết quả</b><p>Mở Google Docs với tên tệp theo bài dạy, để chép bản nháp sang ngay sau mỗi câu trả lời. Câu trả lời nằm lại trong lịch sử trò chuyện thì đồng nghiệp không sửa được hộ.</p></li>
+  </ol>
+</section>
+<section class="band" id="quy-trinh">
+  <h2>4. Quy trình tới sản phẩm</h2>
+  <p>Đường đi dưới đây tạo ra kịch bản 4C đã duyệt, tức đầu vào của chặng xuất slide. Chạy liền mạch khoảng 25 phút.</p>
+  <ol class="steps">
+    <li><b>Chọn một tiết cụ thể</b><p>Lấy bài sắp dạy trong phân phối chương trình của trường, mở tệp giáo án và bảng số liệu lớp nếu có.</p><p class="note-src"><b>Được khi</b> bạn chép nguyên văn được yêu cầu cần đạt. <b>Chưa được khi</b> chỉ nhớ mang tên bài.</p></li>
+    <li><b>Dán câu lệnh khuôn</b><p>Mở <a href="cau-lenh.html#kl-chung-1">dàn ý 4C dùng cho mọi môn</a> trong kho, bấm Sao chép, dán vào ô hỏi, điền hết phần trong ngoặc vuông.</p><p class="note-src"><b>Được khi</b> mọi chỗ trống đều có số liệu của lớp bạn. <b>Chưa được khi</b> còn nguyên dòng để trống, vì máy sẽ tự sáng tác phần đó.</p></li>
+    <li><b>Ép kết quả về dạng bảng</b><p>Nếu bản trả lời là văn xuôi liền mạch, yêu cầu viết lại thành bảng bốn hàng, mỗi hàng đủ sáu cột, tổng phút bằng đúng thời lượng bạn đã khai.</p><p class="note-src"><b>Được khi</b> đếm đủ bốn hàng và sáu cột. <b>Chưa được khi</b> máy gộp cột hoặc tự thêm hoạt động thứ năm.</p></li>
+    <li><b>Soi tên học sinh và số liệu trong bản nháp</b><p>Tìm thủ công các tên riêng, ngày sinh, con số không có trong đầu vào; thay bằng mã hoặc xóa.</p><p class="note-src"><b>Được khi</b> mọi con số đều truy về tệp gốc của bạn. <b>Chưa được khi</b> còn một số liệu không rõ lấy từ đâu.</p></li>
+    <li><b>Sửa bằng tay trên tệp văn bản</b><p>Chép sang Google Docs, chia lại thời lượng cho khớp thực tế lớp mình, đánh dấu <code>[cần kiểm chứng]</code> vào chỗ chưa chắc. Đây là <a href="quy-trinh-4c.html#chang-3">chặng người duyệt</a>, không giao cho máy.</p><p class="note-src"><b>Được khi</b> bạn đổi được ít nhất hai chỗ và dàn ý còn dấu sửa của tay bạn. <b>Chưa được khi</b> bạn chép nguyên bản về nộp.</p></li>
+    <li><b>Chạy tiếp một câu hỏi hẹp</b><p>Từ dàn ý đã duyệt, xin ba điểm dễ làm tiết học thất bại và hai vị trí nên chèn video, mỗi vị trí kèm câu hỏi mà video phải trả lời.</p><p class="note-src"><b>Được khi</b> các điểm này gắn với đặc điểm học sinh bạn đã khai. <b>Chưa được khi</b> thay tên bài khác vào mà vẫn dùng được.</p></li>
+  </ol>
+</section>
+<section class="band" id="khuon-lenh">
+  <h2>5. Câu lệnh dùng với công cụ này</h2>
+  <p>Bản câu lệnh chỉ nằm ở kho để một nguồn duy nhất. Mở liên kết, bấm Sao chép ngay trên trang đó rồi dán vào ô hỏi.</p>
+  <p class="note-src"><a href="cau-lenh.html#kl-chung-1">Dàn ý 4C dùng cho mọi môn</a> · dùng khi bạn cần khung bốn hoạt động sáu cột cho một tiết bất kỳ, kể cả buổi đầu tiên chưa quen công cụ.</p>
+  <p class="note-src"><a href="cau-lenh.html#kl-ngu-van-1">Kịch bản 4C cho một tiết Ngữ văn</a> · dùng cho nhóm Ngữ văn, khi tiết học có đoạn trích văn bản cần hoạt động đọc hiểu và sản phẩm viết.</p>
+  <p class="note-src"><a href="cau-lenh.html#kl-cbql-1">Khung kế hoạch năm học, báo cáo sơ kết</a> · dùng cho cán bộ quản lý, khi cần bộ đề mục và tiến độ để điền số liệu thật của trường vào.</p>
+</section>
+<section class="band" id="kiem-chung">
+  <h2>6. Kiểm chứng trước khi dùng</h2>
+  <p>Người duyệt quyết, công cụ không quyết. Trước khi đưa một bản nháp vào hồ sơ, làm bốn việc sau.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Đối tượng</th><th>Cách kiểm tra</th><th>Mốc chấp nhận</th></tr></thead>
+    <tbody>
+      <tr><td>Yêu cầu cần đạt, tên bài, cấp lớp</td><td>Đối chiếu phân phối chương trình trường đang dùng; cột ánh xạ theo mẫu kế hoạch bài dạy ở <a href="can-cu.html#bon-vb">trang Căn cứ</a>.</td><td>Chép đúng nguyên văn, không tự đặt tên hoạt động ngoài mẫu.</td></tr>
+      <tr><td>Mọi con số trong nhận xét</td><td>Mở tệp gốc đã ẩn danh, dò từng số xuất hiện trong bản trả lời.</td><td>Số nào cũng có trong bảng bạn dán; số không truy được nguồn thì xóa.</td></tr>
+      <tr><td>Thông tin cá nhân còn sót</td><td>Tìm trong bản dán ra các họ tên thật, chuỗi ngày sinh, số điện thoại.</td><td>Không còn tên thật nào; chỉ còn mã học sinh.</td></tr>
+      <tr><td>Bản nháp văn bản quản lý</td><td>Đọc toàn bộ, sửa thể thức, rà thẩm quyền ban hành theo hướng dẫn của trường.</td><td>Người ký đã đọc hết, sửa số liệu và tự chịu trách nhiệm nội dung phát hành.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section class="band" id="loi-thuong-gap">
+  <h2>7. Lỗi thường gặp</h2>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Hiện tượng</th><th>Nguyên nhân hay gặp</th><th>Xử lý ngay</th></tr></thead>
+    <tbody>
+      <tr><td>Tệp và lịch sử trò chuyện lưu nhầm sang nơi khác</td><td>Hai tài khoản đăng nhập cùng lúc, email ở góc trang không phải email bạn định dùng.</td><td>Đăng xuất hết, mở cửa sổ ẩn danh nếu cần, chỉ đăng nhập một tài khoản duy nhất rồi kiểm tra lại email.</td></tr>
+      <tr><td>Câu trả lời dài bị cắt giữa chừng</td><td>Một lượt trả lời có giới hạn độ dài.</td><td>Gửi tiếp yêu cầu viết tiếp đúng phần còn lại, ghi rõ đang dừng ở mục nào; không bắt máy viết lại từ đầu vì bản mới sẽ đổi ý.</td></tr>
+      <tr><td>Không thấy tùy chọn gắn tài liệu Drive, Gmail</td><td>Tài khoản chưa được bật trong không gian làm việc của đơn vị.</td><td>Vẫn dùng phần hỏi đáp bằng cách dán văn bản đã ẩn danh, báo lại Ban Tổ chức để xử lý quyền.</td></tr>
+      <tr><td>Máy thêm sự kiện, trích dẫn, số liệu không có trong đầu vào</td><td>Câu lệnh thiếu ràng buộc chỉ dùng dữ liệu người dùng đưa.</td><td>Dán lại đủ phần dữ liệu kèm ràng buộc, chạy lại, đánh dấu chỗ cần kiểm chứng trước khi nộp.</td></tr>
+      <tr><td>Kịch bản chung chung, chia thời lượng đều máy móc</td><td>Thiếu sĩ số, trình độ, thiết bị có ở lớp.</td><td>Bổ sung ba thông tin đó vào đầu câu lệnh và yêu cầu tổng phút khớp thời lượng thật.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section class="band" id="mat-mang">
+  <h2>8. Khi mất mạng hoặc mất quyền</h2>
+  <p>Mất mạng chỉ làm mất phần gõ, không làm mất việc. Chuyển sang bản giấy và tệp lưu sẵn, khi có mạng thì dán lại nguyên văn câu lệnh đã ghi chép. Các trang khác trong bộ học liệu cũng mở được khi mạng yếu vì không gọi tài nguyên bên ngoài.</p>
+  <ul class="check">
+    <li>In <a href="phieu-bai-tap.html">phiếu bài tập</a> và bảng sáu cột của chặng dàn ý ra giấy, viết tay kịch bản cho một tiết.</li>
+    <li>Dùng <a href="cau-lenh.html#offline">kho câu lệnh bản văn</a> hoặc mở tệp <code>cau-lenh.txt</code> trên USB để đọc và chép bằng tay.</li>
+    <li>Giữ bản sao sản phẩm trên USB hoặc ổ cứng di động; phần soạn thảo văn bản vẫn làm được trên tệp đã tải về.</li>
+    <li>Phần tìm ý và viết lại do Gemini đảm nhận khi có mạng: ghi lại câu lệnh đã dùng vào phiếu để nhập lại sau, kết quả vẫn thuộc bản đã duyệt trên giấy.</li>
+    <li>Phần video và mô phỏng chưa làm được thì thay bằng ảnh tĩnh có hiệu ứng chuyển trong slide, theo <a href="chuan-bi.html#su-co">hướng xử lý sự cố</a>.</li>
+  </ul>
+</section>
+<div class="pager">
+  <a href="huong-dan.html"><span>Cụm hướng dẫn</span><b>18 công cụ</b></a>
+  <a href="hd-ai-studio.html" style="text-align:right"><span>Đọc tiếp</span><b>Google AI Studio</b></a>
+</div>
+</main>
+<footer class="site"><div class="wrap"><p>Học liệu bồi dưỡng chuyên sâu AI, Hệ sinh thái Google và Năng lực số cho cán bộ quản lý, giáo viên THCS Nghệ An — đợt tháng 12/2026.</p></div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
