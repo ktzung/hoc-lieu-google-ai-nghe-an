@@ -123,6 +123,20 @@ const cancu = readFileSync(join(root, "can-cu.html"), "utf8");
 assert.ok(/NC1[\s\S]{0,400}(chưa|Không)/.test(cancu), "can-cu.html: chưa ghi rõ trạng thái NC1");
 assert.ok(/quy ước của tài liệu bồi dưỡng/.test(cancu), "can-cu.html: thiếu nhãn quy ước cho mã chỉ báo");
 
+// Cum huong dan tung cong cu: du 18 trang, moi trang du 8 muc, trang tong phai neu ten.
+const hdPages = pages.filter((f) => f.startsWith("hd-"));
+assert.ok(hdPages.length >= 18, "cụm hướng dẫn mới có " + hdPages.length + " trang, phải đủ 18 công cụ");
+const hub = readFileSync(join(root, "huong-dan.html"), "utf8");
+for (const f of hdPages) {
+  const s = readFileSync(join(root, f), "utf8");
+  assert.ok(hub.includes('href="' + f + '"'), "huong-dan.html không liên kết tới " + f);
+  for (const id of ["dung-gi", "dieu-kien", "bat-dau", "quy-trinh", "lenh", "kiem-chung", "loi", "mat-mang"]) {
+    assert.ok(new RegExp('id="' + id + '"').test(s), f + ": thiếu mục #" + id + " theo khuôn");
+  }
+  assert.ok(!/<div class="prompt">/.test(s), f + ": trang hướng dẫn không chứa khối câu lệnh — liên kết về cau-lenh.html");
+  assert.ok(/href="huong-dan\.html"/.test(s), f + ": thiếu pager về trang tổng huong-dan.html");
+}
+
 console.log("PASS: " + pages.length + " trang · " + totalLinks + " liên nội bộ đều còn sống · 0 liên kết ngoài · 0 CJK · 0 emoji");
 console.log("PASS: site.css/site.js không gọi tài nguyên ngoài");
 if (bao.length) console.log("LƯU Ý:\n  " + bao.join("\n  "));
