@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" role="img" font-family="Segoe UI, Roboto, Arial, sans-serif">
+  <rect width="900" height="340" fill="#f7faf8"/>
+  <text x="20" y="34" font-size="18" font-weight="bold" fill="#123b2e">Bốn mức của mỗi tiêu chí</text>
+  <text x="20" y="58" font-size="13" fill="#5d7168">Mức 3 là ngưỡng đạt chuẩn nộp. Mức 4 không phải để khen, mà nói sản phẩm sống được ngoài trường.</text>
+
+  <rect x="24" y="212" width="196" height="92" rx="12" fill="#fbeaea" stroke="#a8500f"/>
+  <text x="44" y="248" font-size="22" font-weight="bold" fill="#a8500f">Mức 1</text>
+  <text x="44" y="272" font-size="12.5" fill="#5d3a2a">Chưa đạt: không mở</text>
+  <text x="44" y="290" font-size="12.5" fill="#5d3a2a">được hoặc số bịa.</text>
+
+  <rect x="246" y="176" width="196" height="128" rx="12" fill="#fdf2e6" stroke="#d9922f"/>
+  <text x="266" y="212" font-size="22" font-weight="bold" fill="#a8500f">Mức 2</text>
+  <text x="266" y="236" font-size="12.5" fill="#5d4a2a">Cần sửa: còn trộn số</text>
+  <text x="266" y="254" font-size="12.5" fill="#5d4a2a">thật với số AI đặt,</text>
+  <text x="266" y="272" font-size="12.5" fill="#5d4a2a">phải cài thêm mới</text>
+  <text x="266" y="290" font-size="12.5" fill="#5d4a2a">chạy được.</text>
+
+  <rect x="468" y="140" width="196" height="164" rx="12" fill="#eef5f0" stroke="#1f7a4d" stroke-width="2"/>
+  <text x="488" y="176" font-size="22" font-weight="bold" fill="#1f7a4d">Mức 3</text>
+  <rect x="580" y="158" width="72" height="24" rx="12" fill="#1f7a4d"/>
+  <text x="616" y="175" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">ĐẠT</text>
+  <text x="488" y="204" font-size="12.5" fill="#22513f">Đồng nghiệp cùng</text>
+  <text x="488" y="222" font-size="12.5" fill="#22513f">trường mở ra dùng</text>
+  <text x="488" y="240" font-size="12.5" fill="#22513f">được ngay, mỗi số</text>
+  <text x="488" y="258" font-size="12.5" fill="#22513f">liệu có nguồn mở</text>
+  <text x="488" y="276" font-size="12.5" fill="#22513f">được.</text>
+
+  <rect x="690" y="104" width="190" height="200" rx="12" fill="#eaf3f9" stroke="#1f5f8b" stroke-width="2"/>
+  <text x="710" y="140" font-size="22" font-weight="bold" fill="#1f5f8b">Mức 4</text>
+  <text x="710" y="168" font-size="12.5" fill="#1d3f55">Đơn vị khác dùng</text>
+  <text x="710" y="186" font-size="12.5" fill="#1d3f55">được sau khi thay</text>
+  <text x="710" y="204" font-size="12.5" fill="#1d3f55">số liệu. Hai nguồn</text>
+  <text x="710" y="222" font-size="12.5" fill="#1d3f55">độc lập, ghi ngày</text>
+  <text x="710" y="240" font-size="12.5" fill="#1d3f55">truy cập; dấu vết</text>
+  <text x="710" y="258" font-size="12.5" fill="#1d3f55">người sửa bản AI</text>
+  <text x="710" y="276" font-size="12.5" fill="#1d3f55">được ghi rõ.</text>
+
+  <line x1="24" y1="304" x2="880" y2="304" stroke="#cfe0d7" stroke-width="2"/>
+  <text x="20" y="328" font-size="12.5" fill="#5d7168">Điểm quy đổi: dưới 5,0 làm lại một việc trong 10 phút cuối · 5,0 đến 6,9 ghi hai việc cần bù · từ 7,0 xin phép trước khi đưa lên kho mẫu.</text>
+</svg>

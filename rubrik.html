@@ -8,7 +8,7 @@
 <link rel="icon" href="favicon.svg">
 <link rel="stylesheet" href="assets/site.css">
 </head>
-<body>
+<body data-nhom="congcu">
 <header class="site">
 <div class="wrap">
 <div>
@@ -19,24 +19,31 @@
 <div class="brand"><span class="mark">RB</span><div><strong style="font-size:14px">Học liệu Google &amp; AI</strong><p class="lead" style="font-size:13px;margin:0">Nghệ An · Đợt bồi dưỡng</p></div></div>
 </div>
 </header>
-<nav class="top"><div class="wrap"><ul>
-<li><a href="index.html">Tổng quan</a></li>
-<li><a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a></li>
-<li><a href="quy-trinh-4c.html">Quy trình 4C</a></li>
-<li><a href="cbql.html">Cán bộ quản lý</a></li>
-<li><a href="ngu-van.html">Ngữ văn</a></li>
-<li><a href="toan.html">Toán</a></li>
-<li><a href="khtn.html">KHTN</a></li>
-<li><a href="khxh.html">KHXH</a></li>
-<li><a href="huong-dan.html">Hướng dẫn công cụ</a></li>
-<li><a href="cau-lenh.html">Kho câu lệnh</a></li>
-<li><a href="phieu-bai-tap.html">Phiếu bài tập</a></li>
-<li><a href="rubrik.html">Rubrik</a></li>
-<li><a href="can-cu.html">Căn cứ</a></li>
+<nav class="top"><div class="wrap"><button class="navtoggle" aria-expanded="false" aria-controls="nav-danh-muc">Danh mục</button><ul id="nav-danh-muc">
+  <li><a href="index.html">Tổng quan</a></li>
+  <li class="grp"><button class="gtoggle" aria-expanded="false" aria-controls="g-bat-dau">Bắt đầu</button><div class="gdrop" id="g-bat-dau">
+        <a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a>
+        <a href="quy-trinh-4c.html">Quy trình 4C</a>
+        <a href="can-cu.html">Căn cứ</a>
+      </div></li>
+  <li class="grp"><button class="gtoggle" aria-expanded="false" aria-controls="g-nhom">Nhóm chuyên môn</button><div class="gdrop" id="g-nhom">
+        <a href="cbql.html">Cán bộ quản lý</a>
+        <a href="ngu-van.html">Ngữ văn</a>
+        <a href="toan.html">Toán</a>
+        <a href="khtn.html">KHTN</a>
+        <a href="khxh.html">KHXH</a>
+      </div></li>
+  <li class="grp"><button class="gtoggle" aria-expanded="false" aria-controls="g-cong-cu">Hướng dẫn &amp; nộp bài</button><div class="gdrop" id="g-cong-cu">
+        <a href="huong-dan.html">Hướng dẫn công cụ</a>
+        <a href="cau-lenh.html">Kho câu lệnh</a>
+        <a href="phieu-bai-tap.html">Phiếu bài tập</a>
+        <a href="rubrik.html">Rubrik</a>
+      </div></li>
 </ul></div></nav>
 <main class="wrap">
 <section class="band" id="nguyen-tac">
 <h2>1. Bốn nguyên tắc chấm</h2>
+<figure class="figure"><img src="assets/img/bon-muc.svg" alt="Biểu đồ bốn bậc thang tăng dần từ mức một chưa đạt đến mức bốn, mức ba được đánh dấu ĐẠT"><figcaption><b>Ngưỡng nằm ở mức 3.</b> Người chấm hạ mức thì phải chỉ ra cái nhìn thấy trên màn hình, không nói chung chung. Hai người lệch từ hai mức thì chấm lại vòng 2 trên cùng một máy, không lấy trung bình cộng.</figcaption></figure>
 <div class="grid c2">
 <div class="card"><h3>Chấm sản phẩm chạy được, không chấm ý tưởng</h3><p>Chỉ chấm thứ mở được tại lớp: tệp, liên kết, trang chiếu. Ý tưởng trong khung trò chuyện với AI chưa phải sản phẩm.</p></div>
 <div class="card"><h3>Kết luận phải có căn cứ quan sát được</h3><p>Hạ mức thì nói rõ cái nhìn thấy, ví dụ sĩ số trong tệp khác sĩ số lớp báo.</p></div>

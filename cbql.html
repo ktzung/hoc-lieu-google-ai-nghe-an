@@ -8,7 +8,7 @@
 <link rel="icon" href="favicon.svg">
 <link rel="stylesheet" href="assets/site.css">
 </head>
-<body>
+<body data-nhom="cbql">
 <header class="site">
   <div class="wrap">
     <div>
@@ -19,20 +19,26 @@
     <div class="brand"><span class="mark">CB</span><div><strong style="font-size:14px">Học liệu Google &amp; AI</strong><p class="lead" style="font-size:13px;margin:0">Nghệ An · Bồi dưỡng chuyên sâu</p></div></div>
   </div>
 </header>
-<nav class="top"><div class="wrap"><ul>
+<nav class="top"><div class="wrap"><button class="navtoggle" aria-expanded="false" aria-controls="nav-danh-muc">Danh mục</button><ul id="nav-danh-muc">
   <li><a href="index.html">Tổng quan</a></li>
-  <li><a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a></li>
-  <li><a href="quy-trinh-4c.html">Quy trình 4C</a></li>
-  <li><a href="cbql.html">Cán bộ quản lý</a></li>
-  <li><a href="ngu-van.html">Ngữ văn</a></li>
-  <li><a href="toan.html">Toán</a></li>
-  <li><a href="khtn.html">KHTN</a></li>
-  <li><a href="khxh.html">KHXH</a></li>
-  <li><a href="huong-dan.html">Hướng dẫn công cụ</a></li>
-  <li><a href="cau-lenh.html">Kho câu lệnh</a></li>
-  <li><a href="phieu-bai-tap.html">Phiếu bài tập</a></li>
-  <li><a href="rubrik.html">Rubrik</a></li>
-  <li><a href="can-cu.html">Căn cứ</a></li>
+  <li class="grp"><button class="gtoggle" aria-expanded="false" aria-controls="g-bat-dau">Bắt đầu</button><div class="gdrop" id="g-bat-dau">
+        <a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a>
+        <a href="quy-trinh-4c.html">Quy trình 4C</a>
+        <a href="can-cu.html">Căn cứ</a>
+      </div></li>
+  <li class="grp"><button class="gtoggle" aria-expanded="false" aria-controls="g-nhom">Nhóm chuyên môn</button><div class="gdrop" id="g-nhom">
+        <a href="cbql.html">Cán bộ quản lý</a>
+        <a href="ngu-van.html">Ngữ văn</a>
+        <a href="toan.html">Toán</a>
+        <a href="khtn.html">KHTN</a>
+        <a href="khxh.html">KHXH</a>
+      </div></li>
+  <li class="grp"><button class="gtoggle" aria-expanded="false" aria-controls="g-cong-cu">Hướng dẫn &amp; nộp bài</button><div class="gdrop" id="g-cong-cu">
+        <a href="huong-dan.html">Hướng dẫn công cụ</a>
+        <a href="cau-lenh.html">Kho câu lệnh</a>
+        <a href="phieu-bai-tap.html">Phiếu bài tập</a>
+        <a href="rubrik.html">Rubrik</a>
+      </div></li>
 </ul></div></nav>
 
 <main class="wrap">

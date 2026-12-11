@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 292" role="img" font-family="Segoe UI, Roboto, Arial, sans-serif">
+  <rect width="900" height="292" fill="#f7faf8"/>
+  <text x="20" y="34" font-size="18" font-weight="bold" fill="#123b2e">Năm nhóm, mỗi nhóm một cặp sản phẩm phải nộp</text>
+
+  <rect x="20" y="52" width="156" height="212" rx="14" fill="#ffffff" stroke="#d8e4dc"/>
+  <path d="M20 66a14 14 0 0 1 14-14h128a14 14 0 0 1 14 14v22H20z" fill="#a13a68"/>
+  <text x="100" y="76" font-size="14.5" font-weight="bold" fill="#ffffff" text-anchor="middle">Ngữ văn</text>
+  <circle cx="38" cy="112" r="4" fill="#a13a68"/>
+  <text x="52" y="116" font-size="12.5" fill="#1d3a30">Video bối cảnh</text>
+  <text x="38" y="134" font-size="11.5" fill="#5d7168">cho đoạn trích</text>
+  <circle cx="38" cy="164" r="4" fill="#a13a68"/>
+  <text x="52" y="168" font-size="12.5" fill="#1d3a30">Trò chơi học</text>
+  <text x="38" y="186" font-size="11.5" fill="#5d7168">liệu tương tác</text>
+  <rect x="36" y="220" width="124" height="28" rx="9" fill="#fbeef4"/>
+  <text x="98" y="238" font-size="11.5" fill="#75244b" text-anchor="middle">Veo 3 · Gems</text>
+
+  <rect x="196" y="52" width="156" height="212" rx="14" fill="#ffffff" stroke="#d8e4dc"/>
+  <path d="M196 66a14 14 0 0 1 14-14h128a14 14 0 0 1 14 14v22h-156z" fill="#1f5f8b"/>
+  <text x="276" y="76" font-size="14.5" font-weight="bold" fill="#ffffff" text-anchor="middle">Toán</text>
+  <circle cx="214" cy="112" r="4" fill="#1f5f8b"/>
+  <text x="228" y="116" font-size="12.5" fill="#1d3a30">Bộ đề phân hóa</text>
+  <text x="214" y="134" font-size="11.5" fill="#5d7168">tự chấm trên Forms</text>
+  <circle cx="214" cy="164" r="4" fill="#1f5f8b"/>
+  <text x="228" y="168" font-size="12.5" fill="#1d3a30">Slide hình học</text>
+  <text x="214" y="186" font-size="11.5" fill="#5d7168">và mã LaTeX</text>
+  <rect x="212" y="220" width="124" height="28" rx="9" fill="#eaf3f9"/>
+  <text x="274" y="238" font-size="11.5" fill="#123f5f" text-anchor="middle">Forms · Sheets</text>
+
+  <rect x="372" y="52" width="156" height="212" rx="14" fill="#ffffff" stroke="#d8e4dc"/>
+  <path d="M372 66a14 14 0 0 1 14-14h128a14 14 0 0 1 14 14v22h-156z" fill="#1f7a4d"/>
+  <text x="452" y="76" font-size="14.5" font-weight="bold" fill="#ffffff" text-anchor="middle">KHTN</text>
+  <circle cx="390" cy="112" r="4" fill="#1f7a4d"/>
+  <text x="404" y="116" font-size="12.5" fill="#1d3a30">Video mô phỏng</text>
+  <text x="390" y="134" font-size="11.5" fill="#5d7168">thí nghiệm không</text>
+  <text x="390" y="150" font-size="11.5" fill="#5d7168">làm thật được</text>
+  <circle cx="390" cy="176" r="4" fill="#1f7a4d"/>
+  <text x="404" y="180" font-size="12.5" fill="#1d3a30">Web app tương tác</text>
+  <rect x="388" y="220" width="124" height="28" rx="9" fill="#eaf6ef"/>
+  <text x="450" y="238" font-size="11.5" fill="#125233" text-anchor="middle">AI Studio · Veo 3</text>
+
+  <rect x="548" y="52" width="156" height="212" rx="14" fill="#ffffff" stroke="#d8e4dc"/>
+  <path d="M548 66a14 14 0 0 1 14-14h128a14 14 0 0 1 14 14v22h-156z" fill="#5b4bb0"/>
+  <text x="628" y="76" font-size="14.5" font-weight="bold" fill="#ffffff" text-anchor="middle">KHXH</text>
+  <circle cx="566" cy="112" r="4" fill="#5b4bb0"/>
+  <text x="580" y="116" font-size="12.5" fill="#1d3a30">Bản đồ, số liệu</text>
+  <text x="566" y="134" font-size="11.5" fill="#5d7168">kiểm chứng bằng</text>
+  <text x="566" y="150" font-size="11.5" fill="#5d7168">Grounded AI</text>
+  <circle cx="566" cy="176" r="4" fill="#5b4bb0"/>
+  <text x="580" y="180" font-size="12.5" fill="#1d3a30">Tình huống pháp luật</text>
+  <rect x="564" y="220" width="124" height="28" rx="9" fill="#f0eefa"/>
+  <text x="626" y="238" font-size="11.5" fill="#3c3184" text-anchor="middle">NotebookLM</text>
+
+  <rect x="724" y="52" width="156" height="212" rx="14" fill="#ffffff" stroke="#d8e4dc"/>
+  <path d="M724 66a14 14 0 0 1 14-14h128a14 14 0 0 1 14 14v22h-156z" fill="#b0651a"/>
+  <text x="804" y="76" font-size="14.5" font-weight="bold" fill="#ffffff" text-anchor="middle">Cán bộ quản lý</text>
+  <circle cx="742" cy="112" r="4" fill="#b0651a"/>
+  <text x="756" y="116" font-size="12.5" fill="#1d3a30">Kế hoạch năm học</text>
+  <text x="742" y="134" font-size="11.5" fill="#5d7168">và tiến độ nhiệm vụ</text>
+  <circle cx="742" cy="164" r="4" fill="#b0651a"/>
+  <text x="756" y="168" font-size="12.5" fill="#1d3a30">Tiện ích theo dõi,</text>
+  <text x="742" y="186" font-size="11.5" fill="#5d7168">slide KPI, biên bản</text>
+  <rect x="740" y="220" width="124" height="28" rx="9" fill="#fdf2e6"/>
+  <text x="802" y="238" font-size="11.5" fill="#7f4711" text-anchor="middle">AppSheet · Gmail</text>
+
+  <text x="20" y="284" font-size="12.5" fill="#5d7168">Sản phẩm phải mở được tại lớp trên máy của người khác chấm. Ý tưởng trong khung trò chuyện với AI chưa phải sản phẩm.</text>
+</svg>

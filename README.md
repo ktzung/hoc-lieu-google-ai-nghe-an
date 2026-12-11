@@ -13,6 +13,8 @@ Toàn bộ là tệp tĩnh, không cần build, không gọi tài nguyên ngoài
 ```bash
 node scripts/kiem-tra.mjs        # kiểm tra liên kết, CJK, emoji, cấu trúc trước khi phát hành
 node scripts/build-kho-cau-lenh.mjs  # dựng lại cau-lenh.html + cau-lenh.txt từ các trang nguồn
+python3 -m http.server 8899 &    # server tĩnh cho bước nghiệm thu trình duyệt
+node scripts/qa-trinh-duyet.mjs  # 49 trang × 4 cỡ màn hình: tràn ngang, JS, menu thả, ảnh, copy, filter
 ```
 
 Cần Node 18+. Không có dependency, không có bước cài đặt.
@@ -37,6 +39,21 @@ Cần Node 18+. Không có dependency, không có bước cài đặt.
 | `rubrik.html` | Tiêu chí chung, tiêu chí riêng từng nhóm, cách tính điểm, biên bản chấm | Chấm chéo |
 | `can-cu.html` | Văn bản nền, Khung năng lực số TT 18/2026, nguồn gốc mã chỉ báo, việc còn mở | Hồ sơ, thanh tra |
 | `cau-lenh.txt` | Bản văn phẳng của kho câu lệnh để dùng khi mất mạng / in giấy | Offline |
+
+## Giao diện
+
+Điều hướng gồm **bốn mục trên một hàng** — Tổng quan + ba cụm thả (Bắt đầu / Nhóm chuyên môn / Hướng dẫn & nộp bài) —
+nhưng vẫn chứa **đủ 13 liên kết trang chính** như bản cũ; `kiem-tra.mjs` kiểm cả hai con số này. Màn hẹp dưới
+821px đổi thành nút **Danh mục**; Escape đóng bảng, phím Tab vẫn vào được từng liên kết.
+
+Mỗi trang mang `data-nhom` trên `<body>` để `site.css` đổi bảng màu cả trang theo nhóm: `ngu-van` (hồng đào),
+`toan` (xanh dương), `khtn` (xanh lá), `khxh` (tím), `cbql` (nâu cam), `congcu` (mộc xanh). Bốn trang dùng chung
+(`index`, `chuan-bi`, `quy-trinh-4c`, `can-cu`) giữ màu nền gốc. Thêm nhóm mới thì khai một dòng
+`body[data-nhom="..."]` trong CSS rồi gán cùng nhãn vào trang, nếu không cổng sẽ báo màu không tồn tại.
+
+Hình minh hoạ là **tám tệp SVG tự vẽ trong `assets/img/`**, không ảnh chụp, không CDN, hiển thị tốt khi in.
+Mỗi sơ đồ đặt trong `<figure class="figure">` kèm `alt` mô tả và `figcaption` giải thích — cổng kiểm từ chối
+`<img>` thiếu alt và SVG gọi tài nguyên ngoài hoặc chứa script.
 
 ## Quy ước nội dung
 

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 384" role="img" font-family="Segoe UI, Roboto, Arial, sans-serif">
+  <rect width="900" height="384" fill="#f7faf8"/>
+  <text x="450" y="26" font-size="17" font-weight="bold" fill="#123b2e" text-anchor="middle">Mười tám công cụ chia theo sáu việc</text>
+
+  <line x1="388" y1="176" x2="322" y2="76" stroke="#cfe0d7" stroke-width="3"/>
+  <line x1="386" y1="192" x2="322" y2="192" stroke="#cfe0d7" stroke-width="3"/>
+  <line x1="388" y1="208" x2="322" y2="308" stroke="#cfe0d7" stroke-width="3"/>
+  <line x1="512" y1="176" x2="578" y2="76" stroke="#cfe0d7" stroke-width="3"/>
+  <line x1="514" y1="192" x2="578" y2="192" stroke="#cfe0d7" stroke-width="3"/>
+  <line x1="512" y1="208" x2="578" y2="308" stroke="#cfe0d7" stroke-width="3"/>
+
+  <circle cx="450" cy="192" r="66" fill="#123b2e"/>
+  <text x="450" y="186" font-size="26" font-weight="bold" fill="#ffffff" text-anchor="middle">18</text>
+  <text x="450" y="210" font-size="13" fill="#cfe3d8" text-anchor="middle">công cụ</text>
+  <text x="450" y="228" font-size="13" fill="#cfe3d8" text-anchor="middle">một khoá</text>
+
+  <rect x="20" y="32" width="302" height="88" rx="14" fill="#ffffff" stroke="#1d5140" stroke-width="2"/>
+  <rect x="20" y="32" width="7" height="88" rx="3" fill="#1d5140"/>
+  <text x="42" y="60" font-size="14.5" font-weight="bold" fill="#123b2e">Chat và tạo bản nháp</text>
+  <text x="42" y="84" font-size="12.5" fill="#5d7168">Gemini, Canvas, Gems,</text>
+  <text x="42" y="102" font-size="12.5" fill="#5d7168">ChatGPT, Claude</text>
+
+  <rect x="20" y="148" width="302" height="88" rx="14" fill="#ffffff" stroke="#a13a68" stroke-width="2"/>
+  <rect x="20" y="148" width="7" height="88" rx="3" fill="#a13a68"/>
+  <text x="42" y="176" font-size="14.5" font-weight="bold" fill="#123b2e">Ảnh, video, mô phỏng</text>
+  <text x="42" y="200" font-size="12.5" fill="#5d7168">Google AI Studio, Veo 3,</text>
+  <text x="42" y="218" font-size="12.5" fill="#5d7168">Canva</text>
+
+  <rect x="20" y="264" width="302" height="88" rx="14" fill="#ffffff" stroke="#1f5f8b" stroke-width="2"/>
+  <rect x="20" y="264" width="7" height="88" rx="3" fill="#1f5f8b"/>
+  <text x="42" y="292" font-size="14.5" font-weight="bold" fill="#123b2e">Số liệu và biểu mẫu</text>
+  <text x="42" y="316" font-size="12.5" fill="#5d7168">Sheets, Forms, AppSheet,</text>
+  <text x="42" y="334" font-size="12.5" fill="#5d7168">Apps Script</text>
+
+  <rect x="578" y="32" width="302" height="88" rx="14" fill="#ffffff" stroke="#b0651a" stroke-width="2"/>
+  <rect x="873" y="32" width="7" height="88" rx="3" fill="#b0651a"/>
+  <text x="600" y="60" font-size="14.5" font-weight="bold" fill="#123b2e">Sổ tay tra cứu có nguồn</text>
+  <text x="600" y="84" font-size="12.5" fill="#5d7168">NotebookLM: chỉ trả lời</text>
+  <text x="600" y="102" font-size="12.5" fill="#5d7168">từ tệp thầy cô nạp vào</text>
+
+  <rect x="578" y="148" width="302" height="88" rx="14" fill="#ffffff" stroke="#0f6b6b" stroke-width="2"/>
+  <rect x="873" y="148" width="7" height="88" rx="3" fill="#0f6b6b"/>
+  <text x="600" y="176" font-size="14.5" font-weight="bold" fill="#123b2e">Văn bản và kho lưu trữ</text>
+  <text x="600" y="200" font-size="12.5" fill="#5d7168">Docs, Drive, Gmail,</text>
+  <text x="600" y="218" font-size="12.5" fill="#5d7168">Calendar</text>
+
+  <rect x="578" y="264" width="302" height="88" rx="14" fill="#ffffff" stroke="#5b4bb0" stroke-width="2"/>
+  <rect x="873" y="264" width="7" height="88" rx="3" fill="#5b4bb0"/>
+  <text x="600" y="292" font-size="14.5" font-weight="bold" fill="#123b2e">Trình bày và nộp</text>
+  <text x="600" y="316" font-size="12.5" fill="#5d7168">Slides là đích đến của</text>
+  <text x="600" y="334" font-size="12.5" fill="#5d7168">mọi nhóm, xuất .pptx</text>
+</svg>

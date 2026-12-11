@@ -8,7 +8,7 @@
 <link rel="icon" href="favicon.svg">
 <link rel="stylesheet" href="assets/site.css">
 </head>
-<body>
+<body data-nhom="congcu">
 <header class="site">
   <div class="wrap">
     <div>
@@ -19,20 +19,26 @@
     <div class="brand"><span class="mark">HD</span><div><strong style="font-size:14px">Học liệu Google &amp; AI</strong><p class="lead" style="font-size:13px;margin:0">Nghệ An · Đợt bồi dưỡng chuyên sâu</p></div></div>
   </div>
 </header>
-<nav class="top"><div class="wrap"><ul>
+<nav class="top"><div class="wrap"><button class="navtoggle" aria-expanded="false" aria-controls="nav-danh-muc">Danh mục</button><ul id="nav-danh-muc">
   <li><a href="index.html">Tổng quan</a></li>
-  <li><a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a></li>
-  <li><a href="quy-trinh-4c.html">Quy trình 4C</a></li>
-  <li><a href="cbql.html">Cán bộ quản lý</a></li>
-  <li><a href="ngu-van.html">Ngữ văn</a></li>
-  <li><a href="toan.html">Toán</a></li>
-  <li><a href="khtn.html">KHTN</a></li>
-  <li><a href="khxh.html">KHXH</a></li>
-  <li><a href="huong-dan.html">Hướng dẫn công cụ</a></li>
-  <li><a href="cau-lenh.html">Kho câu lệnh</a></li>
-  <li><a href="phieu-bai-tap.html">Phiếu bài tập</a></li>
-  <li><a href="rubrik.html">Rubrik</a></li>
-  <li><a href="can-cu.html">Căn cứ</a></li>
+  <li class="grp"><button class="gtoggle" aria-expanded="false" aria-controls="g-bat-dau">Bắt đầu</button><div class="gdrop" id="g-bat-dau">
+        <a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a>
+        <a href="quy-trinh-4c.html">Quy trình 4C</a>
+        <a href="can-cu.html">Căn cứ</a>
+      </div></li>
+  <li class="grp"><button class="gtoggle" aria-expanded="false" aria-controls="g-nhom">Nhóm chuyên môn</button><div class="gdrop" id="g-nhom">
+        <a href="cbql.html">Cán bộ quản lý</a>
+        <a href="ngu-van.html">Ngữ văn</a>
+        <a href="toan.html">Toán</a>
+        <a href="khtn.html">KHTN</a>
+        <a href="khxh.html">KHXH</a>
+      </div></li>
+  <li class="grp"><button class="gtoggle" aria-expanded="false" aria-controls="g-cong-cu">Hướng dẫn &amp; nộp bài</button><div class="gdrop" id="g-cong-cu">
+        <a href="huong-dan.html">Hướng dẫn công cụ</a>
+        <a href="cau-lenh.html">Kho câu lệnh</a>
+        <a href="phieu-bai-tap.html">Phiếu bài tập</a>
+        <a href="rubrik.html">Rubrik</a>
+      </div></li>
 </ul></div></nav>
 
 <main class="wrap">
@@ -47,6 +53,7 @@
 <section class="band" id="bang">
   <h2>1. Bảng mười tám công cụ</h2>
   <p>Cột "Mức" nói việc bắt buộc tại lớp, không nói độ khó. Công cụ mức "Bổ trợ" có hướng dẫn đầy đủ như các công cụ khác, dùng khi thầy cô muốn nhanh hơn hoặc khi tài khoản chưa bật được công cụ chính.</p>
+  <figure class="figure"><img src="assets/img/ban-do.svg" alt="Sơ đồ tâm: khối mười tám công cụ nối ra sáu nhóm việc, mỗi nhóm liệt kê tên công cụ"><figcaption><b>Mười tám công cụ, sáu việc.</b> Đừng học cả mười tám. Xác định sản phẩm nhóm mình phải nộp rồi đọc ba đến bốn ô liên quan tới việc đó.</figcaption></figure>
   <div class="table-scroll"><table>
     <thead><tr><th>Công cụ</th><th>Dùng vào việc gì trong khoá</th><th>Mức</th><th>Phục vụ sản phẩm nộp</th></tr></thead>
     <tbody>
@@ -76,6 +83,7 @@
 <section class="band" id="theo-nhom">
   <h2>2. Đọc theo nhóm của thầy cô</h2>
   <p>Đừng đọc cả mười tám trang. Mỗi nhóm có bốn trang đủ làm ra sản phẩm nộp của nhóm mình.</p>
+  <figure class="figure"><img src="assets/img/nam-nhom.svg" alt="Sơ đồ năm cột nhóm chuyên môn với hai sản phẩm phải nộp và công cụ chính"><figcaption><b>Bốn trang là đủ một sản phẩm.</b> Dải dưới mỗi cột trong sơ đồ là công cụ chính; bốn thẻ ngay bên dưới ghi đúng những trang nên đọc trước.</figcaption></figure>
   <div class="grid c2">
     <div class="card"><span class="kicker">Ngữ văn</span><p>Một video bối cảnh và một trò chơi học liệu.</p>
       <p><a href="hd-gemini.html">Gemini</a> · <a href="hd-veo-3.html">Veo 3</a> · <a href="hd-gems.html">Gems</a> · <a href="hd-slides.html">Slides</a></p></div>

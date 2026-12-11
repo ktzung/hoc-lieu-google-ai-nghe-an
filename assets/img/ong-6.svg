@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 936 272" role="img" font-family="Segoe UI, Roboto, Arial, sans-serif">
+  <rect width="936" height="272" fill="#f7faf8"/>
+  <text x="16" y="26" font-size="17" font-weight="bold" fill="#123b2e">Đường ống sáu chặng, tổng 180 phút gợi ý</text>
+
+  <rect x="14" y="40" width="128" height="156" rx="14" fill="#ffffff" stroke="#cfe0d7"/>
+  <circle cx="78" cy="66" r="15" fill="#1d5140"/>
+  <text x="78" y="71" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="78" y="104" font-size="13.5" font-weight="bold" fill="#123b2e" text-anchor="middle">Đầu vào thật</text>
+  <text x="78" y="124" font-size="11" fill="#5d7168" text-anchor="middle">Drive, NotebookLM</text>
+  <text x="78" y="140" font-size="11" fill="#5d7168" text-anchor="middle">bộ ngữ liệu có nguồn</text>
+  <rect x="44" y="156" width="68" height="24" rx="12" fill="#eef5f0"/>
+  <text x="78" y="172" font-size="12" font-weight="bold" fill="#1d5140" text-anchor="middle">20 phút</text>
+
+  <rect x="170" y="40" width="128" height="156" rx="14" fill="#ffffff" stroke="#cfe0d7"/>
+  <circle cx="234" cy="66" r="15" fill="#0f6b6b"/>
+  <text x="234" y="71" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+  <text x="234" y="104" font-size="13.5" font-weight="bold" fill="#123b2e" text-anchor="middle">Dàn ý 4C</text>
+  <text x="234" y="124" font-size="11" fill="#5d7168" text-anchor="middle">Gemini, AI Studio</text>
+  <text x="234" y="140" font-size="11" fill="#5d7168" text-anchor="middle">bốn hoạt động, sáu cột</text>
+  <rect x="200" y="156" width="68" height="24" rx="12" fill="#e9f5f5"/>
+  <text x="234" y="172" font-size="12" font-weight="bold" fill="#0a484a" text-anchor="middle">25 phút</text>
+
+  <rect x="326" y="40" width="128" height="156" rx="14" fill="#ffffff" stroke="#e08a2e" stroke-width="2"/>
+  <circle cx="390" cy="66" r="15" fill="#1f5f8b"/>
+  <text x="390" y="71" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+  <circle cx="418" cy="60" r="6" fill="#e08a2e"/>
+  <text x="390" y="104" font-size="13.5" font-weight="bold" fill="#123b2e" text-anchor="middle">Người duyệt</text>
+  <text x="390" y="124" font-size="11" fill="#5d7168" text-anchor="middle">Google Docs</text>
+  <text x="390" y="140" font-size="11" fill="#5d7168" text-anchor="middle">sửa tay bốn việc</text>
+  <rect x="356" y="156" width="68" height="24" rx="12" fill="#eaf3f9"/>
+  <text x="390" y="172" font-size="12" font-weight="bold" fill="#123f5f" text-anchor="middle">20 phút</text>
+
+  <rect x="482" y="40" width="128" height="156" rx="14" fill="#ffffff" stroke="#cfe0d7"/>
+  <circle cx="546" cy="66" r="15" fill="#5b4bb0"/>
+  <text x="546" y="71" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+  <text x="546" y="104" font-size="13.5" font-weight="bold" fill="#123b2e" text-anchor="middle">Xuất slide</text>
+  <text x="546" y="124" font-size="11" fill="#5d7168" text-anchor="middle">AI Studio,</text>
+  <text x="546" y="140" font-size="11" fill="#5d7168" text-anchor="middle">Apps Script</text>
+  <rect x="512" y="156" width="68" height="24" rx="12" fill="#f0eefa"/>
+  <text x="546" y="172" font-size="12" font-weight="bold" fill="#3c3184" text-anchor="middle">35 phút</text>
+
+  <rect x="638" y="40" width="128" height="156" rx="14" fill="#ffffff" stroke="#e08a2e" stroke-width="2"/>
+  <circle cx="702" cy="66" r="15" fill="#a13a68"/>
+  <text x="702" y="71" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+  <circle cx="730" cy="60" r="6" fill="#e08a2e"/>
+  <text x="702" y="104" font-size="13.5" font-weight="bold" fill="#123b2e" text-anchor="middle">Nhúng tương tác</text>
+  <text x="702" y="124" font-size="11" fill="#5d7168" text-anchor="middle">Slides, Forms,</text>
+  <text x="702" y="140" font-size="11" fill="#5d7168" text-anchor="middle">Veo 3, AI Studio</text>
+  <rect x="668" y="156" width="68" height="24" rx="12" fill="#fbeef4"/>
+  <text x="702" y="172" font-size="12" font-weight="bold" fill="#75244b" text-anchor="middle">50 phút</text>
+
+  <rect x="794" y="40" width="128" height="156" rx="14" fill="#ffffff" stroke="#cfe0d7"/>
+  <circle cx="858" cy="66" r="15" fill="#b0651a"/>
+  <text x="858" y="71" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">6</text>
+  <text x="858" y="104" font-size="13.5" font-weight="bold" fill="#123b2e" text-anchor="middle">Xuất .pptx</text>
+  <text x="858" y="124" font-size="11" fill="#5d7168" text-anchor="middle">Slides, tệp nộp</text>
+  <text x="858" y="140" font-size="11" fill="#5d7168" text-anchor="middle">mở trên Windows</text>
+  <rect x="824" y="156" width="68" height="24" rx="12" fill="#fdf2e6"/>
+  <text x="858" y="172" font-size="12" font-weight="bold" fill="#7f4711" text-anchor="middle">30 phút</text>
+
+  <polygon points="146,112 164,112 155,104 155,120" fill="#1d5140"/>
+  <polygon points="302,112 320,112 311,104 311,120" fill="#0f6b6b"/>
+  <polygon points="458,112 476,112 467,104 467,120" fill="#1f5f8b"/>
+  <polygon points="614,112 632,112 623,104 623,120" fill="#5b4bb0"/>
+  <polygon points="770,112 788,112 779,104 779,120" fill="#a13a68"/>
+
+  <polyline points="858,204 858,228 78,228 78,206" fill="none" stroke="#b0651a" stroke-width="2" stroke-dasharray="6 5"/>
+  <polygon points="71,214 85,214 78,202" fill="#b0651a"/>
+  <text x="16" y="256" font-size="12.5" fill="#5d7168">Chấm cam: hai chặng người quyết, không giao cho máy.</text>
+  <text x="420" y="256" font-size="12.5" fill="#7f4711">Mũi tên đứt: chặng 3 tìm ra số bịa thì quay lại chặng 1 sửa dàn ý, không vá slide cuối.</text>
+</svg>

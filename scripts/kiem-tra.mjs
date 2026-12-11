@@ -79,7 +79,7 @@ const css = readFileSync(join(root, "assets/site.css"), "utf8");
 const js = readFileSync(join(root, "assets/site.js"), "utf8");
 assert.ok(!/@import\s+url|https?:\/\//.test(css), "site.css tham chiếu tài nguyên ngoài");
 assert.ok(!/https?:\/\//.test(js), "site.js gọi ra ngoài");
-for (const cls of ["band", "card", "prompt", "copy", "steps", "check", "pill", "toc", "pager", "kicker", "cta", "f-btn", "lib", "p-meta"]) {
+for (const cls of ["band", "card", "prompt", "copy", "steps", "check", "pill", "toc", "pager", "kicker", "cta", "f-btn", "lib", "p-meta", "figure", "hero", "grp", "gtoggle", "gdrop", "navtoggle"]) {
   assert.ok(css.includes("." + cls), "site.css thiếu định nghĩa ." + cls + " đang được trang dùng");
 }
 
@@ -163,6 +163,56 @@ for (const f of ctPages) {
   assert.ok(/href="hd-[a-z0-9-]+\.html"/.test(s), f + ": thiếu liên kết về bản giải thích hd-<công cụ>.html");
   assert.ok(/ví dụ minh họa/.test(s), f + ": sản phẩm mẫu chưa dán nhãn ví dụ minh họa");
   assert.ok(!/làm tương tự|làm như bước trên|tương tự bước trên/i.test(s), f + ': phiếu không được viết tắt kiểu "làm tương tự"');
+}
+
+// Dieu huong dang cum va anh minh hoa SVG noi bo (lop giao dieu 12-2026).
+const NHOM_MAU = ["ngu-van", "toan", "khtn", "khxh", "cbql", "congcu"];
+const dungAnh = new Set();
+for (const f of pages) {
+  const s = readFileSync(join(root, f), "utf8");
+  const nav = s.match(/<nav class="top">[\s\S]*?<\/nav>/)[0];
+  assert.equal((nav.match(/<li class="grp">/g) || []).length, 3, f + ": điều hướng phải gói thành 3 cụm thả");
+  assert.equal((nav.match(/<button class="gtoggle"/g) || []).length, 3, f + ": mỗi cụm phải có đúng một nút mở");
+  assert.equal((nav.match(/<div class="gdrop"/g) || []).length, 3, f + ": mỗi cụm phải có đúng một bảng thả");
+  assert.ok(/<button class="navtoggle"/.test(nav), f + ": thiếu nút Danh mục cho màn hẹp");
+  for (const c of nav.matchAll(/aria-controls="([^"]+)"/g)) {
+    assert.ok(new RegExp('id="' + c[1] + '"').test(nav), f + ": nút điều hướng trỏ tới id không có trong nav: " + c[1]);
+  }
+  const than = (s.match(/<body([^>]*)>/) || [, ""])[1];
+  const nhom = (than.match(/data-nhom="([^"]+)"/) || [])[1];
+  if (nhom) {
+    assert.ok(NHOM_MAU.includes(nhom), f + ': data-nhom="' + nhom + '" không có bảng màu nào tương ứng');
+    assert.ok(css.includes('data-nhom="' + nhom + '"'), f + ": site.css thiếu định nghĩa màu cho nhóm " + nhom);
+  }
+  for (const im of s.matchAll(/<img\b[^>]*>/g)) {
+    const tag = im[0];
+    const src = (tag.match(/src="([^"]+)"/) || [])[1];
+    assert.ok(src, f + ": thẻ img thiếu src");
+    assert.ok(!/^https?:/.test(src) && !src.startsWith("//"), f + ": ảnh gọi ra ngoài — " + src);
+    assert.ok(existsSync(join(root, src)), f + ": thiếu tệp ảnh " + src);
+    dungAnh.add(src);
+    const alt = (tag.match(/alt="([^"]*)"/) || [])[1];
+    assert.ok(alt && alt.length > 25, f + ": ảnh " + src + " thiếu alt mô tả — người đọc màn hình không biết sơ đồ nói gì");
+    assert.ok(/<figcaption>[\s\S]{25,}?<\/figcaption>/.test(s), f + ": ảnh " + src + " cần chú thích trong figcaption");
+  }
+  for (const fg of s.matchAll(/<figure class="figure">([\s\S]*?)<\/figure>/g)) {
+    assert.equal((fg[1].match(/<img\b/g) || []).length, 1, f + ": một figure phải chứa đúng một ảnh");
+    assert.ok(/<figcaption>/.test(fg[1]), f + ": figure thiếu figcaption giải thích sơ đồ");
+  }
+}
+
+const thuAnh = join(root, "assets", "img");
+const danhSachAnh = existsSync(thuAnh) ? readdirSync(thuAnh).filter((x) => x.endsWith(".svg")).sort() : [];
+assert.ok(danhSachAnh.length >= 6, "assets/img mới có " + danhSachAnh.length + " ảnh minh họa, kế hoạch là 6 ảnh sơ đồ");
+for (const f of danhSachAnh) {
+  const s = readFileSync(join(thuAnh, f), "utf8");
+  assert.ok(/^<svg\b[^>]*xmlns="http:\/\/www\.w3\.org\/2000\/svg"/.test(s), f + ": thiếu khai báo namespace SVG");
+  assert.ok(/^<svg\b[^>]*role="img"/.test(s), f + ': svg thiếu role="img"');
+  assert.ok(!/href="https?:|xlink:|<script|<image|<use\b/i.test(s), f + ": svg gọi tài nguyên ngoài hoặc chứa script");
+  assert.ok(!CJK.test(s), f + ": svg còn ký tự CJK/fullwidth");
+  assert.ok(!/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/u.test(s), f + ": svg có emoji");
+  assert.ok(!/TODO|Lorem ipsum|\{\{|placeholder/i.test(s), f + ": svg còn ô chưa viết xong");
+  assert.ok(pages.some((p) => readFileSync(join(root, p), "utf8").includes('src="assets/img/' + f + '"')), f + ": ảnh này không trang nào dùng — hoặc chưa chèn, hoặc để rác");
 }
 
 console.log("PASS: " + pages.length + " trang · " + totalLinks + " liên nội bộ đều còn sống · 0 liên kết ngoài · 0 CJK · 0 emoji");

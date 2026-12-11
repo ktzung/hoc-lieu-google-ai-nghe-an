@@ -36,6 +36,33 @@
   document.querySelectorAll("nav.top a").forEach(function(a){
     if(a.getAttribute("href")===here)a.setAttribute("aria-current","page");
   });
+  // Dieu huong dang cum: bat sang ca nut cum khi trang hien tai nam ben trong.
+  var nav=document.querySelector("nav.top");
+  if(nav){
+    var cum=[].slice.call(nav.querySelectorAll("li.grp"));
+    var dong=function(tru){cum.forEach(function(g){if(g===tru)return;var b=g.querySelector(".gtoggle");if(b)b.setAttribute("aria-expanded","false");});};
+    cum.forEach(function(g){
+      var b=g.querySelector(".gtoggle");if(!b)return;
+      b.addEventListener("click",function(ev){
+        ev.stopPropagation();
+        var mo=b.getAttribute("aria-expanded")==="true";
+        b.setAttribute("aria-expanded",mo?"false":"true");dong(g);
+      });
+      if(g.querySelector('a[aria-current="page"]')){g.setAttribute("data-on","1");b.setAttribute("data-current","1");}
+    });
+    var nt=nav.querySelector(".navtoggle");
+    if(nt)nt.addEventListener("click",function(ev){
+      ev.stopPropagation();
+      var mo=nt.getAttribute("aria-expanded")==="true";
+      nt.setAttribute("aria-expanded",mo?"false":"true");nav.classList.toggle("open",!mo);
+    });
+    document.addEventListener("click",function(){dong(null);});
+    document.addEventListener("keydown",function(ev){
+      if(ev.key!=="Escape")return;
+      dong(null);
+      if(nt){nt.setAttribute("aria-expanded","false");nav.classList.remove("open");}
+    });
+  }
   var fbtns=[].slice.call(document.querySelectorAll(".filters .f-btn"));
   if(fbtns.length){
     var fitems=[].slice.call(document.querySelectorAll("[data-group-item]"));

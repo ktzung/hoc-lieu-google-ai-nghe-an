@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" font-family="Segoe UI, Roboto, Arial, sans-serif">
+  <rect width="900" height="300" fill="#f7faf8"/>
+  <text x="20" y="34" font-size="17" font-weight="bold" fill="#123b2e">Ba ranh giới khi nạp dữ liệu vào công cụ</text>
+
+  <rect x="20" y="56" width="270" height="212" rx="16" fill="#eaf6ef" stroke="#1f7a4d" stroke-width="2"/>
+  <path d="M44 92 l10 12 18 -24" fill="none" stroke="#1f7a4d" stroke-width="5" stroke-linecap="round"/>
+  <text x="92" y="98" font-size="15" font-weight="bold" fill="#125233">Được đưa lên</text>
+  <text x="44" y="134" font-size="12.5" fill="#1d3a30">Số liệu của trường mình,</text>
+  <text x="44" y="152" font-size="12.5" fill="#1d3a30">ghi rõ nguồn và ngày.</text>
+  <text x="44" y="180" font-size="12.5" fill="#1d3a30">Ảnh thầy cô tự chụp hoặc</text>
+  <text x="44" y="198" font-size="12.5" fill="#1d3a30">ảnh nhà trường cung cấp.</text>
+  <text x="44" y="226" font-size="12.5" fill="#1d3a30">Video phải dán nhãn</text>
+
+  <rect x="315" y="56" width="270" height="212" rx="16" fill="#fbf1ec" stroke="#a8500f" stroke-width="2"/>
+  <path d="M344 82 l24 24 M368 82 l-24 24" stroke="#a8500f" stroke-width="5" stroke-linecap="round"/>
+  <text x="387" y="98" font-size="15" font-weight="bold" fill="#7a3a06">Không đưa lên</text>
+  <text x="339" y="134" font-size="12.5" fill="#1d3a30">Căn cước, sổ hộ khẩu,</text>
+  <text x="339" y="152" font-size="12.5" fill="#1d3a30">học bạ, danh sách kỷ luật.</text>
+  <text x="339" y="180" font-size="12.5" fill="#1d3a30">Số điện thoại và email</text>
+  <text x="339" y="198" font-size="12.5" fill="#1d3a30">cha mẹ học sinh.</text>
+  <text x="339" y="226" font-size="12.5" fill="#1d3a30">Ảnh khuôn mặt học sinh.</text>
+
+  <rect x="610" y="56" width="270" height="212" rx="16" fill="#eaf3f9" stroke="#1f5f8b" stroke-width="2"/>
+  <circle cx="638" cy="88" r="9" fill="none" stroke="#1f5f8b" stroke-width="3"/>
+  <path d="M645 94 l16 16 M655 104 l7 -7 M650 99 l7 -7" stroke="#1f5f8b" stroke-width="3" stroke-linecap="round"/>
+  <text x="676" y="98" font-size="15" font-weight="bold" fill="#123f5f">Trước khi chia sẻ</text>
+  <text x="634" y="134" font-size="12.5" fill="#1d3a30">Thu hẹp quyền xem xuống</text>
+  <text x="634" y="152" font-size="12.5" fill="#1d3a30">đúng người cần xem.</text>
+  <text x="634" y="180" font-size="12.5" fill="#1d3a30">Tắt đường dẫn công khai,</text>
+  <text x="634" y="198" font-size="12.5" fill="#1d3a30">kiểm tra lại sau khi gửi.</text>
+  <text x="634" y="226" font-size="12.5" fill="#1d3a30">Lưu bản gốc ở Drive trường.</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 420" role="img" font-family="Segoe UI, Roboto, Arial, sans-serif">
+  <rect width="660" height="420" fill="#f7faf8"/>
+  <text x="330" y="34" font-size="18" font-weight="bold" fill="#123b2e" text-anchor="middle">Bốn chữ C cho một tiết học</text>
+
+  <rect x="176" y="58" width="164" height="142" rx="14" fill="#eef5f0" stroke="#1d5140" stroke-width="2"/>
+  <text x="258" y="104" font-size="26" font-weight="bold" fill="#1d5140" text-anchor="middle">Challenge</text>
+  <text x="258" y="126" font-size="12" fill="#5d7168" text-anchor="middle">mở vấn đề</text>
+  <text x="258" y="152" font-size="13" font-weight="bold" fill="#123b2e" text-anchor="middle">Mở đầu</text>
+  <text x="258" y="172" font-size="11.5" fill="#5d7168" text-anchor="middle">một câu hỏi thật,</text>
+  <text x="258" y="188" font-size="11.5" fill="#5d7168" text-anchor="middle">chưa vào bài</text>
+
+  <rect x="348" y="58" width="164" height="142" rx="14" fill="#eaf3f9" stroke="#1f5f8b" stroke-width="2"/>
+  <text x="430" y="104" font-size="26" font-weight="bold" fill="#1f5f8b" text-anchor="middle">Construct</text>
+  <text x="430" y="126" font-size="12" fill="#5d7168" text-anchor="middle">hình thành kiến thức</text>
+  <text x="430" y="152" font-size="13" font-weight="bold" fill="#123b2e" text-anchor="middle">Kiến thức mới</text>
+  <text x="430" y="172" font-size="11.5" fill="#5d7168" text-anchor="middle">học liệu ngắn,</text>
+  <text x="430" y="188" font-size="11.5" fill="#5d7168" text-anchor="middle">có nguồn để đối chiếu</text>
+
+  <rect x="176" y="214" width="164" height="142" rx="14" fill="#fdf2e6" stroke="#b0651a" stroke-width="2"/>
+  <text x="258" y="260" font-size="26" font-weight="bold" fill="#b0651a" text-anchor="middle">Apply</text>
+  <text x="258" y="282" font-size="12" fill="#5d7168" text-anchor="middle">luyện tập</text>
+  <text x="258" y="308" font-size="13" font-weight="bold" fill="#123b2e" text-anchor="middle">Luyện tập</text>
+  <text x="258" y="328" font-size="11.5" fill="#5d7168" text-anchor="middle">trò chơi hoặc đề</text>
+  <text x="258" y="344" font-size="11.5" fill="#5d7168" text-anchor="middle">tự chấm được</text>
+
+  <rect x="348" y="214" width="164" height="142" rx="14" fill="#f0eefa" stroke="#5b4bb0" stroke-width="2"/>
+  <text x="430" y="260" font-size="26" font-weight="bold" fill="#5b4bb0" text-anchor="middle">Communicate</text>
+  <text x="430" y="282" font-size="12" fill="#5d7168" text-anchor="middle">trình bày, vận dụng</text>
+  <text x="430" y="308" font-size="13" font-weight="bold" fill="#123b2e" text-anchor="middle">Vận dụng</text>
+  <text x="430" y="328" font-size="11.5" fill="#5d7168" text-anchor="middle">sản phẩm học sinh</text>
+  <text x="430" y="344" font-size="11.5" fill="#5d7168" text-anchor="middle">làm ngoài tiết học</text>
+
+  <polygon points="342,122 354,129 342,136" fill="#123b2e"/>
+  <polygon points="251,202 258,214 265,202" fill="#123b2e"/>
+  <polygon points="342,282 354,289 342,296" fill="#123b2e"/>
+
+  <circle cx="92" cy="196" r="46" fill="#1d5140"/>
+  <text x="92" y="190" font-size="24" font-weight="bold" fill="#ffffff" text-anchor="middle">4C</text>
+  <text x="92" y="212" font-size="11" fill="#dfeee6" text-anchor="middle">dàn ý</text>
+  <text x="92" y="228" font-size="11" fill="#dfeee6" text-anchor="middle">một trang</text>
+
+  <circle cx="568" cy="196" r="46" fill="#b0651a"/>
+  <text x="568" y="184" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">Sản</text>
+  <text x="568" y="200" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">phẩm</text>
+  <text x="568" y="218" font-size="11" fill="#fdf2e6" text-anchor="middle">nộp</text>
+
+  <polyline points="138,196 160,196 160,150 174,150" fill="none" stroke="#1d5140" stroke-width="2"/>
+  <polygon points="168,144 176,150 168,156" fill="#1d5140"/>
+  <polyline points="490,240 512,240 512,196 520,196" fill="none" stroke="#b0651a" stroke-width="2"/>
+  <polygon points="514,190 522,196 514,202" fill="#b0651a"/>
+
+  <text x="330" y="392" font-size="12.5" fill="#5d7168" text-anchor="middle">Mỗi ô phải ghi đủ sáu cột: tên và số phút, tên hoạt động trong mẫu giáo án của trường,</text>
+  <text x="330" y="410" font-size="12.5" fill="#5d7168" text-anchor="middle">việc của thầy cô, việc của học sinh kèm sản phẩm, dấu hiệu đạt, câu chuyển tiếp.</text>
+</svg>

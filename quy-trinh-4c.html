@@ -19,20 +19,26 @@
     <div class="brand"><span class="mark">4C</span><div><strong style="font-size:14px">Học liệu Google &amp; AI</strong><p class="lead" style="font-size:13px;margin:0">Nghệ An · Đợt bồi dưỡng chuyên sâu</p></div></div>
   </div>
 </header>
-<nav class="top"><div class="wrap"><ul>
+<nav class="top"><div class="wrap"><button class="navtoggle" aria-expanded="false" aria-controls="nav-danh-muc">Danh mục</button><ul id="nav-danh-muc">
   <li><a href="index.html">Tổng quan</a></li>
-  <li><a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a></li>
-  <li><a href="quy-trinh-4c.html">Quy trình 4C</a></li>
-  <li><a href="cbql.html">Cán bộ quản lý</a></li>
-  <li><a href="ngu-van.html">Ngữ văn</a></li>
-  <li><a href="toan.html">Toán</a></li>
-  <li><a href="khtn.html">KHTN</a></li>
-  <li><a href="khxh.html">KHXH</a></li>
-  <li><a href="huong-dan.html">Hướng dẫn công cụ</a></li>
-  <li><a href="cau-lenh.html">Kho câu lệnh</a></li>
-  <li><a href="phieu-bai-tap.html">Phiếu bài tập</a></li>
-  <li><a href="rubrik.html">Rubrik</a></li>
-  <li><a href="can-cu.html">Căn cứ</a></li>
+  <li class="grp"><button class="gtoggle" aria-expanded="false" aria-controls="g-bat-dau">Bắt đầu</button><div class="gdrop" id="g-bat-dau">
+        <a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a>
+        <a href="quy-trinh-4c.html">Quy trình 4C</a>
+        <a href="can-cu.html">Căn cứ</a>
+      </div></li>
+  <li class="grp"><button class="gtoggle" aria-expanded="false" aria-controls="g-nhom">Nhóm chuyên môn</button><div class="gdrop" id="g-nhom">
+        <a href="cbql.html">Cán bộ quản lý</a>
+        <a href="ngu-van.html">Ngữ văn</a>
+        <a href="toan.html">Toán</a>
+        <a href="khtn.html">KHTN</a>
+        <a href="khxh.html">KHXH</a>
+      </div></li>
+  <li class="grp"><button class="gtoggle" aria-expanded="false" aria-controls="g-cong-cu">Hướng dẫn &amp; nộp bài</button><div class="gdrop" id="g-cong-cu">
+        <a href="huong-dan.html">Hướng dẫn công cụ</a>
+        <a href="cau-lenh.html">Kho câu lệnh</a>
+        <a href="phieu-bai-tap.html">Phiếu bài tập</a>
+        <a href="rubrik.html">Rubrik</a>
+      </div></li>
 </ul></div></nav>
 
 <main class="wrap">
@@ -50,6 +56,7 @@
 <section class="band" id="su-do">
   <h2>Bản đồ đường ống</h2>
   <p>Nguyên tắc: AI chỉ được dùng ở chặng tạo bản nháp. Hai chặng có dấu <span class="pill orange">Người quyết</span> không được giao cho máy.</p>
+  <figure class="figure"><img src="assets/img/ong-6.svg" alt="Sơ đồ sáu chặng từ đầu vào thật đến tệp nộp, mỗi chặng ghi công cụ và số phút"><figcaption><b>Sáu chặng, 180 phút.</b> Số phút là gợi ý cho một buổi có mạng ổn định; lớp mất thiết bị thì gộp chặng 4 và chặng 6, không bỏ chặng 3.</figcaption></figure>
   <div class="table-scroll"><table>
     <thead><tr><th>Chặng</th><th>Công cụ</th><th>Đầu ra</th><th>Thời lượng gợi ý</th></tr></thead>
     <tbody>
@@ -76,6 +83,7 @@
 <section class="band" id="chang-2">
   <h2>Chặng 2 · Dàn ý kịch bản sư phạm theo mô hình 4C</h2>
   <p>Bốn chữ C: <b>Challenge</b> mở vấn đề, <b>Construct</b> hình thành kiến thức, <b>Apply</b> luyện tập, <b>Communicate</b> trình bày và vận dụng. Mỗi hoạt động phải ghi đủ sáu cột: tên và thời lượng, hoạt động này thuộc bước nào trong mẫu giáo án trường đang dùng, việc của giáo viên, việc của học sinh kèm sản phẩm, dấu hiệu kiểm tra đạt, câu chuyển tiếp.</p>
+  <figure class="figure"><img src="assets/img/4c.svg" alt="Sơ đồ bốn ô chữ C nối tiếp, mỗi ô ghi tên hoạt động tương ứng trong mẫu giáo án"><figcaption><b>4C không thay mẫu giáo án.</b> Mỗi ô ánh xạ về một hoạt động in sẵn trong mẫu trường đang dùng; cột ánh xạ đó là chỗ người duyệt bắt buộc sửa.</figcaption></figure>
   <div class="prompt">
     <header><b id="cl-4c">Câu lệnh khuôn · Dàn ý 4C dùng cho mọi môn</b><button class="copy" data-target="cl-4c-body">Sao chép</button></header>
     <pre id="cl-4c-body">Bạn là tổ trưởng chuyên môn đang duyệt giáo án. Hãy lập kịch bản tiết học theo mô hình 4C.
@@ -128,6 +136,7 @@ RÀNG BUỘC: tổng phút đúng bằng thời lượng tôi cho; không hoạt
 <section class="band" id="chang-3">
   <h2>Chặng 3 · Người duyệt dàn ý</h2>
   <p>Đây là chặng không được bỏ. Sao dàn ý sang Google Docs và làm bốn việc bằng tay:</p>
+  <figure class="figure"><img src="assets/img/bang-dinh.svg" alt="Bốn thẻ việc làm bằng tay: ánh xạ mục tiêu, thời lượng thật, số liệu và tên riêng, chỗ cần video"><figcaption><b>Bốn việc này máy làm hộ được một nửa,</b> và nửa còn lại chính là phần bị chấm. Sao dàn ý sang Docs rồi sửa trực tiếp trên đó, giữ lại dấu vết sửa để nộp kèm.</figcaption></figure>
   <ul class="check">
     <li>Đối chiếu từng hoạt động với yêu cầu cần đạt đã dán ở đầu câu lệnh; xóa hoạt động không ánh xạ vào yêu cầu nào.</li>
     <li>Sửa lại thời lượng cho khớp thực tế lớp mình; chỗ nào máy chia đều 10–10–10–15 phút thì chia lại.</li>

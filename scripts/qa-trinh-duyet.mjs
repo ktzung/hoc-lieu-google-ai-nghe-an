@@ -92,6 +92,64 @@ for (const trang of danhSach) {
       }
       const dang = await p.$$eval("nav.top a", (a) => a.filter((x) => x.getAttribute("aria-current") === "page").length);
       if (dang !== 1) { console.log("  ĐIỀU HƯỚNG " + trang + ": " + dang + " liên kết được đánh dấu trang hiện tại"); loi++; }
+      const soCum = await p.$$eval("nav.top li.grp", (n) => n.length);
+      if (soCum !== 3) { console.log("  ĐIỀU HƯỚNG " + trang + ": " + soCum + " cụm, lẽ ra 3"); loi++; }
+      const sang = await p.$$eval("nav.top li.grp[data-on='1']", (n) => n.length);
+      const leRa = trang === "index.html" ? 0 : 1;
+      if (sang !== leRa) { console.log("  ĐIỀU HƯỚNG " + trang + ": " + sang + " cụm sáng, lẽ ra " + leRa); loi++; }
+      const anh = await p.evaluate(() => {
+        const ds = [...document.querySelectorAll("figure img")];
+        return {so: ds.length, hong: ds.filter((i) => !i.complete || i.naturalWidth === 0).map((i) => i.getAttribute("src"))};
+      });
+      if (anh.hong.length) { console.log("  ẢNH " + trang + " không tải được: " + anh.hong.join(", ")); loi++; }
+      if (anh.so) {
+        const rong = await p.evaluate(() => document.documentElement.clientWidth);
+        const nut = await p.$("nav.top .gtoggle");
+        await nut.click();
+        await p.waitForTimeout(140);
+        const mo = await p.evaluate(() => {
+          const d = document.querySelector('nav.top .gtoggle[aria-expanded="true"] + .gdrop');
+          if (!d) return {ok: false, why: "không có bảng mở"};
+          const r = d.getBoundingClientRect();
+          return {ok: r.height > 40, cao: Math.round(r.height), phai: Math.round(r.right)};
+        });
+        if (!mo.ok) { console.log("  CỤM MENU " + trang + ": " + JSON.stringify(mo)); loi++; }
+        else if (mo.phai > rong) { console.log("  CỤM MENU " + trang + ": bảng tràn ngang tới " + mo.phai + "/" + rong); loi++; }
+        await p.keyboard.press("Escape");
+        await p.waitForTimeout(110);
+        const conMo = await p.evaluate(() => !!document.querySelector('nav.top .gtoggle[aria-expanded="true"]'));
+        if (conMo) { console.log("  CỤM MENU " + trang + ": Escape không đóng bảng"); loi++; }
+        dong[dong.length - 1] += " menu" + (mo.ok && !conMo ? "ok" : "LOI") + "/anh" + anh.so;
+      }
+    }
+    if (m.w === 390) {
+      const rong = await p.evaluate(() => document.documentElement.clientWidth);
+      const nutDm = await p.$("nav.top .navtoggle");
+      if (!nutDm) { console.log("  MÀN HẸP " + trang + ": thiếu nút Danh mục"); loi++; }
+      else {
+        const anLucDau = await p.evaluate(() => getComputedStyle(document.querySelector("nav.top ul")).display);
+        if (anLucDau !== "none") { console.log("  MÀN HẸP " + trang + ": danh mục hiện sẵn khi chưa bấm (" + anLucDau + ")"); loi++; }
+        await nutDm.click();
+        await p.waitForTimeout(160);
+        const kt = await p.evaluate(() => {
+          const ul = document.querySelector("nav.top ul");
+          return {mo: getComputedStyle(ul).display !== "none", open: document.querySelector("nav.top").classList.contains("open")};
+        });
+        const g = await p.$("nav.top li.grp .gtoggle");
+        await g.click();
+        await p.waitForTimeout(160);
+        const ep = await p.evaluate(() => {
+          const d = document.querySelector('nav.top .gtoggle[aria-expanded="true"] + .gdrop');
+          if (!d) return {ok: false, why: "bảng không mở", phai: 0};
+          const r = d.getBoundingClientRect();
+          return {ok: r.height > 40, cao: Math.round(r.height), phai: Math.round(r.right)};
+        });
+        if (!kt.mo || !kt.open || !ep.ok || ep.phai > rong) {
+          console.log("  MÀN HẸP " + trang + ": menu chưa gọn " + JSON.stringify(kt) + " " + JSON.stringify(ep));
+          loi++;
+        }
+        dong[dong.length - 1] += " menu(" + (kt.mo && ep.ok && ep.phai <= rong ? "ok" : "LOI") + ")";
+      }
     }
     await ctx.close();
   }
