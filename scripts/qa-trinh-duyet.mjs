@@ -3,13 +3,16 @@
 // Cần một server tĩnh: python3 -m http.server 8899 (chạy ở thư mục gốc site)
 import {createRequire} from "node:module";
 import {argv} from "node:process";
+import {readdirSync} from "node:fs";
+import {fileURLToPath} from "node:url";
+import {dirname, join} from "node:path";
 
 const require = createRequire("/Users/ktdung/02_TEACHING/01_Courses/2026_Tap huan Nghe An/thcs-ai-nghe-an-2026-site/");
 const {chromium} = require("playwright");
 
 const BASE = process.env.BASE || "http://127.0.0.1:8899";
 const PAGES = argv.slice(2).filter((a) => a.endsWith(".html"));
-const danhSach = PAGES.length ? PAGES : ["index.html", "chuan-bi.html", "quy-trinh-4c.html", "cbql.html", "ngu-van.html", "toan.html", "khtn.html", "khxh.html", "cau-lenh.html", "phieu-bai-tap.html", "rubrik.html", "can-cu.html"];
+const danhSach = PAGES.length ? PAGES : readdirSync(join(dirname(fileURLToPath(import.meta.url)), "..")).filter((f) => f.endsWith(".html")).sort();
 const manHinh = [{w: 1440, h: 900}, {w: 1024, h: 768}, {w: 768, h: 1024}, {w: 390, h: 844}];
 
 const browser = await chromium.launch({channel: "chrome"});

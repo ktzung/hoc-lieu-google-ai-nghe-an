@@ -9,7 +9,7 @@ if (!BASE) {
   console.error("Can truyen BASE=ví du https://ktzung.github.io/hoc-lieu-google-ai-nghe-an/");
   process.exit(2);
 }
-const khoi = ["index.html", "cbql.html", "ngu-van.html", "cau-lenh.html", "phieu-bai-tap.html", "rubrik.html", "can-cu.html"];
+const khoi = ["index.html", "cbql.html", "ngu-van.html", "cau-lenh.html", "phieu-bai-tap.html", "rubrik.html", "can-cu.html", "huong-dan.html", "hd-gemini.html", "hd-notebooklm.html"];
 
 const browser = await chromium.launch({channel: "chrome"});
 const ctx = await browser.newContext({viewport: {width: 1440, height: 900}});
