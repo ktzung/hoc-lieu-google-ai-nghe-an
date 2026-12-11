@@ -31,6 +31,7 @@ Cần Node 18+. Không có dependency, không có bước cài đặt.
 | `khxh.html` | Bản đồ/số liệu kiểm chứng bằng Grounded AI + tình huống pháp luật | Khối Sử, Địa, GDKT&amp;PL |
 | `huong-dan.html` | Cụm hướng dẫn từng công cụ: bảng 18 công cụ, đường đọc theo nhóm, thứ tự làm quen, quy ước viết | Mọi người dùng |
 | `hd-<tool>.html` | 18 trang hướng dẫn thao tác chi tiết, mỗi công cụ một trang: `hd-gemini`, `hd-ai-studio`, `hd-notebooklm`, `hd-veo-3`, `hd-canvas`, `hd-gems`, `hd-appsheet`, `hd-forms`, `hd-calendar`, `hd-gmail`, `hd-docs`, `hd-sheets`, `hd-slides`, `hd-drive`, `hd-apps-script`, `hd-canva`, `hd-chatgpt`, `hd-claude` | Trước và trong buổi thực hành |
+| `ct-<tool>.html` | 18 phiếu cầm tay chỉ việc, cùng danh mục slug như trên: bảy mục cố định, 8–14 bước đánh số `b1`…, đoạn văn bản chép nguyên văn để dán, kết quả phải thấy và nhánh xử lý khi không thấy, sản phẩm mẫu dán nhãn ví dụ minh họa, bảng đối chiếu tiêu chí chấm | Làm tại lớp, hết phiếu là có sản phẩm nộp |
 | `cau-lenh.html` | Kho câu lệnh lọc theo nhóm — **sinh tự động**, sửa ở trang nguồn rồi build lại | Dùng chung |
 | `phieu-bai-tap.html` | 5 phiếu bài tập + phiếu tự kiểm | Phát tại lớp |
 | `rubrik.html` | Tiêu chí chung, tiêu chí riêng từng nhóm, cách tính điểm, biên bản chấm | Chấm chéo |
@@ -59,6 +60,11 @@ Riêng `cau-lenh.html` và `cau-lenh.txt` **không sửa tay**: câu lệnh nằ
 không khối câu lệnh mới (trang hướng dẫn liên kết về `cau-lenh.html#kl-...`), không đường dẫn ra ngoài,
 không nêu đường dẫn đầy đủ của các miền Drive/Docs/Sheets/Sites. Thêm công cụ mới thì chép một trang
 `hd-` làm mẫu, khai ở bảng trong `huong-dan.html` và nối `pager` của trang đứng trước.
+
+18 phiếu `ct-*.html` viết theo `scripts/khuon-cam-tay.md`: bảy mục có id cố định (`kich-ban`, `chuan-bi`,
+`lam`, `mau`, `doi-chieu`, `nop`, `mo`), số bước bằng đúng số dòng bảng kịch bản, mỗi khối dán có một nút
+Sao chép và một nhãn *Căn cứ* / *Độ tin cậy* hai dòng. Cổng `kiem-tra.mjs` đếm cả ba thứ đó. Biến môi trường
+`CT_MIN` chỉ dùng khi đang viết từng phiếu, mặc định phát hành là 18.
 
 ## GitHub Pages
 
