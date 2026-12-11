@@ -68,7 +68,7 @@ if (!nav) throw new Error("Không lấy được thanh điều hướng từ tra
 const filterBtns = NGUON.map((s) => `      <button class="f-btn" data-group="${slug[s.nhom]}">${esc(s.ten)}</button>`).join("\n");
 
 const trang = `${headOnly}
-<body>
+<body data-nhom="congcu">
 <header class="site">
   <div class="wrap">
     <div>
