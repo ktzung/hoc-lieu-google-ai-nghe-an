@@ -139,7 +139,8 @@ for (const f of hdPages) {
 
 // Cum phieu cam tay chi viec: du 18 phieu, bay muc co dinh, buoc danh so, lien ket ve ban giai thich.
 const ctPages = pages.filter((f) => f.startsWith("ct-"));
-assert.ok(ctPages.length >= 18, "phiếu cầm tay mới có " + ctPages.length + " trang, phải đủ 18 công cụ");
+// CT_MIN chỉ dùng khi đang viết từng phiếu; mặc định phát hành là 18.
+assert.ok(ctPages.length >= Number(process.env.CT_MIN || 18), "phiếu cầm tay mới có " + ctPages.length + " trang, phải đủ 18 công cụ");
 for (const f of ctPages) {
   const s = readFileSync(join(root, f), "utf8");
   assert.ok(hub.includes('href="' + f + '"'), "huong-dan.html không liên kết tới " + f);
@@ -153,7 +154,12 @@ for (const f of ctPages) {
   const dongKichBan = dongBang.split("</tr>").filter((r) => /<td[\s>]/.test(r)).length;
   assert.equal(dongKichBan, buoc.length, f + ": bảng kịch bản có " + dongKichBan + " dòng nhưng phiếu có " + buoc.length + " bước");
   const khoi = (s.match(/<div class="prompt">/g) || []).length;
-  assert.ok(khoi >= 2 && khoi <= 4, f + ": có " + khoi + " khối dán, khuôn cho phép 2–4");
+  assert.ok(khoi >= 1 && khoi <= 4, f + ": có " + khoi + " khối dán, khuôn cho phép 1–4");
+  for (const m of s.matchAll(/<p class="p-meta">([\s\S]*?)<\/p>/g)) {
+    assert.equal((m[1].match(/<br>/g) || []).length, 1, f + ": nhãn căn cứ phải gồm đúng hai dòng ngắt nhau bằng <br>");
+    assert.equal((m[1].match(/<b>/g) || []).length, 2, f + ": nhãn thiếu hai nhãn đậm Căn cứ / Độ tin cậy");
+    assert.ok(/Căn cứ/.test(m[1]) && /Độ tin cậy/.test(m[1]), f + ": nhãn phải mở đầu bằng Căn cứ và Độ tin cậy");
+  }
   assert.ok(/href="hd-[a-z0-9-]+\.html"/.test(s), f + ": thiếu liên kết về bản giải thích hd-<công cụ>.html");
   assert.ok(/ví dụ minh họa/.test(s), f + ": sản phẩm mẫu chưa dán nhãn ví dụ minh họa");
   assert.ok(!/làm tương tự|làm như bước trên|tương tự bước trên/i.test(s), f + ': phiếu không được viết tắt kiểu "làm tương tự"');

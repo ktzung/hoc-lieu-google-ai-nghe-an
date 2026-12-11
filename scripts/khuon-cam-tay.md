@@ -34,7 +34,7 @@ liên kết; mục 5 có 9 quy tắc nội dung; mục 6 có danh mục neo) và
 
 Ràng buộc cứng:
 - Mỗi bước ≤ 5 thao tác con, một câu một hành động, mở đầu bằng động từ.
-- Toàn phiếu có **2–4 khối `.prompt`** (không hơn). Mỗi khối phải có đúng một nút `class="copy"` trỏ `data-target` tới id của `<pre>`, và đúng một `<p class="p-meta">` gồm **hai dòng** *Căn cứ* / *Độ tin cậy* ngắt nhau bằng `<br>` — cổng kiểm đếm và sẽ chặn nếu lệch.
+- Toàn phiếu có **1–4 khối `.prompt`**, đúng số ở cột "Khối dán nên có" của bảng mục 4 (không hơn). Mỗi khối phải có đúng một nút `class="copy"` trỏ `data-target` tới id của `<pre>`, và đúng một `<p class="p-meta">` gồm **hai dòng** *Căn cứ* / *Độ tin cậy* ngắt nhau bằng một `<br>` — cổng kiểm đếm số khối, số nhãn, số `<br>` và hai nhãn đậm, sẽ chặn nếu lệch.
 - Đoạn dán phải **chép được và dùng được ngay**: điền sẵn nhãn rõ ràng dạng `[tên lớp]`, `[sĩ số]` cho chỗ cần số của trường; cấm ba dấu chấm lửng trong ô vuông, cấm để nguyên đoạn "…".
 - Không dùng khối `.prompt` để đựng câu lệnh trùng với kho: nếu cần câu lệnh chuẩn, liên kết về `cau-lenh.html#kl-…` rồi khối dán chỉ chứa phần thao tác riêng của công cụ.
 - Bước nào tạo sản phẩm trung gian thì nêu rõ tên tệp phải lưu.
@@ -77,8 +77,29 @@ danh mục cho phép. Không khẳng định đã chạy thử. Trang dùng `<sp
 Kết trang bằng `.pager`: trái về `huong-dan.html` ("Cụm hướng dẫn" / "18 công cụ"), phải về
 `hd-<slug>.html` ("Bản giải thích" / "Vì sao làm thế").
 
-## 6. Độ dài và tự kiểm trước khi nộp
+## 6. Những chữ cổng kiểm `kiem-tra.mjs` sẽ soi (đọc trước khi viết)
 
-160–220 dòng HTML. Trước khi nộp, tự đếm: 7 mục đúng id, đủ 8–14 bước có id `b1`…, số khối `.prompt` bằng số
+Không chạy cổng khi viết — chỉ viết đúng để cổng xanh khi bàn giao.
+
+- `<head>`: lấy khung của `ct-gemini.html`, đổi `<title>` (≥10 ký tự) và `<meta name="description">` (≥40 ký tự, phải nêu tên công cụ và sản phẩm của phiếu). `<span class="mark">` là **hai chữ cái** của công cụ. `<p class="eyebrow">Phiếu cầm tay chỉ việc · <span class="pill">…</span></p>` — lấy đúng mức pill ở trang `hd-` tương ứng.
+- `<nav class="top">`: chép nguyên văn **13** liên kết từ `ct-gemini.html`, không thêm không bớt. Footer chép nguyên văn.
+- Bảy id cố định, đúng thứ tự: `kich-ban` `chuan-bi` `lam` `mau` `doi-chieu` `nop` `mo`; `<ul class="toc">` liệt kê đủ bảy.
+- Bước phải mở đầu chính xác bằng `<li id="b1">`, `<li id="b2">`…, đánh số liên tục từ `b1`, không thêm class. Các `<li>` trong mục `nop` **không** có id.
+- Bảng kịch bản: số dòng chứa `<td>` tính từ `id="kich-ban"` đến `</table>` đầu tiên phải **bằng đúng số bước**.
+- Mỗi khối dán: đúng một nút `class="copy"`, đúng một `<p class="p-meta">`, nhãn có **đúng một** `<br>` và **đúng hai** thẻ `<b>` mở đầu là *Căn cứ* và *Độ tin cậy*. Số khối dán bằng đúng cột "Khối dán nên có" ở bảng mục 4.
+- Cấm tuyệt đối: ký tự CJK và ký tự khoảng rộng; emoji và các ký hiệu dấu tích, ô vuông, mũi tên; U+00A0; mọi liên kết ngoài bắt đầu bằng `http` hoặc `//`; đường dẫn đầy đủ của miền Drive/Docs/Sheets/Sites; email; số điện thoại; dãy 12 chữ số; các chuỗi `TODO`, `Lorem ipsum`, `{{`, `[...]`, `placeholder`; và cả cụm **"chưa viết"** (cổng quét nhầm — hãy dùng "chưa làm được").
+- Không liên kết tới tệp `ct-` khác (các phiếu chưa kịp dựng cùng lúc); muốn chỉ sang công cụ kế tiếp thì liên kết trang `hd-` của công cụ đó.
+- Chỉ được liên kết neo cross-page mà bạn đã mở tệp đích kiểm tra `id="…"` có thật.
+- Chi phí gói trả phí luôn ghi là **mức tham khảo** kèm nhắc tự kiểm tra trên tài khoản. Không khẳng định đã chạy thử; đoạn mã do nhóm soạn thì *Độ tin cậy* ghi "chưa chạy thử trên tài khoản của thầy cô".
+- Độ dài 170–215 dòng.
+
+## 7. Mẫu đã duyệt
+
+`ct-gemini.html` là mẫu chuẩn: 10 bước, 1 khối dán, nhãn hai dòng, bảng kịch bản 10 dòng, sản phẩm mẫu dán nhãn ví dụ minh họa. Tệp nào lệch hình thức so với mẫu mà không có lý do chuyên môn thì sửa theo mẫu.
+
+
+## 8. Tự kiểm trước khi nộp
+
+Trước khi nộp, tự đếm: 7 mục đúng id, đủ 8–14 bước có id `b1`…, số khối `.prompt` bằng số
 nút `.copy` bằng số nhãn `.p-meta`, mỗi nhãn đúng hai dòng, bảng kịch bản có số dòng bằng số bước, sản phẩm
 mẫu có nhãn ví dụ, không chỗ nào viết "làm tương tự". Không chạy build, không chạy cổng, không sửa tệp khác.

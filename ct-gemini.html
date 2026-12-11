@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gemini · Phiếu cầm tay chỉ việc · Học liệu Google &amp; AI Nghệ An 2026</title>
+<meta name="description" content="Phiếu thao tác từng bước trên Gemini cho giáo viên THCS Nghệ An: mười bước tạo dàn ý 4C bốn hàng sáu cột của một tiết thật, có đoạn văn bản chép sẵn, kết quả phải thấy và bảng đối chiếu tiêu chí chấm.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Phiếu cầm tay chỉ việc · <span class="pill">Bắt buộc</span></p>
+      <h2 class="page">Gemini · Dàn ý 4C của một tiết thật</h2>
+      <p class="lead">Làm liền mạch phiếu này, hết bước 10 bạn có một tệp văn bản chứa dàn ý 4C bốn hàng sáu cột, đúng định dạng chặng dàn ý trong quy trình 4C. Mỗi bước ghi rõ dán gì, phải thấy gì, và không thấy thì làm gì. Đọc từ trên xuống, không nhảy bước.</p>
+    </div>
+    <div class="brand"><span class="mark">GM</span><div><strong style="font-size:14px">Học liệu Google &amp; AI</strong><p class="lead" style="font-size:13px;margin:0">Nghệ An · Đợt bồi dưỡng chuyên sâu</p></div></div>
+  </div>
+</header>
+<nav class="top"><div class="wrap"><ul>
+  <li><a href="index.html">Tổng quan</a></li>
+  <li><a href="chuan-bi.html">Chuẩn bị &amp; an toàn</a></li>
+  <li><a href="quy-trinh-4c.html">Quy trình 4C</a></li>
+  <li><a href="cbql.html">Cán bộ quản lý</a></li>
+  <li><a href="ngu-van.html">Ngữ văn</a></li>
+  <li><a href="toan.html">Toán</a></li>
+  <li><a href="khtn.html">KHTN</a></li>
+  <li><a href="khxh.html">KHXH</a></li>
+  <li><a href="huong-dan.html">Hướng dẫn công cụ</a></li>
+  <li><a href="cau-lenh.html">Kho câu lệnh</a></li>
+  <li><a href="phieu-bai-tap.html">Phiếu bài tập</a></li>
+  <li><a href="rubrik.html">Rubrik</a></li>
+  <li><a href="can-cu.html">Căn cứ</a></li>
+</ul></div></nav>
+<main class="wrap">
+<ul class="toc">
+  <li><a href="#kich-ban">Kịch bản tổng</a></li>
+  <li><a href="#chuan-bi">Chuẩn bị 5 phút đầu</a></li>
+  <li><a href="#lam">Làm theo từng bước</a></li>
+  <li><a href="#mau">Sản phẩm mẫu đã điền</a></li>
+  <li><a href="#doi-chieu">Đối chiếu tiêu chí chấm</a></li>
+  <li><a href="#nop">Nộp thế nào</a></li>
+  <li><a href="#mo">Việc còn mở</a></li>
+</ul>
+
+<section class="band" id="kich-ban">
+  <h2>1. Kịch bản tổng</h2>
+  <p>Mười bước, khoảng 40 phút, một người làm được. Ba việc đầu chuẩn bị nguyên liệu, bốn việc giữa chạy công cụ, ba việc cuối duyệt và gói sản phẩm.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Bước</th><th>Việc phải làm</th><th>Mốc thời gian</th><th>Xong khi</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Chép nguyên văn yêu cầu cần đạt của một tiết sắp dạy</td><td>5 phút</td><td>Có ba dòng: tên bài, yêu cầu cần đạt, thời lượng</td></tr>
+      <tr><td>2</td><td>Đăng nhập đúng một tài khoản và tắt tùy chọn dùng nội dung để cải thiện sản phẩm</td><td>3 phút</td><td>Góc trang hiện đúng email sẽ dùng đi tập huấn</td></tr>
+      <tr><td>3</td><td>Ẩn danh số liệu lớp: đổi tên học sinh thành mã</td><td>5 phút</td><td>Không còn họ tên, ngày sinh, số điện thoại nào</td></tr>
+      <tr><td>4</td><td>Một tệp văn bản trống để chứa kết quả, đặt tên trước</td><td>2 phút</td><td>Tệp đã mang tên theo khuôn ở mục 6</td></tr>
+      <tr><td>5</td><td>Dán câu lệnh khuôn từ kho, điền hết ô vuông</td><td>5 phút</td><td>Không còn ô vuông nào chưa điền</td></tr>
+      <tr><td>6</td><td>Gửi, đọc bản trả lời, dán đoạn ép về bảng</td><td>6 phút</td><td>Kết quả là bảng bốn hàng sáu cột</td></tr>
+      <tr><td>7</td><td>Rà số liệu và tên riêng máy tự thêm, đánh dấu chỗ cần kiểm chứng</td><td>5 phút</td><td>Mọi con số truy về tệp của bạn hoặc bị đánh dấu</td></tr>
+      <tr><td>8</td><td>Chép sang tệp văn bản, sửa ít nhất hai chỗ bằng tay</td><td>6 phút</td><td>Tệp có dấu sửa của tay bạn, còn ghi rõ sửa gì</td></tr>
+      <tr><td>9</td><td>Chạy một câu hỏi hẹp về điểm thất bại và vị trí chèn video</td><td>4 phút</td><td>Có ba điểm rủi ro và hai vị trí chèn video</td></tr>
+      <tr><td>10</td><td>Đối chiếu rubrik, chụp minh chứng, ghi vào phiếu bài tập</td><td>4 phút</td><td>Sáu dòng ở mục 5 tick hết hoặc có lý do</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout rule"><strong>Đọc một lần trước khi bấm</strong><p>Phiếu dùng hai nguồn văn bản dán: câu lệnh khuôn nằm ở <a href="cau-lenh.html#kl-chung-1">Kho câu lệnh</a> (bấm Sao chép trên trang đó), đoạn ép về bảng nằm ngay ở bước 6. Không đánh máy lại hai đoạn này, vì sai một chữ là máy trả lời lệch định dạng.</p></div>
+</section>
+
+<section class="band" id="chuan-bi">
+  <h2>2. Chuẩn bị 5 phút đầu</h2>
+  <ul class="check">
+    <li>Mở được <a href="quy-trinh-4c.html#chang-2">chặng dàn ý</a> ở một cửa sổ khác để đối chiếu định dạng sáu cột.</li>
+    <li>Chuẩn bị bản phân phối chương trình của trường cho tuần sắp dạy, chọn đúng một tiết.</li>
+    <li>Chuẩn bị bảng theo dõi sĩ số hoặc lời nhận xét của lớp, để lấy số liệu đã ẩn danh.</li>
+    <li>Có một tài khoản Google dùng suốt khoá; email ghi sẵn vào <a href="phieu-bai-tap.html">phiếu bài tập</a>.</li>
+    <li>Chưa chắc tài khoản đã bật tính năng gắn tài liệu Drive thì xem <a href="chuan-bi.html#mo-khoa">mục mở khóa</a>; phiếu này vẫn chạy được bằng cách dán trực tiếp văn bản.</li>
+    <li>Một trình duyệt Chrome hoặc Edge đã cập nhật, không bật cùng lúc hai tài khoản.</li>
+  </ul>
+</section>
+
+<section class="band" id="lam">
+  <h2>3. Làm theo từng bước</h2>
+  <ol class="steps">
+    <li id="b1"><b>Bước 1 · Chép nguyên văn yêu cầu cần đạt</b>
+      <p>Mở phân phối chương trình của trường, chọn một tiết sắp dạy trong hai tuần tới. Chép ba dòng vào một tệp nháp: tên bài như trong sổ, yêu cầu cần đạt nguyên văn, thời lượng tiết.</p>
+      <p class="note-src"><b>Phải thấy:</b> ba dòng đã chép, không dòng nào bạn tự đặt tên lại.</p>
+      <p class="note-src"><b>Không thấy thì:</b> chỉ nhớ tên bài mà không mở được sổ? Hẹn làm phiếu này khi có sổ gốc. Đừng để máy đoán yêu cầu cần đạt, rubrik chấm tiêu chí này ở mức chưa đạt.</p></li>
+
+    <li id="b2"><b>Bước 2 · Đăng nhập đúng một tài khoản</b>
+      <p>Gõ địa chỉ gemini.google.com vào trình duyệt, đăng nhập bằng email sẽ dùng đi tập huấn. Nhìn biểu tượng tài khoản ở góc trang để xác nhận email. Mở mục cài đặt có chữ liên quan tới hoạt động hoặc dữ liệu, tắt tùy chọn cho phép dùng nội dung để cải thiện sản phẩm.</p>
+      <p class="note-src"><b>Phải thấy:</b> email hiện ra đúng là email bạn đã ghi vào phiếu bài tập; thấy ô hỏi và ô gửi.</p>
+      <p class="note-src"><b>Không thấy thì:</b> thấy hai tài khoản cùng bật thì đăng xuất hết rồi vào lại một tài khoản. Không tìm được tùy chọn quyền riêng tư thì chưa nạp gì có thông tin cá nhân, chỉ dán văn bản đã ẩn danh.</p></li>
+
+    <li id="b3"><b>Bước 3 · Ẩn danh số liệu lớp</b>
+      <p>Trên tệp nháp, đổi mọi họ tên học sinh thành mã <code>HS01</code>, <code>HS02</code>; xóa ngày sinh, số điện thoại, email, mã định danh. Giữ lại sĩ số, tỉ lệ học sinh chưa đạt ở từng nội dung, lỗi phổ biến.</p>
+      <p class="note-src"><b>Phải thấy:</b> bảng chỉ còn mã và số; tìm từ khóa là họ tên bất kỳ trong tệp đều không ra kết quả.</p>
+      <p class="note-src"><b>Không thấy thì:</b> nếu còn tên thật ở cuối tệp, cuộn hết chiều dài tệp rồi xoá; tệp đã dán vào máy chủ rồi thì xóa cả lượt trò chuyện trong lịch sử.</p></li>
+
+    <li id="b4"><b>Bước 4 · Tạo tệp văn bản chứa kết quả</b>
+      <p>Mở Google Docs, tạo tệp mới, đặt tên theo khuôn ở mục 6 của phiếu này ngay từ đầu. Việc đặt tên sau rất dễ quên và thành phẩm không truy vết được.</p>
+      <p class="note-src"><b>Phải thấy:</b> tiêu đề tệp ở đầu trang đã mang tên mới.</p>
+      <p class="note-src"><b>Không thấy thì:</b> không tạo được Docs vì chưa bật Drive thì dùng một tệp văn bản trên máy mình, cuối phiếu tải lên rồi dán đường dẫn.</p></li>
+
+    <li id="b5"><b>Bước 5 · Dán câu lệnh khuôn và điền hết ô vuông</b>
+      <p>Mở <a href="cau-lenh.html#kl-chung-1">Dàn ý 4C dùng cho mọi môn</a>, bấm Sao chép, dán vào ô hỏi của Gemini. Điền số của lớp bạn vào từng ô vuông: môn và lớp, tên bài, yêu cầu cần đạt, thời lượng, đặc điểm học sinh, thiết bị có ở lớp.</p>
+      <p class="note-src"><b>Phải thấy:</b> trong ô hỏi không còn cặp ngoặc vuông nào chưa điền.</p>
+      <p class="note-src"><b>Không thấy thì:</b> còn sót ô nào thì quay lại nguồn lấy số đó; nếu chưa có số thật thì ghi rõ "lớp chưa có số liệu, để trống", đừng để nguyên ô vuông vì máy sẽ tự sáng tác.</p></li>
+
+    <li id="b6"><b>Bước 6 · Gửi và ép kết quả về dạng bảng</b>
+      <p>Gửi câu lệnh, chờ bản trả lời. Dù bản trả lời đã là bảng hay còn là văn xuôi, dán tiếp đoạn dưới đây để chốt định dạng và buộc máy khai phần nó tự suy ra.</p>
+      <div class="prompt"><header><b id="b6-lenh">Đoạn dán tiếp vào cùng cuộc trò chuyện</b><button class="copy" data-target="b6-noidung">Sao chép</button></header><pre id="b6-noidung">Viết lại toàn bộ kịch bản ở trên thành bảng đúng 4 hàng, 6 cột theo thứ tự cột tôi đã nêu; không gộp hàng, không thêm cột, không đổi tên hoạt động khác tên in trong mẫu kế hoạch bài dạy của tôi. Tổng số phút cột một phải bằng đúng thời lượng tôi đã cho. Sau bảng, liệt kê vào mục "Giả định của máy" những thông tin bạn phải tự suy ra vì tôi chưa đưa; mỗi giả định ghi một dòng.</pre><p class="p-meta"><b>Căn cứ</b> Yêu cầu định dạng kịch bản 4C ở chặng dàn ý và khung kế hoạch bài dạy bốn hoạt động theo CV 5512/BGDĐT-GDTrH<br><b>Độ tin cậy</b> Đoạn dán do nhóm giảng viên soạn cho lớp tập huấn, chưa chạy thử trên tài khoản của thầy cô; kết quả vẫn phải do người duyệt kiểm tra</p></div>
+      <p class="note-src"><b>Phải thấy:</b> bảng bốn hàng mang tên Challenge, Construct, Apply, Communicate; mỗi hàng đủ sáu ô; tổng phút bằng đúng thời lượng bạn khai.</p>
+      <p class="note-src"><b>Không thấy thì:</b> máy gộp cột hoặc thêm hàng thứ năm thì trả lời đúng một câu: "Làm lại, giữ đúng 4 hàng 6 cột, không thêm hàng." Bản trả lời bị cắt giữa chừng thì gửi "Viết tiếp từ hàng thứ ba", đừng yêu cầu viết lại từ đầu.</p></li>
+
+    <li id="b7"><b>Bước 7 · Soi số liệu và tên riêng trong bản trả lời</b>
+      <p>Đọc từng ô. Với mỗi con số, tự hỏi: số này có trong tệp của tôi không? Với mỗi tên riêng (tác phẩm, nhân vật, địa danh, số liệu thống kê), mở nguồn hoặc xóa. Chèn nhãn <code>[cần kiểm chứng]</code> vào chỗ chưa chắc.</p>
+      <p class="note-src"><b>Phải thấy:</b> mọi số còn lại trong bảng đều truy về đầu vào của bạn; mục "Giả định của máy" đã được bạn duyệt từng dòng.</p>
+      <p class="note-src"><b>Không thấy thì:</b> có số không truy được nguồn thì xóa ngay, đừng để lại kèm ghi chú; rubrik chấm "nguồn bịa" ở mức thấp nhất.</p></li>
+
+    <li id="b8"><b>Bước 8 · Chép sang tệp và sửa bằng tay</b>
+      <p>Chép bảng sang tệp văn bản đã đặt tên ở bước 4. Sửa ít nhất hai chỗ cho khớp lớp mình: chia lại thời lượng, thay hoạt động chưa làm được vì thiếu thiết bị. Ghi một dòng cuối tệp: "Tôi sửa: chỗ thứ nhất vì lý do thứ nhất; chỗ thứ hai vì lý do thứ hai."</p>
+      <p class="note-src"><b>Phải thấy:</b> tệp có nội dung bạn viết thêm, không chỉ có bảng sao chép nguyên vẹn.</p>
+      <p class="note-src"><b>Không thấy thì:</b> thấy bản của máy đã đủ tốt? Đây là chặng người duyệt trong <a href="quy-trinh-4c.html#chang-3">quy trình 4C</a>, nộp nguyên bản AI thì tiêu chí "dấu vết người sửa" rơi về chưa đạt.</p></li>
+
+    <li id="b9"><b>Bước 9 · Chạy một câu hỏi hẹp</b>
+      <p>Quay lại Gemini, trong cùng cuộc trò chuyện, hỏi: "Với đúng dàn ý trên và lớp tôi đã mô tả, nêu ba điểm dễ khiến tiết học thất bại; hai vị trí nên chèn video hoặc mô phỏng, mỗi vị trí kèm câu hỏi mà video phải trả lời; một phương án dạy khi mất điện." Chép cả ba phần vào cuối tệp.</p>
+      <p class="note-src"><b>Phải thấy:</b> ba điểm rủi ro gắn với đặc điểm học sinh bạn đã khai, không phải lời khuyên chung.</p>
+      <p class="note-src"><b>Không thấy thì:</b> thay tên bài khác vào mà đọc vẫn hợp lý thì hỏi lại một câu: "Điểm nào chỉ đúng cho bài tôi đã cho?"; giữ lại những điểm đó, bỏ phần chung.</p></li>
+
+    <li id="b10"><b>Bước 10 · Khóa phiên bản và chuẩn bị nộp</b>
+      <p>Mở lịch sử phiên bản của tệp văn bản và lưu lại một phiên bản có chú thích "Dàn ý 4C sau khi người duyệt sửa". Mở lại bảng ở mục 5, tick từng dòng, chụp hai ảnh minh chứng: ảnh bảng bốn hàng sáu cột và ảnh đoạn bạn ghi chú đã sửa gì.</p>
+      <p class="note-src"><b>Phải thấy:</b> tệp có ít nhất hai phiên bản; ảnh chụp đọc được cả sáu cột.</p>
+      <p class="note-src"><b>Không thấy thì:</b> không dùng được lịch sử phiên bản thì tải tệp về máy với tên có ngày ở cuối, giữ cả bản trước và sau khi sửa làm minh chứng.</p></li>
+  </ol>
+</section>
+
+<section class="band" id="mau">
+  <h2>4. Sản phẩm mẫu đã điền</h2>
+  <p>Đây là đúng thứ bạn phải có ở cuối bước 8, trình bày dưới dạng bảng. <b>Toàn bộ số liệu dưới đây là ví dụ minh họa</b>, không phải số của trường nào; hãy thay bằng số của lớp bạn ở bước 5.</p>
+  <div class="card">
+    <span class="kicker">Ngữ văn 8 · Tiết 41 · Đọc hiểu văn bản nghị luận theo phân phối chương trình của trường · 45 phút · sĩ số 38 · ví dụ minh họa</span>
+    <div class="table-scroll"><table>
+      <thead><tr><th>Hoạt động và số phút</th><th>Bước trong kế hoạch bài dạy</th><th>Việc của giáo viên</th><th>Việc của học sinh và sản phẩm thu được</th><th>Dấu hiệu kiểm tra</th><th>Câu chuyển tiếp</th></tr></thead>
+      <tbody>
+        <tr><td>Challenge · Mở vấn đề bằng hai ý kiến trái nhau · 8 phút</td><td>Mở đầu</td><td>Viết hai ý kiến lên bảng, hỏi cả lớp chọn ý nào và vì sao, không nhận xét đúng sai ngay.</td><td>Viết một câu vào góc phải phiếu học tập; sản phẩm: 38 phiếu, mỗi phiếu một câu có lý do.</td><td>Ít nhất 25 phiếu có lý do, không chỉ ghi "đồng ý".</td><td>"Hai ý kiến ấy đúng đến đâu, hôm nay ta kiểm tra bằng chính văn bản."</td></tr>
+        <tr><td>Construct · Lập bảng luận điểm · 15 phút</td><td>Hình thành kiến thức mới</td><td>Giao nhiệm vụ đọc lướt, gạch chân câu nêu luận điểm, làm mẫu một dòng đầu tiên.</td><td>Đọc và ghi ba luận điểm kèm câu văn bản vào bảng nhóm.</td><td>Mỗi nhóm có bảng ba dòng, mỗi dòng kèm một câu trích.</td><td>"Có luận điểm rồi, xem người viết đưa người đọc theo luận điểm bằng cách nào."</td></tr>
+        <tr><td>Apply · Viết đoạn phân tích một luận điểm · 15 phút</td><td>Luyện tập</td><td>Nêu yêu cầu: đoạn năm câu, có câu chủ đề, có một dẫn chứng trích nguyên văn; đi từng bàn gợi ý.</td><td>Viết đoạn văn vào vở; nộp lại ba đoạn lên bảng nhóm.</td><td>Đoạn có câu chủ đề ở đầu và một dẫn chứng trích đúng.</td><td>"Em vừa đọc như một người phản biện, giữ cách đọc đó cho phần cuối."</td></tr>
+        <tr><td>Communicate · Chọn sách cho góc đọc của lớp · 7 phút</td><td>Vận dụng</td><td>Nêu tình huống: lớp cần chọn thêm hai cuốn cho góc đọc, mỗi em đề xuất kèm lý do bằng lời của mình.</td><td>Đề xuất hai cuốn và ghi lên bảng nhóm; sản phẩm: danh sách đề xuất của lớp.</td><td>Danh sách có lý do, không chỉ tên sách.</td><td>"Tuần sau mỗi tổ viết đoạn văn nghị luận về chính đề xuất của tổ mình."</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note-src">Bản mẫu này có mục "Giả định của máy" gồm: <code>HS01</code> đến <code>HS05</code> còn thiếu câu chủ đề trong đoạn văn; lớp có một máy chiếu, học sinh không có thiết bị cá nhân. Hai giả định này do nhóm giảng viên đặt ra để minh họa, người dùng phải thay bằng số thật của lớp mình.</p>
+  </div>
+</section>
+
+<section class="band" id="doi-chieu">
+  <h2>5. Đối chiếu tiêu chí chấm</h2>
+  <p>Bảng dưới nói bước nào tạo ra điểm nào trong <a href="rubrik.html#tieu-chi-chung">tiêu chí chung</a>. Ô "Đã làm" để trống cho thầy cô tick khi in ra giấy.</p>
+  <div class="table-scroll"><table>
+    <thead><tr><th>Bước</th><th>Tiêu chí chấm tương ứng</th><th>Bỏ bước này thì rơi xuống mức</th><th>Đã làm</th></tr></thead>
+    <tbody>
+      <tr><td>1, 5</td><td>Gắn yêu cầu cần đạt thật</td><td>Chưa đạt — thay tên bài khác vẫn dùng được</td><td></td></tr>
+      <tr><td>3, 5</td><td>Dữ liệu của lớp, trường mình</td><td>Cần sửa — trộn số thật với số máy đặt</td><td></td></tr>
+      <tr><td>7</td><td>Kiểm chứng nguồn và số liệu</td><td>Chưa đạt — số liệu không truy được nguồn</td><td></td></tr>
+      <tr><td>8, 10</td><td>Dấu vết người dùng sửa bản AI</td><td>Chưa đạt — nộp nguyên bản máy tạo</td><td></td></tr>
+      <tr><td>3</td><td>An toàn dữ liệu cá nhân</td><td>Cần sửa — còn tên thật trong tệp</td><td></td></tr>
+      <tr><td>4, 10</td><td>Mở được trên máy người khác</td><td>Cần sửa — người khác phải xin quyền xem</td><td></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="band" id="nop">
+  <h2>6. Nộp thế nào</h2>
+  <ol class="steps">
+    <li><b>Đặt tên tệp theo khuôn</b><p>Khuôn: <code>[Mon] [Lop] — Tiet [so tiet] — 4C — [ngay]</code>. Ví dụ <code>Ngu van 8 — Tiet 41 — 4C — 11-12-2026</code>. Tên tệp phải đọc được trên máy Windows, không dấu, không ký tự đặc biệt.</p></li>
+    <li><b>Chụp hai ảnh minh chứng</b><p>Một ảnh bảng bốn hàng sáu cột, một ảnh đoạn bạn ghi "Tôi sửa" ở cuối tệp. Đặt tên ảnh theo tệp, thêm hậu tố <code>bang</code> và <code>suad</code>.</p></li>
+    <li><b>Ghi vào phiếu bài tập</b><p>Dán đường dẫn tệp, tên lớp, sĩ số đã ẩn danh và hai dòng mô tả tiêu chí bạn tự đánh giá vào <a href="phieu-bai-tap.html">phiếu bài tập</a>. Không dán kèm danh sách học sinh.</p></li>
+    <li><b>Chia sẻ đúng quyền</b><p>Chia sẻ tệp ở mức mọi người trong tổ xem được, hoặc dán đường dẫn kèm quyền theo hướng dẫn của Ban Tổ chức. Kiểm tra bằng cách mở liên kết ở cửa sổ ẩn danh.</p></li>
+  </ol>
+</section>
+
+<section class="band" id="mo">
+  <h2>7. Việc còn mở</h2>
+  <ul class="check">
+    <li>Gắn tài liệu Drive hoặc Gmail vào câu trả lời phụ thuộc tài khoản đã được bật. Chưa bật thì phiếu này vẫn chạy bằng văn bản dán trực tiếp; phần quyền do đơn vị xử lý, đừng tự cấp.</li>
+    <li>Tính năng thuộc gói nâng cấp có mức tham khảo khoảng 250.000 đồng/năm theo ưu đãi giáo dục; giá thật phải xem trên trang thanh toán của chính tài khoản bạn trước khi trả tiền, theo <a href="chuan-bi.html#mo-khoa">mục mở khóa</a>.</li>
+    <li>Chia sẻ rộng ra toàn trường hoặc nạp dữ liệu lớp vào công cụ cần hiệu trưởng hoặc người có thẩm quyền duyệt trước.</li>
+    <li>Dàn ý ở phiếu này là đầu vào của hai chặng kế tiếp: đưa sang bài trình bày theo <a href="hd-slides.html">bản giải thích Slides</a> và chốt bản mềm theo <a href="hd-docs.html">bản giải thích Docs</a>.</li>
+    <li>Muốn hiểu vì mỗi bước lại làm như vậy, đọc bản giải thích <a href="hd-gemini.html">Hướng dẫn Gemini</a>.</li>
+  </ul>
+</section>
+
+<div class="pager">
+  <a href="huong-dan.html"><span>Cụm hướng dẫn</span><b>18 công cụ</b></a>
+  <a href="hd-gemini.html" style="text-align:right"><span>Bản giải thích</span><b>Vì sao làm thế</b></a>
+</div>
+</main>
+
+<footer class="site"><div class="wrap"><p>Học liệu bồi dưỡng chuyên sâu AI, Hệ sinh thái Google và Năng lực số cho cán bộ quản lý, giáo viên THCS Nghệ An — đợt tháng 12/2026. Số liệu trong phiếu là ví dụ minh họa.</p></div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
