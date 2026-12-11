@@ -6,7 +6,7 @@ import assert from "node:assert/strict";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const pages = readdirSync(root).filter((f) => f.endsWith(".html")).sort();
-const CAN_CO = ["index.html", "chuan-bi.html", "quy-trinh-4c.html", "cbql.html", "ngu-van.html", "toan.html", "khtn.html", "khxh.html", "cau-lenh.html", "phieu-bai-tap.html", "rubrik.html", "can-cu.html"];
+const CAN_CO = ["index.html", "chuan-bi.html", "quy-trinh-4c.html", "cbql.html", "ngu-van.html", "toan.html", "khtn.html", "khxh.html", "huong-dan.html", "cau-lenh.html", "phieu-bai-tap.html", "rubrik.html", "can-cu.html"];
 for (const f of CAN_CO) assert.ok(pages.includes(f), "thiếu trang " + f);
 assert.ok(existsSync(join(root, "cau-lenh.txt")), "thiếu cau-lenh.txt — chạy node scripts/build-kho-cau-lenh.mjs");
 assert.ok(pages.length >= CAN_CO.length, "số trang ít bất thường: " + pages.length);
@@ -37,7 +37,7 @@ for (const f of pages) {
   const nav = s.match(/<nav class="top">[\s\S]*?<\/nav>/);
   assert.ok(nav, f + ": thiếu thanh điều hướng");
   const navLinks = [...nav[0].matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
-  assert.equal(navLinks.length, 12, f + ": điều hướng phải có 12 liên kết, đang có " + navLinks.length);
+  assert.equal(navLinks.length, 13, f + ": điều hướng phải có 13 liên kết, đang có " + navLinks.length);
 
   const links = [...s.matchAll(/href="([^"#][^"]*?)(?:#[^"]*)?"/g)]
     .map((m) => m[1])
