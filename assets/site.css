@@ -235,4 +235,7 @@ details>summary:hover{background:var(--soft)}
   .card,a.card:hover,section.band{box-shadow:none;transform:none}
   .figure{border:1pt solid #999;background:#fff;page-break-inside:avoid}
   .figure img{max-width:100%}
+  /* Nút màu trắng trên nền xanh: nếu máy in tắt in nền thì chữ biến mất hẳn. */
+  .cta{background:#fff;color:#000;text-decoration:underline;box-shadow:none}
+  .pill,.pill.blue,.pill.orange,.pill.grey{background:#fff;color:#000;box-shadow:none;border:1pt solid #999}
 }
