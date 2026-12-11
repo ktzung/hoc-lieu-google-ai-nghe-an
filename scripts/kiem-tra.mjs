@@ -9,6 +9,7 @@ const pages = readdirSync(root).filter((f) => f.endsWith(".html")).sort();
 const CAN_CO = ["index.html", "chuan-bi.html", "quy-trinh-4c.html", "cbql.html", "ngu-van.html", "toan.html", "khtn.html", "khxh.html", "huong-dan.html", "cau-lenh.html", "phieu-bai-tap.html", "rubrik.html", "can-cu.html"];
 for (const f of CAN_CO) assert.ok(pages.includes(f), "thiếu trang " + f);
 assert.ok(existsSync(join(root, "cau-lenh.txt")), "thiếu cau-lenh.txt — chạy node scripts/build-kho-cau-lenh.mjs");
+assert.ok(existsSync(join(root, ".nojekyll")), "thiếu .nojekyll — GitHub Pages sẽ chạy Jekyll và hỏng build vì chuỗi {{ trong scripts/khuon-*.md");
 assert.ok(pages.length >= CAN_CO.length, "số trang ít bất thường: " + pages.length);
 
 const CJK = /[\u3000-\u30ff\u3400-\u9fff\uac00-\ud7af\uff00-\uffef]/;

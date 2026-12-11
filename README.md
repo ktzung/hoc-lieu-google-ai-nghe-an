@@ -90,3 +90,10 @@ Bản live: <https://ktzung.github.io/hoc-lieu-google-ai-nghe-an/>
 Repo publish nguyên trạng thư mục gốc (`build_type: legacy`, nguồn nhánh `main` thư mục `/`), không có
 thư mục `docs/` riêng và không có bước build. Trang chạy được cả khi mở từ file cục bộ lẫn từ Pages,
 nhờ toàn bộ liên kết là tương đối và không có tài nguyên ngoài.
+
+Tệp **`.nojekyll` ở thư mục gốc là bắt buộc**. Không có nó, Pages chạy Jekyll và coi mọi tệp `.md` trong
+repo là trang cần render; khuôn trong `scripts/khuon-*.md` liệt kê chuỗi `{{` như một ký hiệu bị cấm, và
+Liquid hiểu đó là mở biến rồi báo `Liquid syntax error` — **cả bản build chết, mọi trang 404**, không chỉ
+riêng tệp markdown đó. `kiem-tra.mjs` assert `.nojekyll` tồn tại để lần dọn repo sau không xoá mất.
+Sau khi push, kiểm tra build: `gh api repos/ktzung/hoc-lieu-google-ai-nghe-an/pages/builds/latest --jq .status`
+phải trả `built` với đúng commit HEAD.
